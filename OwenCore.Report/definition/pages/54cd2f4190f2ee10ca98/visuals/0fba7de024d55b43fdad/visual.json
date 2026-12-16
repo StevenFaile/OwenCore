@@ -1,0 +1,17 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "0fba7de024d55b43fdad",
+  "position": {
+    "x": 0,
+    "y": 0,
+    "z": 200,
+    "height": 770,
+    "width": 560,
+    "tabOrder": 30
+  },
+  "visualGroup": {
+    "displayName": "Headline numbers",
+    "groupMode": "ScaleMode"
+  },
+  "parentGroupName": "8028e01fa5cd3488c5dd"
+}

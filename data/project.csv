@@ -1,0 +1,264 @@
+Project Key,Company Key,Project Number,Project Name,Market Sector,Owner Type,Contract Type,Project Manager,State,Project Status,Start Date,Planned Finish,Original Contract Value,Original Margin Pct
+1,1,P-220001,Red Mesa Bridge Approach Paving,Highway,State DOT,CM/GC,M. Sokol,NJ,Completed,2022-01-01,2023-04-30,4690000,0.1607
+2,1,P-220002,Dover Mill Mill and Overlay,Highway,State DOT,Lump Sum,E. Haddad,NY,Active,2022-03-01,2022-10-31,20250000,0.1096
+3,1,P-220003,Union Grove Subdivision Roads,Site Development,Private,Design-Build,P. Ivanov,NY,Completed,2022-03-01,2022-12-31,9710000,0.0963
+4,1,P-220004,Fox Hollow Chip Seal Program,Municipal,County or City,CM/GC,J. Whitfield,NJ,Active,2022-04-01,2024-01-31,7430000,0.159
+5,1,P-220005,Glacier View Widening,Highway,County or City,Unit Price,B. Chen,NJ,Completed,2022-05-01,2023-08-31,9980000,0.1284
+6,1,P-220006,Willow Bend Resurfacing,Highway,County or City,Lump Sum,I. Delgado,NY,Completed,2022-07-01,2024-04-30,43390000,0.1098
+7,1,P-220007,Maple Junction Logistics Park Site Work,Site Development,Private,Design-Build,K. Banerjee,PA,Completed,2022-08-01,2023-05-31,36910000,0.1422
+8,1,P-220008,Pine Bluff Runway Rehabilitation,Airport,Airport Authority,Lump Sum,F. Lindqvist,PA,Completed,2022-09-01,2024-02-29,16540000,0.1563
+9,1,P-220009,Juniper Downtown Streetscape,Municipal,County or City,Unit Price,I. Delgado,NJ,Completed,2022-10-01,2024-01-31,16680000,0.1285
+10,1,P-220010,Willow Bend Runway Rehabilitation,Airport,Federal,Lump Sum,E. Haddad,NJ,Completed,2022-11-01,2023-12-31,25890000,0.0917
+11,1,P-230011,Eagle Pass Logistics Park Site Work,Site Development,Private,Unit Price,M. Sokol,NJ,Completed,2023-01-01,2023-10-31,32680000,0.1356
+12,1,P-230012,Kestrel Flats Interchange Improvements,Highway,State DOT,Unit Price,L. Romero,NJ,Completed,2023-02-01,2024-01-31,26460000,0.0902
+13,1,P-230013,Orchard Hill Logistics Park Site Work,Site Development,Private,CM/GC,J. Whitfield,PA,Completed,2023-03-01,2023-12-31,29660000,0.1229
+14,1,P-230014,Alder Street Rehabilitation,Municipal,County or City,Unit Price,H. Tanaka,NJ,Completed,2023-05-01,2023-10-31,21670000,0.1175
+15,1,P-230015,Kestrel Flats Chip Seal Program,Municipal,County or City,Unit Price,G. Marsh,NY,Completed,2023-06-01,2023-12-31,37060000,0.1454
+16,1,P-230016,Kestrel Flats Bridge Approach Paving,Highway,State DOT,Lump Sum,H. Tanaka,PA,Completed,2023-06-01,2025-03-31,33100000,0.0995
+17,1,P-230017,North Fork Chip Seal Program,Municipal,County or City,Lump Sum,H. Tanaka,NY,Completed,2023-08-01,2024-07-31,39030000,0.1043
+18,1,P-230018,Red Mesa Interchange Improvements,Highway,County or City,Unit Price,K. Banerjee,NY,Completed,2023-09-01,2024-08-31,21750000,0.1618
+19,1,P-230019,Granite Bay Logistics Park Site Work,Site Development,Private,CM/GC,G. Marsh,PA,Completed,2023-11-01,2024-08-31,15940000,0.1641
+20,1,P-230020,Kestrel Flats Commercial Site Package,Site Development,Private,Lump Sum,E. Haddad,PA,Completed,2023-11-01,2025-08-31,17930000,0.1006
+21,1,P-240021,Yellow Pine Taxiway Reconstruction,Airport,Airport Authority,Design-Build,H. Tanaka,PA,Completed,2024-01-01,2025-02-28,25650000,0.1335
+22,1,P-240022,Valley View Transit Corridor Civil Works,Rail & Transit,Transit Agency,Lump Sum,D. Novak,NY,Completed,2024-01-01,2024-10-31,10710000,0.145
+23,1,P-240023,Cedar Ridge Interchange Improvements,Highway,State DOT,Design-Build,A. Rivera,NY,Completed,2024-03-01,2025-06-30,13830000,0.1383
+24,1,P-240024,Harbor Point Street Rehabilitation,Municipal,County or City,CM/GC,C. Okafor,PA,Completed,2024-05-01,2025-02-28,17530000,0.1462
+25,1,P-240025,Timber Run Taxiway Reconstruction,Airport,Airport Authority,Unit Price,N. Abara,NY,Completed,2024-05-01,2025-03-31,4850000,0.146
+26,1,P-240026,Union Grove Resurfacing,Highway,State DOT,Unit Price,I. Delgado,PA,Completed,2024-07-01,2025-05-31,13630000,0.1036
+27,1,P-240027,Copper Canyon Interchange Improvements,Highway,State DOT,Lump Sum,O. Pruitt,NY,Completed,2024-08-01,2025-07-31,15800000,0.1503
+28,1,P-240028,Union Grove Utility and Paving,Municipal,County or City,Lump Sum,P. Ivanov,NY,Completed,2024-09-01,2025-06-30,11190000,0.1086
+29,1,P-240029,Juniper Widening,Highway,State DOT,Lump Sum,M. Sokol,PA,Completed,2024-11-01,2025-05-31,7010000,0.1459
+30,1,P-240030,Union Grove Intersection Upgrade,Municipal,County or City,Unit Price,H. Tanaka,NY,Completed,2024-11-01,2025-08-31,6400000,0.1135
+31,1,P-250031,Lakeshore Resurfacing,Highway,State DOT,Unit Price,I. Delgado,NY,Completed,2025-01-01,2026-06-30,6450000,0.1174
+32,1,P-250032,Orchard Hill Commercial Site Package,Site Development,Private,Lump Sum,K. Banerjee,NJ,Completed,2025-02-01,2026-07-31,2700000,0.124
+33,1,P-250033,Copper Canyon Resurfacing,Highway,State DOT,Design-Build,H. Tanaka,PA,Completed,2025-03-01,2025-09-30,5360000,0.1067
+34,1,P-250034,Glacier View Reconstruction,Highway,State DOT,Design-Build,C. Okafor,NJ,Completed,2025-04-01,2026-02-28,2830000,0.141
+35,1,P-250035,Valley View Utility and Paving,Municipal,County or City,CM/GC,N. Abara,PA,Completed,2025-05-01,2026-03-31,7430000,0.1214
+36,1,P-250036,Timber Run Reconstruction,Highway,State DOT,Unit Price,L. Romero,NY,Completed,2025-06-01,2025-11-30,15520000,0.1609
+37,1,P-250037,Iron Gate Runway Rehabilitation,Airport,Airport Authority,Design-Build,P. Ivanov,PA,Completed,2025-07-01,2026-07-31,21520000,0.1096
+38,1,P-250038,Dover Mill Reconstruction,Highway,State DOT,Unit Price,L. Romero,NJ,Completed,2025-08-01,2026-10-31,11830000,0.142
+39,1,P-250039,Lakeshore Industrial Pad and Paving,Site Development,Private,Unit Price,D. Novak,PA,Completed,2025-10-01,2026-04-30,36700000,0.1126
+40,1,P-250040,Glacier View Subdivision Roads,Site Development,Private,Unit Price,H. Tanaka,NJ,Active,2025-11-01,2027-06-30,6180000,0.1041
+41,1,P-260041,Yellow Pine Widening,Highway,County or City,Design-Build,A. Rivera,NY,Active,2026-01-01,2027-12-31,10530000,0.1395
+42,1,P-260042,Harbor Point Interchange Improvements,Highway,State DOT,Unit Price,N. Abara,PA,Active,2026-01-01,2027-01-31,13850000,0.1238
+43,1,P-260043,Larkspur Widening,Highway,State DOT,Lump Sum,M. Sokol,PA,Completed,2026-02-01,2026-10-31,9380000,0.1068
+44,1,P-260044,Kestrel Flats Resurfacing,Highway,County or City,Unit Price,C. Okafor,NJ,Active,2026-04-01,2027-06-30,30470000,0.099
+45,1,P-260045,Willow Bend Bridge Approach Paving,Highway,State DOT,Unit Price,D. Novak,PA,On Hold,2026-05-01,2027-11-30,28880000,0.1349
+46,1,P-260046,Birch Creek Widening,Highway,County or City,Unit Price,C. Okafor,PA,Active,2026-07-01,2027-11-30,66000000,0.1226
+47,1,P-260047,Valley View Rail Yard Paving,Rail & Transit,Transit Agency,Lump Sum,P. Ivanov,NY,Active,2026-07-01,2028-03-31,95880000,0.0942
+48,1,P-260048,Quarry Road Resurfacing,Highway,County or City,Unit Price,G. Marsh,NJ,Active,2026-09-01,2027-11-30,14310000,0.1613
+49,1,P-260049,Eagle Pass Intersection Upgrade,Municipal,County or City,Unit Price,A. Rivera,NJ,Active,2026-09-01,2027-06-30,10380000,0.1237
+50,1,P-260050,Hickory Flat Widening,Highway,County or City,Unit Price,A. Rivera,NJ,Active,2026-11-01,2027-09-30,17200000,0.1603
+51,2,P-220051,Birch Creek Apron Expansion,Airport,Airport Authority,Unit Price,F. Lindqvist,NC,Completed,2022-01-01,2022-06-30,33530000,0.0884
+52,2,P-220052,Timber Run Bridge Approach Paving,Highway,State DOT,Design-Build,O. Pruitt,NC,Completed,2022-02-01,2023-11-30,15640000,0.0975
+53,2,P-220053,Harbor Point Reconstruction,Highway,State DOT,CM/GC,B. Chen,SC,Completed,2022-03-01,2023-04-30,7220000,0.117
+54,2,P-220054,Harbor Point Chip Seal Program,Municipal,County or City,Unit Price,N. Abara,SC,Completed,2022-04-01,2023-09-30,13230000,0.1512
+55,2,P-220055,Elk Meadow Utility and Paving,Municipal,County or City,Lump Sum,I. Delgado,SC,Completed,2022-06-01,2023-03-31,12370000,0.0925
+56,2,P-220056,Silver Lake Interchange Improvements,Highway,State DOT,CM/GC,J. Whitfield,SC,Completed,2022-07-01,2022-11-30,4010000,0.1108
+57,2,P-220057,North Fork Downtown Streetscape,Municipal,County or City,Unit Price,C. Okafor,GA,Completed,2022-08-01,2024-05-31,18890000,0.0963
+58,2,P-220058,Lakeshore Commercial Site Package,Site Development,Private,Design-Build,K. Banerjee,GA,Completed,2022-09-01,2023-12-31,3630000,0.0904
+59,2,P-220059,Fox Hollow Rail Yard Paving,Rail & Transit,Transit Agency,Design-Build,H. Tanaka,SC,Completed,2022-10-01,2024-07-31,7470000,0.1423
+60,2,P-220060,Silver Lake Industrial Pad and Paving,Site Development,Private,Unit Price,H. Tanaka,GA,Completed,2022-12-01,2024-01-31,8490000,0.1478
+61,2,P-230061,Elk Meadow Runway Rehabilitation,Airport,Federal,Lump Sum,D. Novak,SC,Completed,2023-01-01,2024-06-30,6260000,0.0856
+62,2,P-230062,Juniper Transit Corridor Civil Works,Rail & Transit,Private,Lump Sum,H. Tanaka,NC,Completed,2023-02-01,2023-08-31,26700000,0.0981
+63,2,P-230063,Willow Bend Widening,Highway,State DOT,Design-Build,L. Romero,SC,Completed,2023-03-01,2023-08-31,17820000,0.154
+64,2,P-230064,Cedar Ridge Reconstruction,Highway,State DOT,Design-Build,O. Pruitt,GA,Completed,2023-04-01,2023-10-31,7590000,0.1552
+65,2,P-230065,Birch Creek Street Rehabilitation,Municipal,County or City,Unit Price,C. Okafor,NC,Completed,2023-06-01,2024-03-31,12830000,0.1628
+66,2,P-230066,Orchard Hill Reconstruction,Highway,State DOT,Unit Price,I. Delgado,NC,Completed,2023-07-01,2024-06-30,17830000,0.111
+67,2,P-230067,Union Grove Widening,Highway,State DOT,Lump Sum,D. Novak,GA,Completed,2023-07-01,2024-04-30,17190000,0.1244
+68,2,P-230068,Quarry Road Reconstruction,Highway,State DOT,CM/GC,E. Haddad,NC,Completed,2023-09-01,2024-10-31,10770000,0.1552
+69,2,P-230069,Foundry Park Subdivision Roads,Site Development,Private,Lump Sum,M. Sokol,NC,Completed,2023-10-01,2024-08-31,58250000,0.1237
+70,2,P-230070,Cedar Ridge Industrial Pad and Paving,Site Development,Private,Lump Sum,C. Okafor,SC,Completed,2023-11-01,2025-08-31,18570000,0.1569
+71,2,P-240071,Silver Lake Transit Corridor Civil Works,Rail & Transit,Transit Agency,Unit Price,A. Rivera,GA,Completed,2024-01-01,2025-02-28,14970000,0.1339
+72,2,P-240072,North Fork Mill and Overlay,Highway,County or City,Unit Price,A. Rivera,GA,Completed,2024-02-01,2024-09-30,18240000,0.0989
+73,2,P-240073,Silver Lake Grade Crossing Program,Rail & Transit,Transit Agency,Lump Sum,P. Ivanov,SC,Completed,2024-03-01,2024-10-31,21450000,0.1063
+74,2,P-240074,Union Grove Transit Corridor Civil Works,Rail & Transit,Transit Agency,Unit Price,J. Whitfield,SC,Completed,2024-04-01,2024-10-31,2480000,0.1485
+75,2,P-240075,Fox Hollow Mill and Overlay,Highway,County or City,Unit Price,C. Okafor,SC,Completed,2024-06-01,2025-03-31,9030000,0.1141
+76,2,P-240076,Quarry Road Industrial Pad and Paving,Site Development,County or City,Lump Sum,K. Banerjee,NC,Completed,2024-06-01,2024-12-31,29230000,0.1331
+77,2,P-240077,Union Grove Logistics Park Site Work,Site Development,Private,Unit Price,N. Abara,SC,Completed,2024-08-01,2024-12-31,13090000,0.1573
+78,2,P-240078,Fox Hollow Resurfacing,Highway,State DOT,Unit Price,H. Tanaka,GA,Completed,2024-09-01,2025-08-31,10950000,0.1453
+79,2,P-240079,Glacier View Logistics Park Site Work,Site Development,Private,CM/GC,D. Novak,NC,Completed,2024-10-01,2025-08-31,5810000,0.1069
+80,2,P-240080,Iron Gate Reconstruction,Highway,State DOT,CM/GC,O. Pruitt,NC,Completed,2024-11-01,2025-12-31,23520000,0.1131
+81,2,P-240081,Kestrel Flats Utility and Paving,Municipal,County or City,Unit Price,C. Okafor,GA,Completed,2024-12-01,2026-09-30,8850000,0.1242
+82,2,P-250082,Pine Bluff Bridge Approach Paving,Highway,State DOT,Unit Price,B. Chen,GA,Completed,2025-02-01,2025-09-30,6430000,0.1416
+83,2,P-250083,Iron Gate Widening,Highway,State DOT,Lump Sum,M. Sokol,NC,Completed,2025-03-01,2026-06-30,69550000,0.165
+84,2,P-250084,Foundry Park Transit Corridor Civil Works,Rail & Transit,Transit Agency,Unit Price,G. Marsh,SC,Completed,2025-05-01,2025-11-30,30340000,0.117
+85,2,P-250085,Eagle Pass Utility and Paving,Municipal,County or City,Unit Price,A. Rivera,NC,Completed,2025-05-01,2026-03-31,7340000,0.0971
+86,2,P-250086,Silver Lake Subdivision Roads,Site Development,Private,Unit Price,B. Chen,NC,Completed,2025-07-01,2026-06-30,3290000,0.1427
+87,2,P-250087,Dover Mill Bridge Approach Paving,Highway,State DOT,CM/GC,P. Ivanov,SC,Active,2025-07-01,2027-05-31,14270000,0.1259
+88,2,P-250088,Alder Intersection Upgrade,Municipal,County or City,Lump Sum,H. Tanaka,GA,Completed,2025-09-01,2026-03-31,19750000,0.1464
+89,2,P-250089,Larkspur Downtown Streetscape,Municipal,County or City,Unit Price,K. Banerjee,GA,Completed,2025-10-01,2026-04-30,8070000,0.125
+90,2,P-250090,Elk Meadow Reconstruction,Highway,State DOT,Lump Sum,M. Sokol,NC,Active,2025-11-01,2027-04-30,9390000,0.1092
+91,2,P-260091,Valley View Intersection Upgrade,Municipal,Private,Unit Price,O. Pruitt,SC,Completed,2026-01-01,2026-09-30,8180000,0.1229
+92,2,P-260092,Orchard Hill Subdivision Roads,Site Development,Private,Unit Price,O. Pruitt,GA,Active,2026-02-01,2028-01-31,22400000,0.1196
+93,2,P-260093,Eagle Pass Subdivision Roads,Site Development,Private,Unit Price,K. Banerjee,GA,Active,2026-03-01,2026-11-30,10740000,0.1471
+94,2,P-260094,Quarry Road Widening,Highway,State DOT,Lump Sum,K. Banerjee,GA,On Hold,2026-04-01,2027-12-31,19900000,0.1484
+95,2,P-260095,Birch Creek Utility and Paving,Municipal,County or City,Design-Build,G. Marsh,NC,Active,2026-05-01,2027-09-30,19700000,0.1201
+96,2,P-260096,Maple Junction Taxiway Reconstruction,Airport,Federal,Unit Price,M. Sokol,GA,Active,2026-06-01,2028-06-30,124640000,0.1508
+97,2,P-260097,Union Grove Grade Crossing Program,Rail & Transit,Transit Agency,Unit Price,D. Novak,NC,Active,2026-07-01,2027-04-30,16360000,0.0906
+98,2,P-260098,Silver Lake Apron Expansion,Airport,Federal,Unit Price,P. Ivanov,GA,Active,2026-08-01,2027-06-30,8910000,0.1169
+99,2,P-260099,Granite Bay Industrial Pad and Paving,Site Development,County or City,Unit Price,M. Sokol,NC,Active,2026-10-01,2028-07-31,3640000,0.1094
+100,2,P-260100,Copper Canyon Street Rehabilitation,Municipal,Private,Lump Sum,G. Marsh,GA,Active,2026-11-01,2028-04-30,14880000,0.0974
+101,3,P-220101,Valley View Grade Crossing Program,Rail & Transit,Transit Agency,Design-Build,B. Chen,IL,Completed,2022-01-01,2022-05-31,41900000,0.0983
+102,3,P-220102,Harbor Point Grade Crossing Program,Rail & Transit,Transit Agency,Design-Build,F. Lindqvist,AR,Completed,2022-02-01,2022-07-31,7820000,0.1047
+103,3,P-220103,Dover Mill Logistics Park Site Work,Site Development,Private,Design-Build,D. Novak,AR,Completed,2022-03-01,2022-07-31,42460000,0.0965
+104,3,P-220104,Birch Creek Logistics Park Site Work,Site Development,Private,Unit Price,I. Delgado,MO,Completed,2022-06-01,2023-04-30,7990000,0.1412
+105,3,P-220105,North Fork Transit Corridor Civil Works,Rail & Transit,Transit Agency,Lump Sum,L. Romero,AR,Active,2022-07-01,2022-12-31,13700000,0.1095
+106,3,P-220106,Orchard Hill Mill and Overlay,Highway,State DOT,Unit Price,J. Whitfield,IL,Completed,2022-09-01,2023-02-28,82420000,0.0874
+107,3,P-220107,Yellow Pine Interchange Improvements,Highway,State DOT,Design-Build,N. Abara,MO,Completed,2022-09-01,2023-02-28,17600000,0.1303
+108,3,P-220108,Iron Gate Industrial Pad and Paving,Site Development,Private,Design-Build,A. Rivera,AR,Completed,2022-11-01,2023-06-30,4550000,0.1003
+109,3,P-230109,Maple Junction Widening,Highway,State DOT,Unit Price,K. Banerjee,IL,Completed,2023-01-01,2024-02-29,3680000,0.158
+110,3,P-230110,Harbor Point Intersection Upgrade,Municipal,County or City,Design-Build,N. Abara,IL,Completed,2023-02-01,2024-01-31,7220000,0.1551
+111,3,P-230111,Eagle Pass Industrial Pad and Paving,Site Development,Private,CM/GC,J. Whitfield,IL,Completed,2023-04-01,2024-07-31,2580000,0.1074
+112,3,P-230112,Copper Canyon Widening,Highway,County or City,Unit Price,N. Abara,AR,Completed,2023-05-01,2023-09-30,6920000,0.1463
+113,3,P-230113,Eagle Pass Interchange Improvements,Highway,State DOT,Unit Price,O. Pruitt,IL,Completed,2023-06-01,2024-03-31,6670000,0.1102
+114,3,P-230114,Orchard Hill Bridge Approach Paving,Highway,State DOT,Design-Build,M. Sokol,IL,Completed,2023-07-01,2024-04-30,14180000,0.1189
+115,3,P-230115,North Fork Bridge Approach Paving,Highway,State DOT,Design-Build,M. Sokol,IL,Completed,2023-09-01,2024-02-29,3040000,0.1228
+116,3,P-230116,Birch Creek Resurfacing,Highway,County or City,Unit Price,H. Tanaka,AR,Completed,2023-10-01,2024-02-29,18030000,0.1248
+117,3,P-230117,Cedar Ridge Chip Seal Program,Municipal,County or City,Lump Sum,A. Rivera,IL,Completed,2023-11-01,2024-03-31,12550000,0.0934
+118,3,P-240118,Glacier View Interchange Improvements,Highway,State DOT,Lump Sum,L. Romero,MO,Completed,2024-02-01,2025-11-30,8770000,0.1
+119,3,P-240119,Hickory Flat Interchange Improvements,Highway,County or City,CM/GC,H. Tanaka,MO,Completed,2024-03-01,2024-12-31,13030000,0.1281
+120,3,P-240120,Red Mesa Street Rehabilitation,Municipal,County or City,Unit Price,G. Marsh,MO,Completed,2024-04-01,2025-07-31,4510000,0.1044
+121,3,P-240121,Willow Bend Chip Seal Program,Municipal,County or City,Unit Price,E. Haddad,AR,Completed,2024-05-01,2024-12-31,18910000,0.1084
+122,3,P-240122,Kestrel Flats Subdivision Roads,Site Development,Private,Unit Price,C. Okafor,IL,Completed,2024-07-01,2026-04-30,12260000,0.158
+123,3,P-240123,Birch Creek Reconstruction,Highway,State DOT,Lump Sum,D. Novak,MO,Completed,2024-08-01,2025-07-31,8000000,0.1416
+124,3,P-240124,Pine Bluff Subdivision Roads,Site Development,Private,Design-Build,K. Banerjee,IL,Completed,2024-09-01,2026-02-28,30240000,0.1144
+125,3,P-240125,Lakeshore Reconstruction,Highway,State DOT,Unit Price,P. Ivanov,IL,Completed,2024-12-01,2025-04-30,21350000,0.1642
+126,3,P-240126,Yellow Pine Mill and Overlay,Highway,State DOT,Unit Price,K. Banerjee,MO,Completed,2024-12-01,2026-09-30,7260000,0.1582
+127,3,P-250127,Willow Bend Commercial Site Package,Site Development,Private,Unit Price,C. Okafor,IL,Completed,2025-02-01,2026-01-31,27880000,0.0988
+128,3,P-250128,Union Grove Industrial Pad and Paving,Site Development,Private,Unit Price,H. Tanaka,MO,Completed,2025-03-01,2025-07-31,25970000,0.1217
+129,3,P-250129,Willow Bend Industrial Pad and Paving,Site Development,Private,Unit Price,K. Banerjee,IL,Active,2025-05-01,2026-11-30,3600000,0.097
+130,3,P-250130,Fox Hollow Bridge Approach Paving,Highway,State DOT,Lump Sum,I. Delgado,MO,Completed,2025-06-01,2026-04-30,11540000,0.1237
+131,3,P-250131,Quarry Road Chip Seal Program,Municipal,County or City,Unit Price,L. Romero,MO,Active,2025-07-01,2026-11-30,14200000,0.0908
+132,3,P-250132,Juniper Resurfacing,Highway,State DOT,CM/GC,H. Tanaka,AR,Completed,2025-08-01,2026-06-30,32220000,0.1131
+133,3,P-250133,Red Mesa Intersection Upgrade,Municipal,County or City,Unit Price,G. Marsh,AR,Completed,2025-10-01,2026-05-31,40000000,0.1308
+134,3,P-250134,Kestrel Flats Transit Corridor Civil Works,Rail & Transit,Transit Agency,CM/GC,E. Haddad,AR,Active,2025-12-01,2026-11-30,15650000,0.0939
+135,3,P-260135,Hickory Flat Resurfacing,Highway,State DOT,Unit Price,F. Lindqvist,AR,Active,2026-01-01,2027-04-30,37490000,0.1284
+136,3,P-260136,Harbor Point Logistics Park Site Work,Site Development,Private,Unit Price,A. Rivera,AR,Active,2026-02-01,2027-01-31,3060000,0.1383
+137,3,P-260137,North Fork Widening,Highway,State DOT,Unit Price,E. Haddad,MO,On Hold,2026-04-01,2027-01-31,12320000,0.1465
+138,3,P-260138,Iron Gate Downtown Streetscape,Municipal,County or City,Unit Price,M. Sokol,IL,Active,2026-05-01,2027-03-31,5400000,0.1017
+139,3,P-260139,Foundry Park Mill and Overlay,Highway,State DOT,CM/GC,J. Whitfield,AR,Active,2026-06-01,2027-10-31,9280000,0.1363
+140,3,P-260140,Fox Hollow Interchange Improvements,Highway,State DOT,Lump Sum,K. Banerjee,MO,Active,2026-08-01,2027-10-31,12860000,0.1205
+141,3,P-260141,Copper Canyon Transit Corridor Civil Works,Rail & Transit,Transit Agency,Lump Sum,A. Rivera,MO,Active,2026-10-01,2027-07-31,5440000,0.1053
+142,3,P-260142,Timber Run Interchange Improvements,Highway,State DOT,Lump Sum,F. Lindqvist,IL,Active,2026-11-01,2027-07-31,13370000,0.1549
+143,4,P-220143,North Fork Interchange Improvements,Highway,County or City,Unit Price,H. Tanaka,CA,Completed,2022-01-01,2023-02-28,10710000,0.1379
+144,4,P-220144,Harbor Point Transit Corridor Civil Works,Rail & Transit,Private,Design-Build,A. Rivera,CA,Completed,2022-02-01,2023-03-31,5000000,0.141
+145,4,P-220145,Alder Downtown Streetscape,Municipal,County or City,Unit Price,O. Pruitt,CA,Completed,2022-03-01,2023-01-31,33620000,0.1093
+146,4,P-220146,Red Mesa Transit Corridor Civil Works,Rail & Transit,Transit Agency,Lump Sum,F. Lindqvist,CA,Completed,2022-05-01,2023-03-31,7620000,0.0864
+147,4,P-220147,Foundry Park Widening,Highway,State DOT,Unit Price,G. Marsh,CA,Completed,2022-06-01,2023-09-30,10310000,0.1106
+148,4,P-220148,Dover Mill Industrial Pad and Paving,Site Development,Private,Unit Price,A. Rivera,CA,Completed,2022-08-01,2024-05-31,16010000,0.1222
+149,4,P-220149,Union Grove Mill and Overlay,Highway,State DOT,Unit Price,K. Banerjee,CA,Completed,2022-09-01,2023-12-31,10760000,0.1154
+150,4,P-220150,Silver Lake Mill and Overlay,Highway,State DOT,Unit Price,F. Lindqvist,CA,Completed,2022-10-01,2023-07-31,8870000,0.1342
+151,4,P-220151,Kestrel Flats Reconstruction,Highway,State DOT,CM/GC,E. Haddad,CA,Completed,2022-12-01,2023-10-31,4230000,0.1622
+152,4,P-230152,Harbor Point Rail Yard Paving,Rail & Transit,Transit Agency,Design-Build,C. Okafor,CA,Completed,2023-02-01,2024-05-31,11450000,0.1007
+153,4,P-230153,Elk Meadow Taxiway Reconstruction,Airport,Federal,Lump Sum,G. Marsh,CA,Completed,2023-02-01,2024-05-31,18280000,0.1593
+154,4,P-230154,Timber Run Commercial Site Package,Site Development,Private,Design-Build,J. Whitfield,CA,Completed,2023-04-01,2023-09-30,4260000,0.1118
+155,4,P-230155,Dover Mill Interchange Improvements,Highway,State DOT,Unit Price,I. Delgado,CA,Completed,2023-05-01,2023-11-30,26400000,0.1536
+156,4,P-230156,Fox Hollow Industrial Pad and Paving,Site Development,Private,Lump Sum,L. Romero,CA,Completed,2023-06-01,2023-10-31,12750000,0.0882
+157,4,P-230157,Juniper Interchange Improvements,Highway,County or City,Unit Price,A. Rivera,CA,Completed,2023-07-01,2024-01-31,12660000,0.1582
+158,4,P-230158,Granite Bay Bridge Approach Paving,Highway,County or City,Design-Build,L. Romero,CA,Completed,2023-09-01,2024-02-29,15490000,0.1514
+159,4,P-230159,Union Grove Rail Yard Paving,Rail & Transit,Transit Agency,Unit Price,M. Sokol,CA,Completed,2023-10-01,2025-01-31,18430000,0.1155
+160,4,P-230160,Pine Bluff Reconstruction,Highway,State DOT,Unit Price,L. Romero,CA,Completed,2023-12-01,2025-09-30,8320000,0.1649
+161,4,P-240161,Eagle Pass Widening,Highway,State DOT,Unit Price,H. Tanaka,CA,Completed,2024-01-01,2024-05-31,17730000,0.1024
+162,4,P-240162,Alder Resurfacing,Highway,State DOT,Lump Sum,G. Marsh,CA,Completed,2024-02-01,2025-11-30,13380000,0.1503
+163,4,P-240163,Hickory Flat Chip Seal Program,Municipal,County or City,Unit Price,H. Tanaka,CA,Completed,2024-03-01,2024-10-31,17400000,0.104
+164,4,P-240164,Alder Mill and Overlay,Highway,County or City,Unit Price,F. Lindqvist,CA,Completed,2024-05-01,2025-10-31,40360000,0.1418
+165,4,P-240165,Fox Hollow Street Rehabilitation,Municipal,County or City,Lump Sum,J. Whitfield,CA,Completed,2024-06-01,2025-01-31,7960000,0.151
+166,4,P-240166,Dover Mill Widening,Highway,County or City,Unit Price,J. Whitfield,CA,Completed,2024-07-01,2025-05-31,13960000,0.1048
+167,4,P-240167,Fox Hollow Reconstruction,Highway,State DOT,CM/GC,K. Banerjee,CA,Completed,2024-09-01,2025-07-31,1340000,0.1629
+168,4,P-240168,Yellow Pine Reconstruction,Highway,County or City,Unit Price,D. Novak,CA,Completed,2024-10-01,2025-09-30,53100000,0.1534
+169,4,P-240169,Orchard Hill Resurfacing,Highway,State DOT,Lump Sum,O. Pruitt,CA,Completed,2024-11-01,2025-03-31,27450000,0.1153
+170,4,P-250170,Granite Bay Apron Expansion,Airport,Federal,Design-Build,G. Marsh,CA,Completed,2025-01-01,2025-08-31,7020000,0.1393
+171,4,P-250171,Silver Lake Widening,Highway,State DOT,Lump Sum,B. Chen,CA,Completed,2025-02-01,2025-12-31,20890000,0.0953
+172,4,P-250172,Alder Interchange Improvements,Highway,State DOT,Unit Price,L. Romero,CA,Completed,2025-03-01,2026-04-30,18310000,0.1499
+173,4,P-250173,Larkspur Utility and Paving,Municipal,County or City,Lump Sum,B. Chen,CA,Completed,2025-04-01,2025-12-31,8560000,0.1377
+174,4,P-250174,Juniper Runway Rehabilitation,Airport,Federal,Unit Price,K. Banerjee,CA,Active,2025-06-01,2027-04-30,13910000,0.0936
+175,4,P-250175,North Fork Logistics Park Site Work,Site Development,Private,Unit Price,G. Marsh,CA,Completed,2025-07-01,2026-07-31,23040000,0.0875
+176,4,P-250176,Copper Canyon Grade Crossing Program,Rail & Transit,Transit Agency,Design-Build,J. Whitfield,CA,Active,2025-08-01,2027-02-28,19290000,0.0872
+177,4,P-250177,Eagle Pass Runway Rehabilitation,Airport,Airport Authority,Design-Build,K. Banerjee,CA,Completed,2025-10-01,2026-07-31,41880000,0.1209
+178,4,P-250178,Willow Bend Street Rehabilitation,Municipal,County or City,Design-Build,F. Lindqvist,CA,Active,2025-11-01,2027-04-30,14680000,0.1311
+179,4,P-250179,Dover Mill Resurfacing,Highway,State DOT,Lump Sum,M. Sokol,CA,Active,2025-12-01,2026-12-31,12310000,0.1309
+180,4,P-260180,Pine Bluff Commercial Site Package,Site Development,Private,Lump Sum,N. Abara,CA,Active,2026-02-01,2027-05-31,71290000,0.1251
+181,4,P-260181,Foundry Park Reconstruction,Highway,State DOT,Design-Build,L. Romero,CA,Active,2026-03-01,2026-12-31,29720000,0.1272
+182,4,P-260182,Elk Meadow Resurfacing,Highway,State DOT,Unit Price,B. Chen,CA,Active,2026-05-01,2026-12-31,8150000,0.1538
+183,4,P-260183,Eagle Pass Bridge Approach Paving,Highway,State DOT,Unit Price,K. Banerjee,CA,Active,2026-05-01,2026-12-31,14620000,0.1362
+184,4,P-260184,Glacier View Mill and Overlay,Highway,State DOT,Lump Sum,A. Rivera,CA,Active,2026-07-01,2028-07-31,9040000,0.1606
+185,4,P-260185,Yellow Pine Downtown Streetscape,Municipal,County or City,Design-Build,D. Novak,CA,Active,2026-08-01,2028-04-30,35730000,0.0933
+186,4,P-260186,Maple Junction Chip Seal Program,Municipal,County or City,Unit Price,L. Romero,CA,Active,2026-10-01,2027-07-31,32060000,0.0887
+187,4,P-260187,Copper Canyon Chip Seal Program,Municipal,County or City,Lump Sum,H. Tanaka,CA,Active,2026-11-01,2027-12-31,22530000,0.1427
+188,5,P-220188,Lakeshore Subdivision Roads,Site Development,Private,Unit Price,C. Okafor,UT,Completed,2022-01-01,2022-06-30,12000000,0.1558
+189,5,P-220189,Alder Transit Corridor Civil Works,Rail & Transit,Transit Agency,CM/GC,M. Sokol,ID,Completed,2022-03-01,2022-08-31,20880000,0.1525
+190,5,P-220190,Quarry Road Bridge Approach Paving,Highway,State DOT,Lump Sum,J. Whitfield,WY,Completed,2022-04-01,2023-03-31,37110000,0.1041
+191,5,P-220191,Birch Creek Subdivision Roads,Site Development,Private,Unit Price,O. Pruitt,ID,Completed,2022-07-01,2024-04-30,6330000,0.146
+192,5,P-220192,Harbor Point Industrial Pad and Paving,Site Development,Private,Lump Sum,F. Lindqvist,WY,Completed,2022-08-01,2023-05-31,13130000,0.1587
+193,5,P-220193,Valley View Logistics Park Site Work,Site Development,Private,Lump Sum,O. Pruitt,WY,Completed,2022-10-01,2023-02-28,13750000,0.1387
+194,5,P-220194,Larkspur Mill and Overlay,Highway,State DOT,Lump Sum,P. Ivanov,WY,Completed,2022-12-01,2024-09-30,24030000,0.0952
+195,5,P-230195,Lakeshore Widening,Highway,State DOT,Design-Build,M. Sokol,ID,Completed,2023-01-01,2023-05-31,15420000,0.1462
+196,5,P-230196,Birch Creek Intersection Upgrade,Municipal,Private,Unit Price,E. Haddad,ID,Completed,2023-03-01,2023-10-31,19560000,0.111
+197,5,P-230197,Valley View Subdivision Roads,Site Development,Private,Unit Price,E. Haddad,UT,Completed,2023-06-01,2023-11-30,7690000,0.0908
+198,5,P-230198,Hickory Flat Commercial Site Package,Site Development,Private,Unit Price,I. Delgado,ID,Completed,2023-06-01,2024-11-30,29180000,0.1503
+199,5,P-230199,Timber Run Chip Seal Program,Municipal,County or City,Design-Build,A. Rivera,UT,Completed,2023-08-01,2025-05-31,50350000,0.0963
+200,5,P-230200,Alder Chip Seal Program,Municipal,County or City,Lump Sum,P. Ivanov,ID,Completed,2023-10-01,2024-05-31,28340000,0.102
+201,5,P-230201,Alder Rail Yard Paving,Rail & Transit,Private,Lump Sum,E. Haddad,WY,Completed,2023-12-01,2024-07-31,9460000,0.1254
+202,5,P-240202,Eagle Pass Reconstruction,Highway,State DOT,Unit Price,K. Banerjee,ID,Completed,2024-01-01,2025-06-30,8540000,0.1322
+203,5,P-240203,Yellow Pine Intersection Upgrade,Municipal,County or City,Unit Price,L. Romero,WY,Completed,2024-03-01,2024-08-31,4860000,0.1515
+204,5,P-240204,Granite Bay Resurfacing,Highway,State DOT,Unit Price,H. Tanaka,UT,Completed,2024-05-01,2025-03-31,14390000,0.1088
+205,5,P-240205,Iron Gate Grade Crossing Program,Rail & Transit,Private,Lump Sum,O. Pruitt,WY,Completed,2024-07-01,2024-12-31,25040000,0.1257
+206,5,P-240206,Iron Gate Mill and Overlay,Highway,State DOT,Unit Price,L. Romero,UT,Completed,2024-09-01,2025-08-31,5890000,0.1084
+207,5,P-240207,Harbor Point Resurfacing,Highway,State DOT,Lump Sum,C. Okafor,WY,Completed,2024-11-01,2026-08-31,66520000,0.1421
+208,5,P-240208,Red Mesa Widening,Highway,County or City,CM/GC,E. Haddad,WY,Completed,2024-12-01,2025-10-31,42590000,0.1455
+209,5,P-250209,Birch Creek Downtown Streetscape,Municipal,County or City,Unit Price,J. Whitfield,UT,Completed,2025-02-01,2025-09-30,24860000,0.1558
+210,5,P-250210,Pine Bluff Resurfacing,Highway,State DOT,Unit Price,O. Pruitt,ID,Completed,2025-04-01,2026-06-30,7240000,0.134
+211,5,P-250211,Dover Mill Utility and Paving,Municipal,County or City,CM/GC,G. Marsh,UT,Completed,2025-05-01,2026-03-31,15550000,0.0993
+212,5,P-250212,Alder Reconstruction,Highway,State DOT,Lump Sum,P. Ivanov,WY,Active,2025-07-01,2026-11-30,5460000,0.1207
+213,5,P-250213,Copper Canyon Bridge Approach Paving,Highway,State DOT,Unit Price,I. Delgado,ID,Completed,2025-09-01,2026-02-28,10730000,0.1523
+214,5,P-250214,Juniper Chip Seal Program,Municipal,County or City,Unit Price,N. Abara,ID,Active,2025-10-01,2027-03-31,9460000,0.1417
+215,5,P-260215,Lakeshore Street Rehabilitation,Municipal,Private,Design-Build,B. Chen,WY,Active,2026-01-01,2027-02-28,10180000,0.1586
+216,5,P-260216,Pine Bluff Intersection Upgrade,Municipal,County or City,Lump Sum,O. Pruitt,WY,Active,2026-02-01,2026-11-30,21070000,0.1647
+217,5,P-260217,Foundry Park Interchange Improvements,Highway,State DOT,Lump Sum,M. Sokol,WY,Active,2026-04-01,2027-12-31,31270000,0.0869
+218,5,P-260218,Elk Meadow Apron Expansion,Airport,Airport Authority,CM/GC,K. Banerjee,WY,Active,2026-06-01,2027-07-31,37200000,0.1531
+219,5,P-260219,Granite Bay Reconstruction,Highway,County or City,Design-Build,J. Whitfield,WY,Active,2026-06-01,2027-06-30,9460000,0.1005
+220,5,P-260220,Silver Lake Downtown Streetscape,Municipal,County or City,Design-Build,I. Delgado,ID,Active,2026-09-01,2028-10-31,13860000,0.0992
+221,5,P-260221,Valley View Taxiway Reconstruction,Airport,Airport Authority,Lump Sum,C. Okafor,ID,Active,2026-10-01,2027-09-30,86210000,0.1066
+222,6,P-220222,Iron Gate Commercial Site Package,Site Development,Private,Unit Price,E. Haddad,AK,Completed,2022-02-01,2022-07-31,4180000,0.1019
+223,6,P-220223,Timber Run Runway Rehabilitation,Airport,Airport Authority,Lump Sum,D. Novak,AK,Completed,2022-04-01,2023-05-31,19280000,0.1101
+224,6,P-220224,Harbor Point Mill and Overlay,Highway,County or City,Unit Price,L. Romero,AK,Completed,2022-05-01,2022-11-30,12590000,0.1158
+225,6,P-220225,Quarry Road Interchange Improvements,Highway,County or City,CM/GC,K. Banerjee,AK,Completed,2022-08-01,2024-05-31,17540000,0.0909
+226,6,P-220226,Alder Utility and Paving,Municipal,County or City,Lump Sum,N. Abara,AK,Completed,2022-10-01,2024-03-31,13470000,0.1518
+227,6,P-220227,Elk Meadow Interchange Improvements,Highway,State DOT,Unit Price,C. Okafor,AK,Completed,2022-12-01,2023-06-30,30060000,0.1355
+228,6,P-230228,Glacier View Utility and Paving,Municipal,County or City,CM/GC,K. Banerjee,AK,Completed,2023-02-01,2023-09-30,4540000,0.1622
+229,6,P-230229,Eagle Pass Mill and Overlay,Highway,State DOT,Unit Price,K. Banerjee,AK,Completed,2023-03-01,2023-07-31,25730000,0.1357
+230,6,P-230230,Valley View Mill and Overlay,Highway,County or City,Lump Sum,A. Rivera,AK,Completed,2023-06-01,2024-05-31,4940000,0.138
+231,6,P-230231,Harbor Point Commercial Site Package,Site Development,Private,CM/GC,A. Rivera,AK,Completed,2023-08-01,2024-01-31,7610000,0.1413
+232,6,P-230232,Granite Bay Commercial Site Package,Site Development,Private,Lump Sum,G. Marsh,AK,Completed,2023-10-01,2024-11-30,14100000,0.098
+233,6,P-230233,Red Mesa Industrial Pad and Paving,Site Development,Private,CM/GC,G. Marsh,AK,Completed,2023-11-01,2024-03-31,6690000,0.1503
+234,6,P-240234,Copper Canyon Reconstruction,Highway,State DOT,Unit Price,L. Romero,AK,Completed,2024-03-01,2025-04-30,16120000,0.0997
+235,6,P-240235,Glacier View Downtown Streetscape,Municipal,County or City,CM/GC,P. Ivanov,AK,Completed,2024-04-01,2025-07-31,17090000,0.0873
+236,6,P-240236,Maple Junction Resurfacing,Highway,State DOT,CM/GC,M. Sokol,AK,Completed,2024-06-01,2024-10-31,3960000,0.0974
+237,6,P-240237,Dover Mill Taxiway Reconstruction,Airport,Federal,Unit Price,O. Pruitt,AK,Completed,2024-08-01,2026-01-31,19690000,0.1418
+238,6,P-240238,Copper Canyon Runway Rehabilitation,Airport,Airport Authority,Unit Price,C. Okafor,AK,Completed,2024-10-01,2026-03-31,29590000,0.1554
+239,6,P-240239,Granite Bay Subdivision Roads,Site Development,Private,Unit Price,P. Ivanov,AK,Completed,2024-12-01,2026-01-31,40150000,0.1065
+240,6,P-250240,Alder Bridge Approach Paving,Highway,County or City,Unit Price,F. Lindqvist,AK,Completed,2025-02-01,2025-09-30,31110000,0.1239
+241,6,P-250241,Quarry Road Grade Crossing Program,Rail & Transit,Transit Agency,CM/GC,K. Banerjee,AK,Completed,2025-05-01,2026-01-31,4820000,0.1425
+242,6,P-250242,Maple Junction Reconstruction,Highway,State DOT,Lump Sum,J. Whitfield,AK,Completed,2025-06-01,2025-11-30,9910000,0.1056
+243,6,P-250243,Alder Commercial Site Package,Site Development,Private,CM/GC,I. Delgado,AK,Active,2025-08-01,2027-02-28,5780000,0.0915
+244,6,P-250244,Glacier View Resurfacing,Highway,County or City,Lump Sum,K. Banerjee,AK,Active,2025-11-01,2027-06-30,39230000,0.1098
+245,6,P-260245,Maple Junction Interchange Improvements,Highway,State DOT,Design-Build,D. Novak,AK,Completed,2026-01-01,2026-07-31,22870000,0.1075
+246,6,P-260246,Alder Widening,Highway,State DOT,Unit Price,G. Marsh,AK,Active,2026-03-01,2027-07-31,36180000,0.0918
+247,6,P-260247,Red Mesa Logistics Park Site Work,Site Development,Private,Unit Price,D. Novak,AK,Active,2026-05-01,2027-03-31,28780000,0.1097
+248,6,P-260248,Valley View Bridge Approach Paving,Highway,County or City,Unit Price,O. Pruitt,AK,Active,2026-06-01,2027-07-31,19900000,0.0993
+249,6,P-260249,Elk Meadow Widening,Highway,State DOT,Design-Build,H. Tanaka,AK,On Hold,2026-08-01,2028-08-31,68710000,0.1613
+250,6,P-260250,Kestrel Flats Widening,Highway,County or City,CM/GC,H. Tanaka,AK,On Hold,2026-10-01,2028-07-31,6230000,0.1318
+251,7,P-220251,Union Grove Bridge Approach Paving,Highway,State DOT,Design-Build,F. Lindqvist,IN,Completed,2022-05-01,2023-10-31,5360000,0.1393
+252,7,P-220252,Yellow Pine Resurfacing,Highway,State DOT,Lump Sum,N. Abara,TX,Completed,2022-09-01,2024-06-30,9740000,0.1439
+253,7,P-220253,Cedar Ridge Bridge Approach Paving,Highway,State DOT,Design-Build,F. Lindqvist,IN,Completed,2022-12-01,2024-03-31,14690000,0.1159
+254,7,P-230254,Silver Lake Bridge Approach Paving,Highway,County or City,Design-Build,G. Marsh,IN,Completed,2023-04-01,2024-07-31,14280000,0.1316
+255,7,P-230255,Harbor Point Widening,Highway,State DOT,Unit Price,N. Abara,OH,Completed,2023-08-01,2024-02-29,14640000,0.1481
+256,7,P-240256,Union Grove Runway Rehabilitation,Airport,Airport Authority,Unit Price,F. Lindqvist,IN,Completed,2024-02-01,2024-06-30,34980000,0.0871
+257,7,P-240257,Granite Bay Transit Corridor Civil Works,Rail & Transit,Private,Lump Sum,O. Pruitt,IN,Completed,2024-07-01,2025-04-30,10320000,0.0964
+258,7,P-240258,Silver Lake Resurfacing,Highway,State DOT,Lump Sum,K. Banerjee,TX,Completed,2024-09-01,2026-02-28,3610000,0.1035
+259,7,P-250259,Dover Mill Subdivision Roads,Site Development,Private,Unit Price,P. Ivanov,TX,Completed,2025-02-01,2026-05-31,8210000,0.112
+260,7,P-250260,Fox Hollow Widening,Highway,County or City,Unit Price,O. Pruitt,IN,Active,2025-08-01,2027-06-30,25590000,0.1153
+261,7,P-260261,Juniper Reconstruction,Highway,State DOT,CM/GC,P. Ivanov,IN,Active,2026-02-01,2027-07-31,13820000,0.1398
+262,7,P-260262,Yellow Pine Bridge Approach Paving,Highway,State DOT,Lump Sum,B. Chen,TX,Active,2026-03-01,2027-11-30,25310000,0.1609
+263,7,P-260263,Elk Meadow Street Rehabilitation,Municipal,Private,Unit Price,N. Abara,TX,Active,2026-10-01,2027-08-31,15350000,0.0898

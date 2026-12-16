@@ -1,0 +1,106 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "f3f90f49eb5de07519e4",
+  "displayName": "Data dictionary",
+  "displayOption": "FitToPage",
+  "height": 1080,
+  "width": 1920,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "image": {
+            "image": {
+              "name": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'bg-dictionary-7cb1d412.png'"
+                  }
+                }
+              },
+              "url": {
+                "expr": {
+                  "ResourcePackageItem": {
+                    "PackageName": "RegisteredResources",
+                    "PackageType": 1,
+                    "ItemName": "bg-dictionary-7cb1d412.png"
+                  }
+                }
+              },
+              "scaling": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Fit'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#000000'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "bf28a8677cc3551f6b3b",
+      "target": "f56332ce868eb0a7e260",
+      "type": "NoFilter"
+    },
+    {
+      "source": "69c50fa8a9552071023b",
+      "target": "f56332ce868eb0a7e260",
+      "type": "NoFilter"
+    },
+    {
+      "source": "7bf278b8bde316ad8e36",
+      "target": "f56332ce868eb0a7e260",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a7cd92b7d0769658efd6",
+      "target": "f56332ce868eb0a7e260",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a96f1a442f5a14991a4e",
+      "target": "f56332ce868eb0a7e260",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a96f1a442f5a14991a4e",
+      "target": "a7cd92b7d0769658efd6",
+      "type": "NoFilter"
+    }
+  ]
+}

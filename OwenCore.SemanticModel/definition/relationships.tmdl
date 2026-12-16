@@ -1,0 +1,133 @@
+relationship 'fct_Progress Month Date to dim_Date'
+	fromColumn: 'fct_Progress'.'Month Date'
+	toColumn: 'dim_Date'.'Date'
+
+relationship 'fct_Progress Company Key to dim_Company'
+	fromColumn: 'fct_Progress'.'Company Key'
+	toColumn: 'dim_Company'.'Company Key'
+
+relationship 'fct_Cost Month Date to dim_Date'
+	fromColumn: 'fct_Cost'.'Month Date'
+	toColumn: 'dim_Date'.'Date'
+
+relationship 'fct_Cost Company Key to dim_Company'
+	fromColumn: 'fct_Cost'.'Company Key'
+	toColumn: 'dim_Company'.'Company Key'
+
+relationship 'fct_Timesheet Month Date to dim_Date'
+	fromColumn: 'fct_Timesheet'.'Month Date'
+	toColumn: 'dim_Date'.'Date'
+
+relationship 'fct_Timesheet Company Key to dim_Company'
+	fromColumn: 'fct_Timesheet'.'Company Key'
+	toColumn: 'dim_Company'.'Company Key'
+
+relationship 'fct_Change Order Submitted Date to dim_Date'
+	fromColumn: 'fct_Change Order'.'Submitted Date'
+	toColumn: 'dim_Date'.'Date'
+
+relationship 'fct_Change Order Company Key to dim_Company'
+	fromColumn: 'fct_Change Order'.'Company Key'
+	toColumn: 'dim_Company'.'Company Key'
+
+relationship 'fct_Safety Event Event Date to dim_Date'
+	fromColumn: 'fct_Safety Event'.'Event Date'
+	toColumn: 'dim_Date'.'Date'
+
+relationship 'fct_Safety Event Company Key to dim_Company'
+	fromColumn: 'fct_Safety Event'.'Company Key'
+	toColumn: 'dim_Company'.'Company Key'
+
+relationship 'fct_Quality Test Test Date to dim_Date'
+	fromColumn: 'fct_Quality Test'.'Test Date'
+	toColumn: 'dim_Date'.'Date'
+
+relationship 'fct_Quality Test Company Key to dim_Company'
+	fromColumn: 'fct_Quality Test'.'Company Key'
+	toColumn: 'dim_Company'.'Company Key'
+
+relationship 'fct_Nonconformance Opened Date to dim_Date'
+	fromColumn: 'fct_Nonconformance'.'Opened Date'
+	toColumn: 'dim_Date'.'Date'
+
+relationship 'fct_Nonconformance Company Key to dim_Company'
+	fromColumn: 'fct_Nonconformance'.'Company Key'
+	toColumn: 'dim_Company'.'Company Key'
+
+relationship 'fct_Equipment Usage Month Date to dim_Date'
+	fromColumn: 'fct_Equipment Usage'.'Month Date'
+	toColumn: 'dim_Date'.'Date'
+
+relationship 'fct_Equipment Usage Company Key to dim_Company'
+	fromColumn: 'fct_Equipment Usage'.'Company Key'
+	toColumn: 'dim_Company'.'Company Key'
+
+relationship 'fct_Plant Production Production Date to dim_Date'
+	fromColumn: 'fct_Plant Production'.'Production Date'
+	toColumn: 'dim_Date'.'Date'
+
+relationship 'fct_Plant Production Company Key to dim_Company'
+	fromColumn: 'fct_Plant Production'.'Company Key'
+	toColumn: 'dim_Company'.'Company Key'
+
+relationship 'fct_Nonconformance Closed Date to dim_Date'
+	isActive: false
+	fromColumn: 'fct_Nonconformance'.'Closed Date'
+	toColumn: 'dim_Date'.'Date'
+
+relationship 'fct_Progress Project Key to dim_Project'
+	fromColumn: 'fct_Progress'.'Project Key'
+	toColumn: 'dim_Project'.'Project Key'
+
+relationship 'fct_Cost Project Key to dim_Project'
+	fromColumn: 'fct_Cost'.'Project Key'
+	toColumn: 'dim_Project'.'Project Key'
+
+relationship 'fct_Timesheet Project Key to dim_Project'
+	fromColumn: 'fct_Timesheet'.'Project Key'
+	toColumn: 'dim_Project'.'Project Key'
+
+relationship 'fct_Change Order Project Key to dim_Project'
+	fromColumn: 'fct_Change Order'.'Project Key'
+	toColumn: 'dim_Project'.'Project Key'
+
+relationship 'fct_Safety Event Project Key to dim_Project'
+	fromColumn: 'fct_Safety Event'.'Project Key'
+	toColumn: 'dim_Project'.'Project Key'
+
+relationship 'fct_Quality Test Project Key to dim_Project'
+	fromColumn: 'fct_Quality Test'.'Project Key'
+	toColumn: 'dim_Project'.'Project Key'
+
+relationship 'fct_Nonconformance Project Key to dim_Project'
+	fromColumn: 'fct_Nonconformance'.'Project Key'
+	toColumn: 'dim_Project'.'Project Key'
+
+relationship 'fct_Cost Cost Code Key to dim_Cost Code'
+	fromColumn: 'fct_Cost'.'Cost Code Key'
+	toColumn: 'dim_Cost Code'.'Cost Code Key'
+
+relationship 'fct_Timesheet Craft Key to dim_Craft'
+	fromColumn: 'fct_Timesheet'.'Craft Key'
+	toColumn: 'dim_Craft'.'Craft Key'
+
+relationship 'fct_Safety Event Event Type Key to dim_Event Type'
+	fromColumn: 'fct_Safety Event'.'Event Type Key'
+	toColumn: 'dim_Event Type'.'Event Type Key'
+
+relationship 'fct_Quality Test Test Type Key to dim_Test Type'
+	fromColumn: 'fct_Quality Test'.'Test Type Key'
+	toColumn: 'dim_Test Type'.'Test Type Key'
+
+relationship 'fct_Equipment Usage Equipment Key to dim_Equipment'
+	fromColumn: 'fct_Equipment Usage'.'Equipment Key'
+	toColumn: 'dim_Equipment'.'Equipment Key'
+
+relationship 'fct_Plant Production Plant Key to dim_Plant'
+	fromColumn: 'fct_Plant Production'.'Plant Key'
+	toColumn: 'dim_Plant'.'Plant Key'
+
+relationship 'fct_Plant Production Material Key to dim_Material'
+	fromColumn: 'fct_Plant Production'.'Material Key'
+	toColumn: 'dim_Material'.'Material Key'
+

@@ -1,0 +1,41 @@
+/// Operating companies in the concept portfolio. Filters every fact table.
+table 'dim_Company'
+	lineageTag: d4a319f4-6633-51a4-8e50-414f37bd2c7d
+
+	/// Surrogate key.
+	column 'Company Key'
+		dataType: int64
+		isHidden
+		isKey
+		isAvailableInMdx: false
+		lineageTag: 30f935b8-72d8-574b-8678-ac9ee65d83f2
+		summarizeBy: none
+		sourceColumn: Company Key
+
+	/// Operating company name.
+	column 'Company'
+		dataType: string
+		lineageTag: 4f7319b2-0632-5884-8053-cdc9a547632f
+		summarizeBy: none
+		sourceColumn: Company
+
+	/// Region used for reporting.
+	column 'Region'
+		dataType: string
+		lineageTag: 1d276705-ede3-50a2-a6ca-38652affef75
+		summarizeBy: none
+		sourceColumn: Region
+
+	partition 'dim_Company' = m
+		mode: import
+		source =
+				// Loads the list of companies and their regions.
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\company.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"Company Key", Int64.Type}, {"Company", type text}, {"Region", type text}}, "en-US"),
+				    Selected = Table.SelectColumns(Typed, {"Company Key", "Company", "Region"})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

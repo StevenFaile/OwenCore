@@ -1,0 +1,113 @@
+/// One row per table, column, measure, calculation item, relationship and role. Rebuilt by the project's build script whenever the model changes.
+table 'Data Dictionary'
+	lineageTag: 0fa86f78-eba2-5b7a-afd4-3648f1ee43b5
+
+	/// Sort order of the dictionary.
+	column 'Row Order'
+		dataType: int64
+		formatString: 0
+		lineageTag: e2d55a2e-2578-5652-ad8e-46af49da51ed
+		summarizeBy: none
+		sourceColumn: Row Order
+
+	/// Table the object belongs to.
+	column 'Table'
+		dataType: string
+		lineageTag: c598b2cb-cb85-5332-b03a-fe66352fa64c
+		summarizeBy: none
+		sourceColumn: Table
+		sortByColumn: 'Table Order'
+
+	/// Display folder for measures, or the object group.
+	column 'Section'
+		dataType: string
+		lineageTag: 3c6c244d-0f0f-51a4-945d-1722ab95e64c
+		summarizeBy: none
+		sourceColumn: Section
+
+	/// Table, Column, Measure, Calculation item, Relationship or Role.
+	column 'Kind'
+		dataType: string
+		lineageTag: 2971a9ed-60e2-57c3-b504-dcb516ba551e
+		summarizeBy: none
+		sourceColumn: Kind
+		sortByColumn: 'Kind Order'
+
+	/// Object name.
+	column 'Field'
+		dataType: string
+		lineageTag: 7e012334-5c21-5724-8c57-49847bce42b0
+		summarizeBy: none
+		sourceColumn: Field
+
+	/// Data type of a column.
+	column 'Data Type'
+		dataType: string
+		lineageTag: 1bdf07b9-a6d6-5531-bebc-5189d207f433
+		summarizeBy: none
+		sourceColumn: Data Type
+
+	/// What the object means.
+	column 'Description'
+		dataType: string
+		lineageTag: 9634c6d7-3516-5211-abc7-a6f657a930b6
+		summarizeBy: none
+		sourceColumn: Description
+
+	/// Visible or Hidden in the field list.
+	column 'Visibility'
+		dataType: string
+		lineageTag: e52f43ab-e973-5cd6-acee-fc852fb73897
+		summarizeBy: none
+		sourceColumn: Visibility
+
+	/// Format string.
+	column 'Format'
+		dataType: string
+		lineageTag: a794ac59-eefe-5a2e-b6b2-050d4c95cfda
+		summarizeBy: none
+		sourceColumn: Format
+
+	/// DAX, source column or rule.
+	column 'Definition'
+		dataType: string
+		lineageTag: d3a6755b-93e1-575f-9362-4e2a0181ee74
+		summarizeBy: none
+		sourceColumn: Definition
+
+	/// Where it is used and what feeds it, down to the source file.
+	column 'Lineage'
+		dataType: string
+		lineageTag: 35e419a1-4381-51fb-bbdf-2204bc2b5296
+		summarizeBy: none
+		sourceColumn: Lineage
+
+	/// Sort key for Table.
+	column 'Table Order'
+		dataType: int64
+		isHidden
+		lineageTag: bd817e58-cdfd-53a7-92df-e50ad8a137cb
+		summarizeBy: none
+		sourceColumn: Table Order
+
+	/// Sort key for Kind.
+	column 'Kind Order'
+		dataType: int64
+		isHidden
+		lineageTag: 4540066e-41e4-5f5e-a56b-ccd071d91672
+		summarizeBy: none
+		sourceColumn: Kind Order
+
+	partition 'Data Dictionary' = m
+		mode: import
+		source =
+				// Loads the list of every table, column and calculation shown on the Data dictionary page.
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\dictionary.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"Row Order", Int64.Type}, {"Table", type text}, {"Section", type text}, {"Kind", type text}, {"Field", type text}, {"Data Type", type text}, {"Description", type text}, {"Visibility", type text}, {"Format", type text}, {"Definition", type text}, {"Lineage", type text}, {"Table Order", Int64.Type}, {"Kind Order", Int64.Type}}, "en-US"),
+				    Selected = Table.SelectColumns(Typed, {"Row Order", "Table", "Section", "Kind", "Field", "Data Type", "Description", "Visibility", "Format", "Definition", "Lineage", "Table Order", "Kind Order"})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

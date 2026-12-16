@@ -1,0 +1,17 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "9b6e3f541fbec6b26fdb",
+  "position": {
+    "x": 0,
+    "y": 0,
+    "z": 200,
+    "height": 770,
+    "width": 1124,
+    "tabOrder": 20
+  },
+  "visualGroup": {
+    "displayName": "Star schema",
+    "groupMode": "ScaleMode"
+  },
+  "parentGroupName": "4c09b59a5eb05bebe426"
+}

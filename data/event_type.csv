@@ -1,0 +1,8 @@
+Event Type Key,Event Type,Event Class,Is Recordable,Is DART,Is Lost Time
+1,Safety Observation,Leading Indicator,0,0,0
+2,Near Miss,Leading Indicator,0,0,0
+3,First Aid,Non-Recordable,0,0,0
+4,Property Damage,Non-Recordable,0,0,0
+5,Medical Treatment,Recordable,1,0,0
+6,Restricted Duty,Recordable,1,1,0
+7,Lost Time,Recordable,1,1,1

@@ -1,0 +1,47 @@
+Row Order,Category,Category Order,Term,Stands For,Meaning,How Calculated,How To Read
+1,Cost & Schedule,1,PV,Planned value,Budgeted cost of the work scheduled to be done by now.,Budget for scheduled work,The plan to compare against.
+2,Cost & Schedule,1,EV,Earned value,Budgeted cost of the work actually done.,Budget for completed work,What the progress is worth against budget.
+3,Cost & Schedule,1,AC,Actual cost,What the completed work really cost.,Cost incurred,Compare with earned value.
+4,Cost & Schedule,1,CPI,Cost performance index,Cost efficiency of the work done.,EV / AC,1.00 is on budget. Below 1.00 is over budget.
+5,Cost & Schedule,1,SPI,Schedule performance index,Progress against the schedule.,EV / PV,1.00 is on plan. Below 1.00 is behind.
+6,Cost & Schedule,1,BAC,Budget at completion,"Total cost budget, including approved change orders.",Original cost budget + approved change order cost,The budget the job is measured against.
+7,Cost & Schedule,1,TCPI,To-complete performance index,Cost efficiency needed on the remaining work to finish on budget.,(BAC - EV) / (BAC - AC),Above 1.00 means the rest must run better than budget.
+8,Cost & Schedule,1,Open job,,A job not completed at the end of the selected period. On Hold jobs count as open.,Status and last progress month,"Risk, TCPI, billing and change order cards use open jobs."
+9,Cost & Schedule,1,At risk,,An open job that is well over budget or well behind schedule.,CPI to date under 0.95 or SPI to date under 0.90,Cutoff assumed for this concept report.
+10,Cost & Schedule,1,Watch,,An open job that is slipping but not yet at risk.,CPI to date under 0.98 or SPI to date under 0.95,Cutoff assumed for this concept report.
+11,Financial,2,Contract revenue,,Revenue earned as project work is completed. Excludes plant material sales.,Revenue earned by percent complete,Activity delivered in the period.
+12,Financial,2,Gross margin,,"Revenue left after cost, as a share of revenue.",(Revenue - actual cost) / revenue,Higher is better.
+13,Financial,2,Forecast margin,,Margin expected when the job is complete.,(Forecast revenue - forecast cost) / forecast revenue,Compare with the margin at award.
+14,Financial,2,Margin fade,,Change in expected margin since the job was won.,"Forecast margin - margin at award, in points",Negative means expected profit is shrinking.
+15,Financial,2,Backlog,,Contracted revenue not yet earned.,Forecast revenue - revenue to date,Work still ahead.
+16,Financial,2,Months of backlog,,How long the backlog would last at the recent pace.,"Backlog / average monthly revenue, last 12 months",Low values signal a need for new work.
+17,Financial,2,Under-billed,,Work earned but not yet invoiced.,"Revenue to date - billed to date, where positive",Ties up cash.
+18,Financial,2,CO,Change order,A change to a contract's scope or price.,Counted and valued by status,Pending means not yet approved.
+19,Safety,3,Recordable,Recordable incident,A work injury or illness that must be logged under OSHA-style rules.,Count of cases,Lower is better.
+20,Safety,3,TRIR,Total recordable incident rate,"Recordable cases per 200,000 hours, about 100 full-time workers for a year.","Recordables x 200,000 / hours",Lower is better. The 1.50 target is assumed.
+21,Safety,3,DART,"Days away, restricted or transferred","Rate of cases serious enough to cause time off, restricted duty or a job transfer.","DART cases x 200,000 / hours",Lower is better.
+22,Safety,3,LTIR,Lost time incident rate,Rate of cases that caused time away from work.,"Lost time cases x 200,000 / hours",Lower is better.
+23,Safety,3,Near miss,,An event that could have caused harm but did not.,"Near misses x 200,000 / hours",More reports suggest better reporting.
+24,Safety,3,Leading indicators,,Reports made before anyone is hurt: near misses and safety observations.,(Near misses + observations) / recordables,Higher suggests active prevention.
+25,Safety,3,Rolling 12 months,,The latest 12 months taken together.,Rate over the last 12 months,Smooths noisy monthly rates.
+26,Quality,4,Test pass rate,,Share of material and field tests that passed.,Tests passed / tests taken,Higher is better. Targets are assumed.
+27,Quality,4,NCR,Nonconformance report,A record of work or material that does not meet the specification.,"Counted as opened, closed and open",Fewer open reports is better.
+28,Quality,4,Days to close,,Time taken to resolve a nonconformance report.,Average days from opened to closed,Lower is better.
+29,Quality,4,Rework cost,,Cost of correcting nonconforming work.,Sum of rework cost,Lower is better.
+30,Equipment & Materials,5,Utilization,,How much of the available equipment time was used.,Operating hours / available hours,The 62% target is assumed.
+31,Equipment & Materials,5,Downtime,,Share of available time equipment was out of service.,Downtime hours / available hours,Lower is better.
+32,Equipment & Materials,5,Plan attainment,,Plant output against the production plan.,Tons produced / tons planned,100% means on plan.
+33,Equipment & Materials,5,Uptime,,Share of scheduled time a plant was running.,Run hours / scheduled hours,Higher is better.
+34,Equipment & Materials,5,RAP,Recycled (reclaimed) asphalt pavement,Old asphalt reused in new asphalt mix.,RAP tons / asphalt mix tons,Higher means more recycled content.
+35,Equipment & Materials,5,Reject rate,,Share of plant output rejected.,Rejected tons / tons produced,Lower is better.
+36,Workforce,6,Headcount,,People on timesheets in the latest month of the selection.,Latest monthly headcount,Not added across months.
+37,Workforce,6,Overtime share,,Portion of hours worked as overtime.,Overtime hours / labor hours,High values can add cost and fatigue.
+38,Workforce,6,Burdened labor cost,,Labor cost using hourly rates that include benefits and taxes.,Hours x burdened hourly rate,Hidden from the Field Operations role.
+39,Time,7,PY,Prior year,The same dates one year earlier.,Dates shifted back one year,Partial years compare with the same partial year.
+40,Time,7,YoY,Year over year,Change against the prior year.,(Current - PY) / PY,Positive means growth.
+41,Time,7,YTD,Year to date,Total from January through the selected date.,Running total within the year,Shows progress through the year.
+42,Time,7,Rolling 3M Avg,Three-month rolling average,Average of the latest three months.,Three months / 3,Smooths month-to-month swings.
+43,Model & Security,8,Star schema,,Fact tables of events and amounts joined to shared dimension tables used for filtering.,fct_ and dim_ table prefixes,Keeps filtering simple and predictable.
+44,Model & Security,8,Calculation group,,One time calculation applied to many measures.,Time View and Trend Mode,Avoids a separate copy of every measure.
+45,Model & Security,8,RLS,Row-level security,Limits which rows a user can see.,Security roles,"For example, one operating company only."
+46,Model & Security,8,OLS,Object-level security,Hides tables or columns from a role.,Security roles,"For example, pay rates."

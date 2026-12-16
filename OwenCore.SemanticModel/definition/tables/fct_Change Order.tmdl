@@ -1,0 +1,86 @@
+/// One row per change order.
+table 'fct_Change Order'
+	lineageTag: 21c75829-dc9a-54b6-9a0c-e4d4c05cafae
+
+	/// Change order number.
+	column 'Change Order Number'
+		dataType: string
+		lineageTag: 46dbdc65-65e7-5220-aeeb-a979b007d9c2
+		summarizeBy: none
+		sourceColumn: Change Order Number
+
+	/// Date submitted to the owner.
+	column 'Submitted Date'
+		dataType: dateTime
+		isHidden
+		formatString: mmm d, yyyy
+		isAvailableInMdx: false
+		lineageTag: 0ceb34b5-ee56-5920-a92c-21354e9d0fe8
+		summarizeBy: none
+		sourceColumn: Submitted Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Key to the dim_Company table.
+	column 'Company Key'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 182c969b-11b3-5bd2-a924-9b66a955708f
+		summarizeBy: none
+		sourceColumn: Company Key
+
+	/// Key to the dim_Project table.
+	column 'Project Key'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 0d889089-9f2b-59ed-9886-10d90ef18271
+		summarizeBy: none
+		sourceColumn: Project Key
+
+	/// Approved, Pending or Rejected.
+	column 'Change Order Status'
+		dataType: string
+		lineageTag: 588dc630-9254-5e0b-bb08-8190bf2d2c3f
+		summarizeBy: none
+		sourceColumn: Change Order Status
+
+	/// Why the change was raised.
+	column 'Change Reason'
+		dataType: string
+		lineageTag: e75d11f3-6fc2-5e67-b971-a9c466362bbd
+		summarizeBy: none
+		sourceColumn: Change Reason
+
+	/// Contract value change requested.
+	column 'Revenue Amount'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 459ce5f6-c718-55bc-9506-df0722a0533d
+		summarizeBy: none
+		sourceColumn: Revenue Amount
+
+	/// Estimated cost of the change.
+	column 'Cost Amount'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 165da32f-e84e-59d9-b179-895469f25440
+		summarizeBy: none
+		sourceColumn: Cost Amount
+
+	partition 'fct_Change Order' = m
+		mode: import
+		source =
+				// Loads change orders: requested changes to a job's price and cost.
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\fact_change_order.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"Change Order Number", type text}, {"Submitted Date", type date}, {"Company Key", Int64.Type}, {"Project Key", Int64.Type}, {"Change Order Status", type text}, {"Change Reason", type text}, {"Revenue Amount", Currency.Type}, {"Cost Amount", Currency.Type}}, "en-US"),
+				    Selected = Table.SelectColumns(Typed, {"Change Order Number", "Submitted Date", "Company Key", "Project Key", "Change Order Status", "Change Reason", "Revenue Amount", "Cost Amount"})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,47 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table 'Load Log'
+ref table 'dim_Date'
+ref table 'dim_Company'
+ref table 'dim_Project'
+ref table 'dim_Cost Code'
+ref table 'dim_Craft'
+ref table 'dim_Event Type'
+ref table 'dim_Test Type'
+ref table 'dim_Equipment'
+ref table 'dim_Plant'
+ref table 'dim_Material'
+ref table 'fct_Progress'
+ref table 'fct_Cost'
+ref table 'fct_Timesheet'
+ref table 'fct_Change Order'
+ref table 'fct_Safety Event'
+ref table 'fct_Quality Test'
+ref table 'fct_Nonconformance'
+ref table 'fct_Equipment Usage'
+ref table 'fct_Plant Production'
+ref table 'User Access'
+ref table 'Evidence'
+ref table 'Terminology'
+ref table 'Data Dictionary'
+ref table '_Measures'
+ref table 'Time View'
+ref table 'Trend Mode'
+
+ref role 'Company Manager'
+ref role 'Southeast Region'
+ref role 'Field Operations'
+
+ref cultureInfo en-US

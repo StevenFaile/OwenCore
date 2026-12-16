@@ -1,0 +1,74 @@
+/// Test counts by project, test type and date.
+table 'fct_Quality Test'
+	lineageTag: 4c70c58b-7f4f-5176-93e2-82cff726e3fd
+
+	/// Date of testing.
+	column 'Test Date'
+		dataType: dateTime
+		isHidden
+		formatString: mmm d, yyyy
+		isAvailableInMdx: false
+		lineageTag: 0eb55a4c-0277-53d2-84c2-57783ba79af9
+		summarizeBy: none
+		sourceColumn: Test Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Key to the dim_Company table.
+	column 'Company Key'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 900a5a6d-960e-5753-890a-5032187cd576
+		summarizeBy: none
+		sourceColumn: Company Key
+
+	/// Key to the dim_Project table.
+	column 'Project Key'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 9ceda7e9-5897-57e1-940c-9bb0cb6f32ae
+		summarizeBy: none
+		sourceColumn: Project Key
+
+	/// Key to the dim_Test Type table.
+	column 'Test Type Key'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 33ba807a-b8ea-541d-b34c-9bae13032fbb
+		summarizeBy: none
+		sourceColumn: Test Type Key
+
+	/// Number of tests.
+	column 'Tests Taken'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: c05d754e-e2d8-5d96-b853-a99b88d89385
+		summarizeBy: none
+		sourceColumn: Tests Taken
+
+	/// Number of tests that passed.
+	column 'Tests Passed'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 7e44c58d-2bd0-5fe6-9b02-0e5b3fcdb902
+		summarizeBy: none
+		sourceColumn: Tests Passed
+
+	partition 'fct_Quality Test' = m
+		mode: import
+		source =
+				// Loads quality test counts: how many were run and how many passed.
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\fact_quality_test.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"Test Date", type date}, {"Company Key", Int64.Type}, {"Project Key", Int64.Type}, {"Test Type Key", Int64.Type}, {"Tests Taken", Int64.Type}, {"Tests Passed", Int64.Type}}, "en-US"),
+				    Selected = Table.SelectColumns(Typed, {"Test Date", "Company Key", "Project Key", "Test Type Key", "Tests Taken", "Tests Passed"})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

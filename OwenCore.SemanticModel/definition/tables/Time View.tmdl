@@ -1,0 +1,154 @@
+/// Calculation group: applies a time view to any measure on the page. Text and color measures pass through unchanged.
+table 'Time View'
+	lineageTag: 213a85f1-5178-5f90-a85c-472194a22c66
+
+	calculationGroup
+		precedence: 20
+
+		/// The measure as filtered.
+		calculationItem 'Current' = ```
+				// Shows the figure as it is.
+				SELECTEDMEASURE ()
+				```
+
+		/// Month to date.
+		calculationItem 'MTD' = ```
+				// Time view: Total from the start of the month.
+				// Text and color labels are left alone, and nothing past the latest data is counted.
+				VAR _name = SELECTEDMEASURENAME ()
+				VAR _passThrough =
+				    RIGHT ( _name, 4 ) = "Text" || RIGHT ( _name, 5 ) = "Color" || _name IN { "As Of Date", "Period End", "Dictionary Check", "Open Job Flag", "Pass Rate Chart Title" }
+				VAR _asOf = [As Of Date]
+				VAR _dates = CALCULATETABLE ( VALUES ( 'dim_Date'[Date] ), KEEPFILTERS ( 'dim_Date'[Date] <= _asOf ) )
+				RETURN
+				    IF (
+				        _passThrough,
+				        SELECTEDMEASURE (),
+				        CALCULATE ( SELECTEDMEASURE (), DATESMTD ( _dates ) )
+				    )
+				```
+
+		/// Quarter to date.
+		calculationItem 'QTD' = ```
+				// Time view: Total from the start of the quarter.
+				// Text and color labels are left alone, and nothing past the latest data is counted.
+				VAR _name = SELECTEDMEASURENAME ()
+				VAR _passThrough =
+				    RIGHT ( _name, 4 ) = "Text" || RIGHT ( _name, 5 ) = "Color" || _name IN { "As Of Date", "Period End", "Dictionary Check", "Open Job Flag", "Pass Rate Chart Title" }
+				VAR _asOf = [As Of Date]
+				VAR _dates = CALCULATETABLE ( VALUES ( 'dim_Date'[Date] ), KEEPFILTERS ( 'dim_Date'[Date] <= _asOf ) )
+				RETURN
+				    IF (
+				        _passThrough,
+				        SELECTEDMEASURE (),
+				        CALCULATE ( SELECTEDMEASURE (), DATESQTD ( _dates ) )
+				    )
+				```
+
+		/// Year to date.
+		calculationItem 'YTD' = ```
+				// Time view: Total from January 1.
+				// Text and color labels are left alone, and nothing past the latest data is counted.
+				VAR _name = SELECTEDMEASURENAME ()
+				VAR _passThrough =
+				    RIGHT ( _name, 4 ) = "Text" || RIGHT ( _name, 5 ) = "Color" || _name IN { "As Of Date", "Period End", "Dictionary Check", "Open Job Flag", "Pass Rate Chart Title" }
+				VAR _asOf = [As Of Date]
+				VAR _dates = CALCULATETABLE ( VALUES ( 'dim_Date'[Date] ), KEEPFILTERS ( 'dim_Date'[Date] <= _asOf ) )
+				RETURN
+				    IF (
+				        _passThrough,
+				        SELECTEDMEASURE (),
+				        CALCULATE ( SELECTEDMEASURE (), DATESYTD ( _dates ) )
+				    )
+				```
+
+		/// Same dates one year earlier.
+		calculationItem 'Prior Year (Jan to Nov 2025)' = ```
+				// Time view: The same period one year earlier.
+				// Text and color labels are left alone, and nothing past the latest data is counted.
+				VAR _name = SELECTEDMEASURENAME ()
+				VAR _passThrough =
+				    RIGHT ( _name, 4 ) = "Text" || RIGHT ( _name, 5 ) = "Color" || _name IN { "As Of Date", "Period End", "Dictionary Check", "Open Job Flag", "Pass Rate Chart Title" }
+				VAR _asOf = [As Of Date]
+				VAR _dates = CALCULATETABLE ( VALUES ( 'dim_Date'[Date] ), KEEPFILTERS ( 'dim_Date'[Date] <= _asOf ) )
+				RETURN
+				    IF (
+				        _passThrough,
+				        SELECTEDMEASURE (),
+				        CALCULATE ( SELECTEDMEASURE (), DATEADD ( _dates, -1, YEAR ) )
+				    )
+				```
+
+		/// Current less prior year.
+		calculationItem 'YoY Change' = ```
+				// Time view: This period minus the same period last year.
+				// Text and color labels are left alone, and nothing past the latest data is counted.
+				VAR _name = SELECTEDMEASURENAME ()
+				VAR _passThrough =
+				    RIGHT ( _name, 4 ) = "Text" || RIGHT ( _name, 5 ) = "Color" || _name IN { "As Of Date", "Period End", "Dictionary Check", "Open Job Flag", "Pass Rate Chart Title" }
+				VAR _asOf = [As Of Date]
+				VAR _dates = CALCULATETABLE ( VALUES ( 'dim_Date'[Date] ), KEEPFILTERS ( 'dim_Date'[Date] <= _asOf ) )
+				RETURN
+				    IF (
+				        _passThrough,
+				        SELECTEDMEASURE (),
+				        VAR _cur = SELECTEDMEASURE ()
+				        VAR _py = CALCULATE ( SELECTEDMEASURE (), DATEADD ( _dates, -1, YEAR ) )
+				        RETURN IF ( NOT ISBLANK ( _py ), _cur - _py )
+				    )
+				```
+
+		/// Percent change against the prior year.
+		calculationItem 'YoY %' = ```
+				// Time view: Percent up or down from the same period last year.
+				// Text and color labels are left alone, and nothing past the latest data is counted.
+				VAR _name = SELECTEDMEASURENAME ()
+				VAR _passThrough =
+				    RIGHT ( _name, 4 ) = "Text" || RIGHT ( _name, 5 ) = "Color" || _name IN { "As Of Date", "Period End", "Dictionary Check", "Open Job Flag", "Pass Rate Chart Title" }
+				VAR _asOf = [As Of Date]
+				VAR _dates = CALCULATETABLE ( VALUES ( 'dim_Date'[Date] ), KEEPFILTERS ( 'dim_Date'[Date] <= _asOf ) )
+				RETURN
+				    IF (
+				        _passThrough,
+				        SELECTEDMEASURE (),
+				        VAR _py = CALCULATE ( SELECTEDMEASURE (), DATEADD ( _dates, -1, YEAR ) )
+				        RETURN DIVIDE ( SELECTEDMEASURE () - _py, _py )
+				    )
+				```
+			formatStringDefinition =
+					// Shows a percent change with a plus or minus sign.
+					IF ( RIGHT ( SELECTEDMEASURENAME (), 4 ) = "Text" || RIGHT ( SELECTEDMEASURENAME (), 5 ) = "Color", SELECTEDMEASUREFORMATSTRING (), "+0.0%;-0.0%;0.0%" )
+
+		/// Twelve months ending at the end of the selection.
+		calculationItem 'Rolling 12M' = ```
+				// Time view: Total of the latest 12 months.
+				// Text and color labels are left alone, and nothing past the latest data is counted.
+				VAR _name = SELECTEDMEASURENAME ()
+				VAR _passThrough =
+				    RIGHT ( _name, 4 ) = "Text" || RIGHT ( _name, 5 ) = "Color" || _name IN { "As Of Date", "Period End", "Dictionary Check", "Open Job Flag", "Pass Rate Chart Title" }
+				VAR _asOf = [As Of Date]
+				VAR _dates = CALCULATETABLE ( VALUES ( 'dim_Date'[Date] ), KEEPFILTERS ( 'dim_Date'[Date] <= _asOf ) )
+				RETURN
+				    IF (
+				        _passThrough,
+				        SELECTEDMEASURE (),
+				        CALCULATE ( SELECTEDMEASURE (), DATESINPERIOD ( 'dim_Date'[Date], MAXX ( _dates, 'dim_Date'[Date] ), -12, MONTH ) )
+				    )
+				```
+
+	/// Select a time view.
+	column 'Time View'
+		dataType: string
+		lineageTag: 3894013d-e859-5535-86de-56b5e9e9ad64
+		summarizeBy: none
+		sourceColumn: Name
+		sortByColumn: Ordinal
+
+	/// Sort order of the items.
+	column Ordinal
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 387bdf31-59d3-5cd6-bbb1-4e9fd91c3276
+		summarizeBy: none
+		sourceColumn: Ordinal

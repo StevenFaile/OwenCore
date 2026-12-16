@@ -1,0 +1,45 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json",
+  "displayName": "Job detail: close about",
+  "name": "502bcc5f0999c5a6008b",
+  "options": {
+    "targetVisualNames": [
+      "b30e3494ae8bdb77220d",
+      "f54a3d8723a37cdd9afa",
+      "e7a0bdfff2b8bc91b1c1",
+      "6ab6e00299bd39e0402d",
+      "68b39f648789327b3303"
+    ],
+    "suppressData": true,
+    "suppressDisplay": false,
+    "suppressActiveSection": false,
+    "applyOnlyToTargetVisuals": true
+  },
+  "explorationState": {
+    "version": "1.3",
+    "activeSection": "54cd2f4190f2ee10ca98",
+    "sections": {
+      "54cd2f4190f2ee10ca98": {
+        "visualContainers": {
+          "b30e3494ae8bdb77220d": {
+            "singleVisual": {}
+          },
+          "f54a3d8723a37cdd9afa": {
+            "singleVisual": {}
+          },
+          "e7a0bdfff2b8bc91b1c1": {
+            "singleVisual": {}
+          },
+          "6ab6e00299bd39e0402d": {
+            "singleVisual": {}
+          }
+        },
+        "visualContainerGroups": {
+          "68b39f648789327b3303": {
+            "isHidden": true
+          }
+        }
+      }
+    }
+  }
+}

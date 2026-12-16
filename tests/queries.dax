@@ -1,0 +1,72 @@
+// name: Revenue, all years
+EVALUATE
+ROW ( "v", [Revenue] )
+
+// name: Revenue year to date
+EVALUATE
+ROW ( "v", CALCULATE ( [Revenue YTD], 'dim_Date'[Year] = 2026 ) )
+
+// name: Revenue, prior year
+EVALUATE
+ROW ( "v", CALCULATE ( [Revenue PY], 'dim_Date'[Year] = 2026 ) )
+
+// name: Revenue, rolling 12 months by month
+EVALUATE
+SUMMARIZECOLUMNS ( 'dim_Date'[Month Year], "v", [Revenue Rolling 12M] )
+
+// name: Time View, all eight items
+EVALUATE
+SUMMARIZECOLUMNS ( 'Time View'[Time View], TREATAS ( { 2026 }, 'dim_Date'[Year] ), "v", [Revenue] )
+
+// name: Gross margin by company
+EVALUATE
+SUMMARIZECOLUMNS ( 'dim_Company'[Company], "v", [Gross Margin %] )
+
+// name: CPI and SPI to date by job
+EVALUATE
+SUMMARIZECOLUMNS ( 'dim_Project'[Project Name], "c", [CPI To Date], "s", [SPI To Date] )
+
+// name: Jobs at risk, 2026
+EVALUATE
+ROW ( "v", CALCULATE ( [Projects At Risk], 'dim_Date'[Year] = 2026 ) )
+
+// name: Backlog by job
+EVALUATE
+SUMMARIZECOLUMNS ( 'dim_Project'[Project Name], "b", [Backlog] )
+
+// name: Forecast cost at completion by job
+EVALUATE
+SUMMARIZECOLUMNS ( 'dim_Project'[Project Name], "f", [Forecast Cost At Completion] )
+
+// name: TRIR by month
+EVALUATE
+SUMMARIZECOLUMNS ( 'dim_Date'[Month Year], "v", [TRIR] )
+
+// name: NCRs closed by month
+EVALUATE
+SUMMARIZECOLUMNS ( 'dim_Date'[Month Year], "v", [NCRs Closed] )
+
+// name: Headline sentence
+EVALUATE
+ROW ( "v", CALCULATE ( [Executive Headline Text], 'dim_Date'[Year] = 2026 ) )
+
+// name: Drawing: example page
+EVALUATE
+ROW ( "v", [Draw example stats] )
+
+// name: Drawing: model diagram
+EVALUATE
+ROW ( "v", [Draw model diagram] )
+
+// name: Drawing: security card
+EVALUATE
+ROW ( "v", [Draw role 1] )
+
+// name: Drawing: cover tile
+EVALUATE
+ROW ( "v", [Draw pillar 4] )
+
+// name: Data dictionary scan
+EVALUATE
+SUMMARIZECOLUMNS ( 'Data Dictionary'[Kind], "n", COUNTROWS ( 'Data Dictionary' ) )
+

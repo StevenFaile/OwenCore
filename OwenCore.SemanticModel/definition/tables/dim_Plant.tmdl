@@ -1,0 +1,57 @@
+/// Asphalt plants, aggregate sites and emulsion terminals.
+table 'dim_Plant'
+	lineageTag: 30393582-877f-5835-83bd-7791c3f86cd0
+
+	/// Surrogate key.
+	column 'Plant Key'
+		dataType: int64
+		isHidden
+		isKey
+		isAvailableInMdx: false
+		lineageTag: 9b3f5dd4-49af-5057-8729-642fd533b31f
+		summarizeBy: none
+		sourceColumn: Plant Key
+
+	/// Owning company, used by row-level security.
+	column 'Company Key'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: fc83e927-3f09-50fe-9500-e22c01333e0f
+		summarizeBy: none
+		sourceColumn: Company Key
+
+	/// Plant name (fictional).
+	column 'Plant'
+		dataType: string
+		lineageTag: b2caebcc-ad67-5f3c-996d-4432b3dcc357
+		summarizeBy: none
+		sourceColumn: Plant
+
+	/// Asphalt Plant, Aggregate Site or Emulsion Terminal.
+	column 'Plant Type'
+		dataType: string
+		lineageTag: 0526718a-99ce-550e-9e5b-490bd3b11930
+		summarizeBy: none
+		sourceColumn: Plant Type
+
+	/// State where the plant is located.
+	column 'State'
+		dataType: string
+		lineageTag: 0c02f3ad-eda3-59f2-a10d-ecd5d7123e98
+		summarizeBy: none
+		sourceColumn: State
+
+	partition 'dim_Plant' = m
+		mode: import
+		source =
+				// Loads the list of plants.
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\plant.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"Plant Key", Int64.Type}, {"Company Key", Int64.Type}, {"Plant", type text}, {"Plant Type", type text}, {"State", type text}}, "en-US"),
+				    Selected = Table.SelectColumns(Typed, {"Plant Key", "Company Key", "Plant", "Plant Type", "State"})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

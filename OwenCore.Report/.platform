@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "OwenCore"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "4d58cb2a-9aea-4ef8-9ec3-a1296dc81a9d"
+  }
+}

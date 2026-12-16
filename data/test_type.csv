@@ -1,0 +1,8 @@
+Test Type Key,Test Type,Material Family,Target Pass Rate
+1,Asphalt Density,Asphalt,0.955
+2,Asphalt Content,Asphalt,0.96
+3,Gradation,Aggregate,0.95
+4,Soil Compaction,Soils,0.94
+5,Concrete Compressive Strength,Concrete,0.975
+6,Pavement Smoothness,Asphalt,0.93
+7,Slump and Air,Concrete,0.96

@@ -1,0 +1,41 @@
+/// Products made by the plants.
+table 'dim_Material'
+	lineageTag: e57f4a25-b9b2-54e4-82b6-d677e3716d24
+
+	/// Surrogate key.
+	column 'Material Key'
+		dataType: int64
+		isHidden
+		isKey
+		isAvailableInMdx: false
+		lineageTag: 6ff8a422-3254-5f38-b6d7-fcb497e5df00
+		summarizeBy: none
+		sourceColumn: Material Key
+
+	/// Product name.
+	column 'Material'
+		dataType: string
+		lineageTag: 55882b71-0256-5566-b72b-c4a4684281af
+		summarizeBy: none
+		sourceColumn: Material
+
+	/// Asphalt Mix, Liquid Asphalt or Aggregate.
+	column 'Material Group'
+		dataType: string
+		lineageTag: d39a070d-9a60-557f-8d5c-167a1ac69d5c
+		summarizeBy: none
+		sourceColumn: Material Group
+
+	partition 'dim_Material' = m
+		mode: import
+		source =
+				// Loads the list of materials made at the plants.
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\material.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"Material Key", Int64.Type}, {"Material", type text}, {"Material Group", type text}}, "en-US"),
+				    Selected = Table.SelectColumns(Typed, {"Material Key", "Material", "Material Group"})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

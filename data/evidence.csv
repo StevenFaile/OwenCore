@@ -1,0 +1,46 @@
+Row Order,Check Group,Item,Detail,Expected,Actual,Result,Milliseconds,Run Date
+1,Test,"Rows loaded, nine fact tables",Row count of the nine fact tables against the nine fact CSV files.,"90,841","90,841",Pass,,2026-12-07
+2,Test,"Contract revenue, all years",[Revenue] against the sum of Revenue Earned in fact_progress.csv.,"$4,216,896,011","$4,216,896,011",Pass,,2026-12-07
+3,Test,"Actual cost, all years",[Actual Cost] against the sum of Actual Cost in fact_cost.csv.,"$3,718,924,182","$3,718,924,182",Pass,,2026-12-07
+4,Test,"Gross margin, all years","[Gross Margin %] against (revenue less cost) divided by revenue, from the two files.",11.81%,11.81%,Pass,,2026-12-07
+5,Test,"Contract revenue, 2026",[Revenue] with the year 2026 against the 2026 rows of fact_progress.csv.,"$949,764,796","$949,764,796",Pass,,2026-12-07
+6,Test,"Revenue, same months of 2025",[Revenue PY] in 2026 against January to November 2025 in the file (data ends in November).,"$902,277,247","$902,277,247",Pass,,2026-12-07
+7,Test,"Revenue growth, 2026",[Revenue YoY %] in 2026 against the two sums above.,5.26%,5.26%,Pass,,2026-12-07
+8,Test,"Open jobs with revenue, 2026",[Open Projects With Activity] against jobs with 2026 progress rows that are not Completed.,64,64,Pass,,2026-12-07
+9,Test,"Open jobs at risk, 2026","[Projects At Risk] against CPI below 0.95 or SPI below 0.90, worked out per job from fact_cost and fact_progress.",14,14,Pass,,2026-12-07
+10,Test,"Safety rate TRIR, 2026","[TRIR] against recordable events times 200,000 over hours, from three files.",1.35,1.35,Pass,,2026-12-07
+11,Test,"Test pass rate, 2026",[Pass Rate] against tests passed over tests taken in fact_quality_test.csv.,96.88%,96.88%,Pass,,2026-12-07
+12,Test,"Tons produced, 2026",[Tons Produced] against the 2026 rows of fact_production.csv.,"6,233,477","6,233,477",Pass,,2026-12-07
+13,Test,"Overtime share, 2026",[Overtime %] against overtime over hours worked in fact_hours.csv.,13.00%,13.00%,Pass,,2026-12-07
+14,Test,Companies add up to the total,Revenue summed company by company against the total in the file.,"$4,216,896,011","$4,216,896,011",Pass,,2026-12-07
+15,Test,Time View YTD equals 2026,The YTD calculation item for 2026 against the 2026 sum in the file.,"$949,764,796","$949,764,796",Pass,,2026-12-07
+16,Test,NCRs closed in 2026 (inactive relationship),[NCRs Closed] through the inactive Closed Date relationship against the file's closed dates.,387,387,Pass,,2026-12-07
+17,Test,"Weakest at-risk job, CPI","Lowest CPI among the open at-risk jobs, against the same figure worked out per job from the files.",0.92,0.92,Pass,,2026-12-07
+18,Security,Southeast Region,Query run under the role. The file gives company 2 only.,$739.4M,$739.4M,Pass,,2026-12-07
+19,Security,Field Operations,"The role cannot find the column, so queries on it fail.",Column hidden,Query refused,Pass,,2026-12-07
+20,Security,Company Manager,Stand-in sign-in maps to company 2. Real View as refused.,$739.4M,$739.4M,Pass,,2026-12-07
+21,Speed,"Revenue, all years","Cold cache, median of 3, wall clock.",under 500 ms,41 ms,Pass,41.0,2026-12-07
+22,Speed,Revenue year to date,"Cold cache, median of 3, wall clock.",under 500 ms,42 ms,Pass,42.0,2026-12-07
+23,Speed,"Revenue, prior year","Cold cache, median of 3, wall clock.",under 500 ms,43 ms,Pass,43.0,2026-12-07
+24,Speed,"Revenue, rolling 12 months by month","Cold cache, median of 3, wall clock.",under 500 ms,45 ms,Pass,45.0,2026-12-07
+25,Speed,"Time View, all eight items","Cold cache, median of 3, wall clock.",under 500 ms,64 ms,Pass,64.0,2026-12-07
+26,Speed,Gross margin by company,"Cold cache, median of 3, wall clock.",under 500 ms,40 ms,Pass,40.0,2026-12-07
+27,Speed,CPI and SPI to date by job,"Cold cache, median of 3, wall clock.",under 500 ms,46 ms,Pass,46.0,2026-12-07
+28,Speed,"Jobs at risk, 2026","Cold cache, median of 3, wall clock.",under 500 ms,50 ms,Pass,50.0,2026-12-07
+29,Speed,Backlog by job,"Cold cache, median of 3, wall clock.",under 500 ms,48 ms,Pass,48.0,2026-12-07
+30,Speed,Forecast cost at completion by job,"Cold cache, median of 3, wall clock.",under 500 ms,44 ms,Pass,44.0,2026-12-07
+31,Speed,TRIR by month,"Cold cache, median of 3, wall clock.",under 500 ms,40 ms,Pass,40.0,2026-12-07
+32,Speed,NCRs closed by month,"Cold cache, median of 3, wall clock.",under 500 ms,38 ms,Pass,38.0,2026-12-07
+33,Speed,Headline sentence,"Cold cache, median of 3, wall clock.",under 500 ms,72 ms,Pass,72.0,2026-12-07
+34,Speed,Drawing: example page,"Cold cache, median of 3, wall clock.",under 500 ms,87 ms,Pass,87.0,2026-12-07
+35,Speed,Drawing: model diagram,"Cold cache, median of 3, wall clock.",under 500 ms,39 ms,Pass,39.0,2026-12-07
+36,Speed,Drawing: security card,"Cold cache, median of 3, wall clock.",under 500 ms,42 ms,Pass,42.0,2026-12-07
+37,Speed,Drawing: cover tile,"Cold cache, median of 3, wall clock.",under 500 ms,40 ms,Pass,40.0,2026-12-07
+38,Speed,Data dictionary scan,"Cold cache, median of 3, wall clock.",under 500 ms,38 ms,Pass,38.0,2026-12-07
+39,Pipeline,Validate report files,"18 static checks: 0 failed, 1 warnings.",,,Pass,,2026-12-07
+40,Pipeline,Reconcile to source,17 of 17 figures match the raw files.,,,Pass,,2026-12-07
+41,Pipeline,Test security roles,3 of 3 roles behave as written.,,,Pass,,2026-12-07
+42,Pipeline,Best-practice rules,"Tabular Editor 2 rules: 0 errors, 225 warnings (explained in tests/bpa-notes.md).",,,Pass,,2026-12-07
+43,Pipeline,Time the queries,"18 queries, 0 over 500 ms.",,,Pass,,2026-12-07
+44,Pipeline,Frozen versions unchanged,Not run in this copy. The source folder was compared by hash before and after the copy (see the snapshot notes in docs/progress.md).,,,Not run,,2026-12-14
+45,Pipeline,Deploy to a workspace,No workspace in this project. The pipeline file stops here.,,,Not run,,2026-12-07

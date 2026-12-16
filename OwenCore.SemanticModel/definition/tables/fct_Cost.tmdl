@@ -1,0 +1,74 @@
+/// Monthly earned value and actual cost. Grain: project, month and cost type.
+table 'fct_Cost'
+	lineageTag: 6ff99784-6d67-56c7-9b4e-ee5ab407e808
+
+	/// First day of the reporting month.
+	column 'Month Date'
+		dataType: dateTime
+		isHidden
+		formatString: mmm yyyy
+		isAvailableInMdx: false
+		lineageTag: 5df4bbe0-ba3c-5c6f-a1d3-bcc850d5fe00
+		summarizeBy: none
+		sourceColumn: Month Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Key to the dim_Company table.
+	column 'Company Key'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: a60045e3-bc83-5dd7-8987-008e2b0924c9
+		summarizeBy: none
+		sourceColumn: Company Key
+
+	/// Key to the dim_Project table.
+	column 'Project Key'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 34985b14-62bd-529d-8160-6b1d31d47637
+		summarizeBy: none
+		sourceColumn: Project Key
+
+	/// Key to the dim_Cost Code table.
+	column 'Cost Code Key'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 232a55ed-5e58-5a3e-9e5f-f0774dd9a4d5
+		summarizeBy: none
+		sourceColumn: Cost Code Key
+
+	/// Budgeted cost of work performed in the month.
+	column 'Earned Value'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 245fdec5-0ed6-5fa5-9a4e-bf0234775a93
+		summarizeBy: none
+		sourceColumn: Earned Value
+
+	/// Cost incurred in the month.
+	column 'Actual Cost'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: e87443a5-5f15-5339-92db-b585f44b5831
+		summarizeBy: none
+		sourceColumn: Actual Cost
+
+	partition 'fct_Cost' = m
+		mode: import
+		source =
+				// Loads monthly job costs: what was spent and what the finished work was worth.
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\fact_cost.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"Month Date", type date}, {"Company Key", Int64.Type}, {"Project Key", Int64.Type}, {"Cost Code Key", Int64.Type}, {"Earned Value", Currency.Type}, {"Actual Cost", Currency.Type}}, "en-US"),
+				    Selected = Table.SelectColumns(Typed, {"Month Date", "Company Key", "Project Key", "Cost Code Key", "Earned Value", "Actual Cost"})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

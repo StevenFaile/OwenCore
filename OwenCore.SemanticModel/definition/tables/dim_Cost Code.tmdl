@@ -1,0 +1,41 @@
+/// Cost types used to split earned value and actual cost.
+table 'dim_Cost Code'
+	lineageTag: 4beae836-e42d-5e72-b5fb-c1ddece69834
+
+	/// Surrogate key.
+	column 'Cost Code Key'
+		dataType: int64
+		isHidden
+		isKey
+		lineageTag: 7ffa7994-00e1-56b7-b5a3-6163826edd6c
+		summarizeBy: none
+		sourceColumn: Cost Code Key
+
+	/// Labor, Materials, Equipment, Subcontract or Field Overhead.
+	column 'Cost Type'
+		dataType: string
+		lineageTag: 1fa5bf20-d176-5fac-a283-e91444a860f1
+		summarizeBy: none
+		sourceColumn: Cost Type
+		sortByColumn: 'Cost Code Key'
+
+	/// Self-performed, materials, subcontracted or indirect.
+	column 'Cost Category'
+		dataType: string
+		lineageTag: 7b637338-7250-5e72-a652-c4b1e0220650
+		summarizeBy: none
+		sourceColumn: Cost Category
+
+	partition 'dim_Cost Code' = m
+		mode: import
+		source =
+				// Loads the types of cost, such as the categories money is spent on.
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\cost_code.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"Cost Code Key", Int64.Type}, {"Cost Type", type text}, {"Cost Category", type text}}, "en-US"),
+				    Selected = Table.SelectColumns(Typed, {"Cost Code Key", "Cost Type", "Cost Category"})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

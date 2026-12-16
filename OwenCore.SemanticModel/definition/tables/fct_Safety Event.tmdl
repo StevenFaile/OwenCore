@@ -1,0 +1,72 @@
+/// One row per safety observation, near miss or injury.
+table 'fct_Safety Event'
+	lineageTag: 62d97029-abdf-5931-bb3d-7e1c2b1fb034
+
+	/// Date of the event.
+	column 'Event Date'
+		dataType: dateTime
+		isHidden
+		formatString: mmm d, yyyy
+		isAvailableInMdx: false
+		lineageTag: db749489-f15c-5fdb-a826-42c8c9de6f0e
+		summarizeBy: none
+		sourceColumn: Event Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Key to the dim_Company table.
+	column 'Company Key'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: e5571192-5ed5-508d-bdfd-9e9c355a050c
+		summarizeBy: none
+		sourceColumn: Company Key
+
+	/// Key to the dim_Project table.
+	column 'Project Key'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 5404c82d-8b94-5e00-ace7-c618becfa59b
+		summarizeBy: none
+		sourceColumn: Project Key
+
+	/// Key to the dim_Event Type table.
+	column 'Event Type Key'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: f761142c-e07b-5bd9-b5cd-a4206c0aa250
+		summarizeBy: none
+		sourceColumn: Event Type Key
+
+	/// Primary hazard category.
+	column 'Incident Cause'
+		dataType: string
+		lineageTag: bbfcd1f9-36c7-54c4-999b-417d16b6d665
+		summarizeBy: none
+		sourceColumn: Incident Cause
+
+	/// Days away from work.
+	column 'Days Away'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 52b55f5a-189d-55e8-9627-248c0ceb20f3
+		summarizeBy: none
+		sourceColumn: Days Away
+
+	partition 'fct_Safety Event' = m
+		mode: import
+		source =
+				// Loads safety events, such as injuries, near misses and observations.
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\fact_safety_event.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"Event Date", type date}, {"Company Key", Int64.Type}, {"Project Key", Int64.Type}, {"Event Type Key", Int64.Type}, {"Incident Cause", type text}, {"Days Away", Int64.Type}}, "en-US"),
+				    Selected = Table.SelectColumns(Typed, {"Event Date", "Company Key", "Project Key", "Event Type Key", "Incident Cause", "Days Away"})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

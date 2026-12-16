@@ -1,0 +1,16 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "6bf15baab3f599b2db6e",
+  "position": {
+    "x": 56,
+    "y": 1046,
+    "z": 1000,
+    "height": 26,
+    "width": 1808,
+    "tabOrder": 10
+  },
+  "visualGroup": {
+    "displayName": "Footer",
+    "groupMode": "ScaleMode"
+  }
+}

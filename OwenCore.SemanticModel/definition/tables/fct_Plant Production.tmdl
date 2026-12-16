@@ -1,0 +1,128 @@
+/// Weekly production per plant and material.
+table 'fct_Plant Production'
+	lineageTag: eaa12c63-48b9-5578-b2b4-6f93488760d4
+
+	/// Week of production (dated Wednesday).
+	column 'Production Date'
+		dataType: dateTime
+		isHidden
+		formatString: mmm d, yyyy
+		isAvailableInMdx: false
+		lineageTag: 5bb7a294-c5a0-5b50-ad6b-aa24ee6d8af0
+		summarizeBy: none
+		sourceColumn: Production Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Key to the dim_Company table.
+	column 'Company Key'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 71c20303-be25-5546-bff3-3e83c22135ee
+		summarizeBy: none
+		sourceColumn: Company Key
+
+	/// Key to the dim_Plant table.
+	column 'Plant Key'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: c623dcd9-2d17-5f24-bff0-58cfb012e583
+		summarizeBy: none
+		sourceColumn: Plant Key
+
+	/// Key to the dim_Material table.
+	column 'Material Key'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: e81ffc8e-faf7-5c0b-85aa-d10ae8ed1a0e
+		summarizeBy: none
+		sourceColumn: Material Key
+
+	/// Planned output.
+	column 'Planned Tons'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 95fde01f-98a0-5841-aa80-4af26647b6fb
+		summarizeBy: none
+		sourceColumn: Planned Tons
+
+	/// Actual output.
+	column 'Produced Tons'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 1030d653-c5fc-5bd9-a6e6-8eb11c812e19
+		summarizeBy: none
+		sourceColumn: Produced Tons
+
+	/// Reclaimed asphalt pavement used.
+	column 'RAP Tons'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: c4dc72a2-ebeb-51f7-a6c5-82089b018d63
+		summarizeBy: none
+		sourceColumn: RAP Tons
+
+	/// Output rejected.
+	column 'Rejected Tons'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 70e783e8-0fbe-5aa7-a67e-afd7ee6b508b
+		summarizeBy: none
+		sourceColumn: Rejected Tons
+
+	/// Hours the plant was scheduled.
+	column 'Scheduled Hours'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: e84db2a4-7d68-52ec-b691-57cac26356a4
+		summarizeBy: none
+		sourceColumn: Scheduled Hours
+
+	/// Hours the plant ran.
+	column 'Run Hours'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 2f1aa409-ba58-57bf-ada3-43c83b1efb3e
+		summarizeBy: none
+		sourceColumn: Run Hours
+
+	/// Value of output.
+	column 'Material Sales'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 64f0bbcb-0a70-54ca-bbe9-68b07a7e6572
+		summarizeBy: none
+		sourceColumn: Material Sales
+
+	/// Cost of output.
+	column 'Material Cost'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: aa53a671-0bd1-5650-b6cd-f4fd3515e847
+		summarizeBy: none
+		sourceColumn: Material Cost
+
+	partition 'fct_Plant Production' = m
+		mode: import
+		source =
+				// Loads daily plant output in tons, with hours, sales and cost.
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\fact_production.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"Production Date", type date}, {"Company Key", Int64.Type}, {"Plant Key", Int64.Type}, {"Material Key", Int64.Type}, {"Planned Tons", Currency.Type}, {"Produced Tons", Currency.Type}, {"RAP Tons", Currency.Type}, {"Rejected Tons", Currency.Type}, {"Scheduled Hours", Currency.Type}, {"Run Hours", Currency.Type}, {"Material Sales", Currency.Type}, {"Material Cost", Currency.Type}}, "en-US"),
+				    Selected = Table.SelectColumns(Typed, {"Production Date", "Company Key", "Plant Key", "Material Key", "Planned Tons", "Produced Tons", "RAP Tons", "Rejected Tons", "Scheduled Hours", "Run Hours", "Material Sales", "Material Cost"})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

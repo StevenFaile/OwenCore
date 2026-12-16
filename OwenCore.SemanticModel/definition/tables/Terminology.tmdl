@@ -1,0 +1,76 @@
+/// Plain-English definitions of the business and model terms used in the report. One row per term.
+table 'Terminology'
+	lineageTag: b1af2409-7fdc-5fd6-8438-8a210f9334ce
+
+	/// Sort order of the terms.
+	column 'Row Order'
+		dataType: int64
+		formatString: 0
+		lineageTag: d22d211b-a5b6-5ca7-93bb-89dfe600483e
+		summarizeBy: none
+		sourceColumn: Row Order
+
+	/// Subject area of the term.
+	column 'Category'
+		dataType: string
+		lineageTag: 99edc28d-82a2-5865-9298-cbd492aad8bb
+		summarizeBy: none
+		sourceColumn: Category
+		sortByColumn: 'Category Order'
+
+	/// Sort key for Category.
+	column 'Category Order'
+		dataType: int64
+		isHidden
+		lineageTag: 519347b7-01a7-5e23-a80c-01a13c82bad3
+		summarizeBy: none
+		sourceColumn: Category Order
+
+	/// Term or abbreviation as it appears in the report.
+	column 'Term'
+		dataType: string
+		lineageTag: 30171532-d495-504a-96a4-0bd011b2b7e1
+		summarizeBy: none
+		sourceColumn: Term
+
+	/// Long form of an abbreviation.
+	column 'Stands For'
+		dataType: string
+		lineageTag: f677d2da-dc90-5607-97db-6b680c4005ab
+		summarizeBy: none
+		sourceColumn: Stands For
+
+	/// What the term means.
+	column 'Meaning'
+		dataType: string
+		lineageTag: 89ba0926-de44-54a5-995a-1193fd589328
+		summarizeBy: none
+		sourceColumn: Meaning
+
+	/// Formula or rule behind the term.
+	column 'How Calculated'
+		dataType: string
+		lineageTag: 77f9128a-8545-552f-9faa-b400d500470e
+		summarizeBy: none
+		sourceColumn: How Calculated
+
+	/// What a higher or lower value indicates.
+	column 'How To Read'
+		dataType: string
+		lineageTag: bdcde99f-5bc2-50bf-8e00-de612bcbbc2b
+		summarizeBy: none
+		sourceColumn: How To Read
+
+	partition 'Terminology' = m
+		mode: import
+		source =
+				// Loads the plain-language glossary.
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\terminology.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"Row Order", Int64.Type}, {"Category", type text}, {"Category Order", Int64.Type}, {"Term", type text}, {"Stands For", type text}, {"Meaning", type text}, {"How Calculated", type text}, {"How To Read", type text}}, "en-US"),
+				    Selected = Table.SelectColumns(Typed, {"Row Order", "Category", "Category Order", "Term", "Stands For", "Meaning", "How Calculated", "How To Read"})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

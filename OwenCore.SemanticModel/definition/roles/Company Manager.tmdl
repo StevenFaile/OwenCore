@@ -1,0 +1,20 @@
+/// Dynamic row-level security. A user sees only the companies listed for their sign-in name in User Access.
+role 'Company Manager'
+	modelPermission: read
+
+	tablePermission 'dim_Company' =
+			// Security: a company manager sees only the companies of companies assigned to their sign-in.
+			'dim_Company'[Company Key] IN CALCULATETABLE ( VALUES ( 'User Access'[Company Key] ), 'User Access'[User Email] = USERPRINCIPALNAME () )
+
+	tablePermission 'dim_Project' =
+			// Security: a company manager sees only the jobs of companies assigned to their sign-in.
+			'dim_Project'[Company Key] IN CALCULATETABLE ( VALUES ( 'User Access'[Company Key] ), 'User Access'[User Email] = USERPRINCIPALNAME () )
+
+	tablePermission 'dim_Equipment' =
+			// Security: a company manager sees only the equipment of companies assigned to their sign-in.
+			'dim_Equipment'[Company Key] IN CALCULATETABLE ( VALUES ( 'User Access'[Company Key] ), 'User Access'[User Email] = USERPRINCIPALNAME () )
+
+	tablePermission 'dim_Plant' =
+			// Security: a company manager sees only the plants of companies assigned to their sign-in.
+			'dim_Plant'[Company Key] IN CALCULATETABLE ( VALUES ( 'User Access'[Company Key] ), 'User Access'[User Email] = USERPRINCIPALNAME () )
+

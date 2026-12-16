@@ -1,0 +1,49 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json",
+  "displayName": "Glossary: reset view",
+  "name": "2389d03e94600400f1bb",
+  "options": {
+    "targetVisualNames": [
+      "ff21a6f365b27c88d42a",
+      "022e2e24a762e8fc595d"
+    ],
+    "applyOnlyToTargetVisuals": true,
+    "suppressDisplay": true,
+    "suppressActiveSection": true
+  },
+  "explorationState": {
+    "version": "1.3",
+    "activeSection": "dee00ee03e7a25a2a5c8",
+    "sections": {
+      "dee00ee03e7a25a2a5c8": {
+        "visualContainers": {
+          "ff21a6f365b27c88d42a": {
+            "singleVisual": {
+              "visualType": "slicer"
+            }
+          },
+          "022e2e24a762e8fc595d": {
+            "singleVisual": {
+              "visualType": "tableEx",
+              "orderBy": [
+                {
+                  "Direction": 1,
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Terminology"
+                        }
+                      },
+                      "Property": "Row Order"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

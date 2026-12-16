@@ -1,0 +1,118 @@
+/// One row per calendar day, 2022 through 2026. Marked as the date table. 2022 is the ramp-up year of the synthetic history.
+table 'dim_Date'
+	lineageTag: 73ca9d9f-b2f3-553d-aac5-98ca0c2d3c8d
+	dataCategory: Time
+
+	/// Calendar day. Key of the date table.
+	column 'Date'
+		dataType: dateTime
+		isKey
+		formatString: mmm d, yyyy
+		lineageTag: 3a1e54b9-1642-5076-93a5-0522689d4f24
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Calendar year.
+	column 'Year'
+		dataType: int64
+		formatString: 0
+		lineageTag: a52c70be-a213-545d-85a0-70994bd2ec28
+		summarizeBy: none
+		sourceColumn: Year
+
+	/// Quarter 1 to 4. Sort key for Quarter.
+	column 'Quarter Number'
+		dataType: int64
+		isHidden
+		lineageTag: 75c176bc-bd1f-5c3c-87b0-3cf5a88b8a1b
+		summarizeBy: none
+		sourceColumn: Quarter Number
+
+	/// Quarter label, Q1 to Q4.
+	column 'Quarter'
+		dataType: string
+		lineageTag: b8b1e629-5653-5f5c-a496-76896d45aa5d
+		summarizeBy: none
+		sourceColumn: Quarter
+		sortByColumn: 'Quarter Number'
+
+	/// Month 1 to 12. Sort key for Month.
+	column 'Month Number'
+		dataType: int64
+		isHidden
+		lineageTag: d6a1cf7b-549e-5ea1-8bc7-be8f3f16bd5b
+		summarizeBy: none
+		sourceColumn: Month Number
+
+	/// Short month name.
+	column 'Month'
+		dataType: string
+		lineageTag: 492b6fdb-90f7-57d7-a123-b5fd8fe2a784
+		summarizeBy: none
+		sourceColumn: Month
+		sortByColumn: 'Month Number'
+
+	/// Month and year, for example Mar 2026.
+	column 'Month Year'
+		dataType: string
+		lineageTag: 93562ae7-87a8-5508-bbf2-eea6f4b60ebd
+		summarizeBy: none
+		sourceColumn: Month Year
+		sortByColumn: 'Month Year Number'
+
+	/// Sort key for Month Year.
+	column 'Month Year Number'
+		dataType: int64
+		isHidden
+		lineageTag: 95c1b82a-7ce0-5a25-8af7-1a5c8d1d2a1c
+		summarizeBy: none
+		sourceColumn: Month Year Number
+
+	/// First day of the month.
+	column 'Month Start'
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: 192ea97a-d0d4-511d-bc82-b97b0ce39d9e
+		summarizeBy: none
+		sourceColumn: Month Start
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Short weekday name.
+	column 'Day Name'
+		dataType: string
+		lineageTag: b9e870ca-fe59-5e9f-9383-74683946633e
+		summarizeBy: none
+		sourceColumn: Day Name
+		sortByColumn: 'Day Of Week'
+
+	/// Weekday number, Monday is 1. Sort key for Day Name.
+	column 'Day Of Week'
+		dataType: int64
+		isHidden
+		lineageTag: 2ec86d73-3c7f-51fd-b961-9a032a539a06
+		summarizeBy: none
+		sourceColumn: Day Of Week
+
+	/// Peak season (May to Oct), shoulder season (Apr, Nov) or winter.
+	column 'Construction Season'
+		dataType: string
+		lineageTag: e4c57b93-a020-50da-9d59-d17e10e26627
+		summarizeBy: none
+		sourceColumn: Construction Season
+
+	partition 'dim_Date' = m
+		mode: import
+		source =
+				// Loads the calendar, so results can be grouped by month, quarter and year.
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\date.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"Date", type date}, {"Year", Int64.Type}, {"Quarter Number", Int64.Type}, {"Quarter", type text}, {"Month Number", Int64.Type}, {"Month", type text}, {"Month Year", type text}, {"Month Year Number", Int64.Type}, {"Month Start", type date}, {"Day Name", type text}, {"Day Of Week", Int64.Type}, {"Construction Season", type text}}, "en-US"),
+				    Selected = Table.SelectColumns(Typed, {"Date", "Year", "Quarter Number", "Quarter", "Month Number", "Month", "Month Year", "Month Year Number", "Month Start", "Day Name", "Day Of Week", "Construction Season"})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

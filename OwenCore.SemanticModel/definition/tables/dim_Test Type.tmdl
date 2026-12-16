@@ -1,0 +1,49 @@
+/// Materials tests and their target pass rates.
+table 'dim_Test Type'
+	lineageTag: cbed2d15-e6e5-53f5-94cb-b00ca1c75499
+
+	/// Surrogate key.
+	column 'Test Type Key'
+		dataType: int64
+		isHidden
+		isKey
+		isAvailableInMdx: false
+		lineageTag: 7cd6f083-9fb8-5f6a-87c4-82cb9361780c
+		summarizeBy: none
+		sourceColumn: Test Type Key
+
+	/// Name of the test.
+	column 'Test Type'
+		dataType: string
+		lineageTag: a3389e22-0212-5cc1-941d-a2a372a32ab6
+		summarizeBy: none
+		sourceColumn: Test Type
+
+	/// Asphalt, Aggregate, Soils or Concrete.
+	column 'Material Family'
+		dataType: string
+		lineageTag: 16521c20-d2ad-539a-9a4e-3c0449e991c1
+		summarizeBy: none
+		sourceColumn: Material Family
+
+	/// Internal target (synthetic).
+	column 'Target Pass Rate'
+		dataType: decimal
+		formatString: 0.0%
+		lineageTag: 4511995f-2d38-5463-8565-ee87fc0477f2
+		summarizeBy: none
+		sourceColumn: Target Pass Rate
+
+	partition 'dim_Test Type' = m
+		mode: import
+		source =
+				// Loads the kinds of quality tests and the pass rate each should reach.
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\test_type.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"Test Type Key", Int64.Type}, {"Test Type", type text}, {"Material Family", type text}, {"Target Pass Rate", Currency.Type}}, "en-US"),
+				    Selected = Table.SelectColumns(Typed, {"Test Type Key", "Test Type", "Material Family", "Target Pass Rate"})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,65 @@
+/// Fleet register. One row per asset.
+table 'dim_Equipment'
+	lineageTag: 9f23e0d1-a1c4-593d-beeb-100f8809ce22
+
+	/// Surrogate key.
+	column 'Equipment Key'
+		dataType: int64
+		isHidden
+		isKey
+		isAvailableInMdx: false
+		lineageTag: 01836c2f-a5ed-5edd-8c90-00ecdac9021e
+		summarizeBy: none
+		sourceColumn: Equipment Key
+
+	/// Owning company, used by row-level security.
+	column 'Company Key'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: af0bd605-5efc-57ef-924b-6a7c580337d5
+		summarizeBy: none
+		sourceColumn: Company Key
+
+	/// Fleet asset number.
+	column 'Asset Number'
+		dataType: string
+		lineageTag: 3d2aaa43-647e-54ab-8da9-11f49467757d
+		summarizeBy: none
+		sourceColumn: Asset Number
+
+	/// Paver, roller, mill, excavator, loader, truck or grader.
+	column 'Equipment Class'
+		dataType: string
+		lineageTag: b2588e37-83e9-5b55-9bd1-d1d085c1e18a
+		summarizeBy: none
+		sourceColumn: Equipment Class
+
+	/// Owned, Leased or Rented.
+	column 'Ownership'
+		dataType: string
+		lineageTag: d481b51f-2aa5-5705-bdf4-7af504bc5d9c
+		summarizeBy: none
+		sourceColumn: Ownership
+
+	/// Model year of the asset.
+	column 'Model Year'
+		dataType: int64
+		formatString: 0
+		lineageTag: c9300895-8009-547c-a334-da0998602baf
+		summarizeBy: none
+		sourceColumn: Model Year
+
+	partition 'dim_Equipment' = m
+		mode: import
+		source =
+				// Loads the list of equipment and who owns it.
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\equipment.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"Equipment Key", Int64.Type}, {"Company Key", Int64.Type}, {"Asset Number", type text}, {"Equipment Class", type text}, {"Ownership", type text}, {"Model Year", Int64.Type}}, "en-US"),
+				    Selected = Table.SelectColumns(Typed, {"Equipment Key", "Company Key", "Asset Number", "Equipment Class", "Ownership", "Model Year"})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

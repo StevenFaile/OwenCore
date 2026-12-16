@@ -1,0 +1,92 @@
+/// Monthly hours per asset. Grain: asset and month.
+table 'fct_Equipment Usage'
+	lineageTag: 6af382bd-28ea-5244-9fea-2be11b8b4fa9
+
+	/// First day of the reporting month.
+	column 'Month Date'
+		dataType: dateTime
+		isHidden
+		formatString: mmm yyyy
+		isAvailableInMdx: false
+		lineageTag: 8043ee16-7796-58cd-99eb-517ca15206a4
+		summarizeBy: none
+		sourceColumn: Month Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Key to the dim_Company table.
+	column 'Company Key'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 003c3889-6f2e-55f2-a680-0a85da8a4b88
+		summarizeBy: none
+		sourceColumn: Company Key
+
+	/// Key to the dim_Equipment table.
+	column 'Equipment Key'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: dbba59db-4134-53bb-8ef4-52597bdfec82
+		summarizeBy: none
+		sourceColumn: Equipment Key
+
+	/// Hours the asset could have worked.
+	column 'Available Hours'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 6b2926e7-180b-5fb7-887e-a4ac74040af1
+		summarizeBy: none
+		sourceColumn: Available Hours
+
+	/// Hours working.
+	column 'Operating Hours'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 4b7859fa-2b8c-58b7-9560-d217bd7ac87a
+		summarizeBy: none
+		sourceColumn: Operating Hours
+
+	/// Available but not working.
+	column 'Idle Hours'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 19763e83-4f36-5d94-8770-6abf4c53acd0
+		summarizeBy: none
+		sourceColumn: Idle Hours
+
+	/// Hours down for repair.
+	column 'Downtime Hours'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 00566bdf-6831-53fc-b4ad-eb4641204ea0
+		summarizeBy: none
+		sourceColumn: Downtime Hours
+
+	/// Repair and maintenance cost.
+	column 'Maintenance Cost'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: ca0565bb-ac59-5e03-8828-79f0da4eb49b
+		summarizeBy: none
+		sourceColumn: Maintenance Cost
+
+	partition 'fct_Equipment Usage' = m
+		mode: import
+		source =
+				// Loads monthly equipment hours (working, idle, broken) and repair cost.
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\fact_equipment.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"Month Date", type date}, {"Company Key", Int64.Type}, {"Equipment Key", Int64.Type}, {"Available Hours", Currency.Type}, {"Operating Hours", Currency.Type}, {"Idle Hours", Currency.Type}, {"Downtime Hours", Currency.Type}, {"Maintenance Cost", Currency.Type}}, "en-US"),
+				    Selected = Table.SelectColumns(Typed, {"Month Date", "Company Key", "Equipment Key", "Available Hours", "Operating Hours", "Idle Hours", "Downtime Hours", "Maintenance Cost"})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

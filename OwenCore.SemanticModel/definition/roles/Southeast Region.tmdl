@@ -1,0 +1,20 @@
+/// Static row-level security for the Southeast region.
+role 'Southeast Region'
+	modelPermission: read
+
+	tablePermission 'dim_Company' =
+			// Security: a Southeast viewer sees only Southeast companies.
+			'dim_Company'[Region] = "Southeast"
+
+	tablePermission 'dim_Project' =
+			// Security: a Southeast viewer sees only Southeast jobs.
+			'dim_Project'[Company Key] IN CALCULATETABLE ( VALUES ( 'dim_Company'[Company Key] ), 'dim_Company'[Region] = "Southeast" )
+
+	tablePermission 'dim_Equipment' =
+			// Security: a Southeast viewer sees only Southeast equipment.
+			'dim_Equipment'[Company Key] IN CALCULATETABLE ( VALUES ( 'dim_Company'[Company Key] ), 'dim_Company'[Region] = "Southeast" )
+
+	tablePermission 'dim_Plant' =
+			// Security: a Southeast viewer sees only Southeast plants.
+			'dim_Plant'[Company Key] IN CALCULATETABLE ( VALUES ( 'dim_Company'[Company Key] ), 'dim_Company'[Region] = "Southeast" )
+

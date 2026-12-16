@@ -1,0 +1,9 @@
+/// Object-level security: hides burdened pay rates, and with them any measure that depends on them.
+role 'Field Operations'
+	modelPermission: read
+
+	tablePermission 'dim_Craft'
+
+		columnPermission 'Burdened Hourly Rate'
+			metadataPermission: none
+

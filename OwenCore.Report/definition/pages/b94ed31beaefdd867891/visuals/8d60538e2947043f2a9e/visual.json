@@ -1,0 +1,17 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "8d60538e2947043f2a9e",
+  "position": {
+    "x": 2,
+    "y": 0,
+    "z": 300,
+    "height": 300,
+    "width": 1804,
+    "tabOrder": 30
+  },
+  "visualGroup": {
+    "displayName": "Pillars",
+    "groupMode": "ScaleMode"
+  },
+  "parentGroupName": "66988e9a77fd19c24a81"
+}

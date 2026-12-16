@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "OwenCore"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "5eaa0430-759b-4fd1-ae24-6ea564c3c2bd"
+  }
+}

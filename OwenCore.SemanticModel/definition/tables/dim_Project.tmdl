@@ -1,0 +1,128 @@
+/// One row per project. All projects are fictional.
+table 'dim_Project'
+	lineageTag: c0b6d3c8-41fc-5ce0-9601-6538200b279f
+
+	/// Surrogate key.
+	column 'Project Key'
+		dataType: int64
+		isHidden
+		isKey
+		isAvailableInMdx: false
+		lineageTag: 93b0286c-7b86-5277-a33f-09cfcf7e2f98
+		summarizeBy: none
+		sourceColumn: Project Key
+
+	/// Owning company. Used by row-level security; not related, to keep a star schema.
+	column 'Company Key'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 3a526732-fb2d-5e75-a72b-6e48a02c9c98
+		summarizeBy: none
+		sourceColumn: Company Key
+
+	/// Project number.
+	column 'Project Number'
+		dataType: string
+		lineageTag: 0746b842-0679-53e2-b653-de4358fd1218
+		summarizeBy: none
+		sourceColumn: Project Number
+
+	/// Project name.
+	column 'Project Name'
+		dataType: string
+		lineageTag: 00b4bdcd-211a-5158-beef-53222eb48940
+		summarizeBy: none
+		sourceColumn: Project Name
+
+	/// Highway, Municipal, Airport, Site Development or Rail & Transit.
+	column 'Market Sector'
+		dataType: string
+		lineageTag: 4eafd768-89c7-5867-919b-d6fe0c69daf3
+		summarizeBy: none
+		sourceColumn: Market Sector
+
+	/// Type of client.
+	column 'Owner Type'
+		dataType: string
+		lineageTag: 9de587a7-514e-5823-abaf-a009c8304406
+		summarizeBy: none
+		sourceColumn: Owner Type
+
+	/// Unit Price, Lump Sum, Design-Build or CM/GC.
+	column 'Contract Type'
+		dataType: string
+		lineageTag: 58b35b68-3cbc-5006-862e-5ae621af2365
+		summarizeBy: none
+		sourceColumn: Contract Type
+
+	/// Project manager (fictional).
+	column 'Project Manager'
+		dataType: string
+		lineageTag: ef68a6df-76f6-5fd6-9337-ca068bac47a8
+		summarizeBy: none
+		sourceColumn: Project Manager
+
+	/// State where the work is performed.
+	column 'State'
+		dataType: string
+		lineageTag: f5c295b8-6f33-5909-9af3-7819567e06ee
+		summarizeBy: none
+		sourceColumn: State
+
+	/// Active, Completed or On Hold at the data-through date.
+	column 'Project Status'
+		dataType: string
+		lineageTag: 3977214e-d52b-59b1-9238-f52a109e5777
+		summarizeBy: none
+		sourceColumn: Project Status
+
+	/// Planned start.
+	column 'Start Date'
+		dataType: dateTime
+		formatString: mmm d, yyyy
+		lineageTag: 36ff243d-646c-5fa1-b608-8e95c2eb9343
+		summarizeBy: none
+		sourceColumn: Start Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Contract completion date.
+	column 'Planned Finish'
+		dataType: dateTime
+		formatString: mmm d, yyyy
+		lineageTag: 6b8baf53-0eac-544d-b408-712ea00bede5
+		summarizeBy: none
+		sourceColumn: Planned Finish
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Contract value at award.
+	column 'Original Contract Value'
+		dataType: decimal
+		formatString: \$#,##0;(\$#,##0);\$0
+		lineageTag: 2bea6ae7-7ce6-5487-8430-425d0a8f4140
+		summarizeBy: none
+		sourceColumn: Original Contract Value
+
+	/// Margin expected at award, as a fraction.
+	column 'Original Margin Pct'
+		dataType: decimal
+		formatString: 0.0%
+		lineageTag: fa336403-fec7-524e-b357-ac17f8b37a4d
+		summarizeBy: none
+		sourceColumn: Original Margin Pct
+
+	partition 'dim_Project' = m
+		mode: import
+		source =
+				// Loads the list of jobs, with contract value, manager and status.
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\project.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"Project Key", Int64.Type}, {"Company Key", Int64.Type}, {"Project Number", type text}, {"Project Name", type text}, {"Market Sector", type text}, {"Owner Type", type text}, {"Contract Type", type text}, {"Project Manager", type text}, {"State", type text}, {"Project Status", type text}, {"Start Date", type date}, {"Planned Finish", type date}, {"Original Contract Value", Currency.Type}, {"Original Margin Pct", Currency.Type}}, "en-US"),
+				    Selected = Table.SelectColumns(Typed, {"Project Key", "Company Key", "Project Number", "Project Name", "Market Sector", "Owner Type", "Contract Type", "Project Manager", "State", "Project Status", "Start Date", "Planned Finish", "Original Contract Value", "Original Margin Pct"})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

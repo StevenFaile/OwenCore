@@ -1,0 +1,360 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 45.743079671677393,
+        "y": 336.11219410928169
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 2300,
+            "y": 0
+          },
+          "nodeIndex": "_Measures",
+          "nodeLineageTag": "9bf5a95d-513f-5dd3-a23d-d33c814f3385",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2300,
+            "y": 768
+          },
+          "nodeIndex": "Data Dictionary",
+          "nodeLineageTag": "0fa86f78-eba2-5b7a-afd4-3648f1ee43b5",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2300,
+            "y": 240
+          },
+          "nodeIndex": "Time View",
+          "nodeLineageTag": "213a85f1-5178-5f90-a85c-472194a22c66",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2300,
+            "y": 408
+          },
+          "nodeIndex": "Trend Mode",
+          "nodeLineageTag": "841860cf-29bd-5859-a1ce-f3bed501048c",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2300,
+            "y": 576
+          },
+          "nodeIndex": "User Access",
+          "nodeLineageTag": "fcaf9025-33c5-549b-a6d1-d69045b30959",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1380,
+            "y": 650
+          },
+          "nodeIndex": "dim_Company",
+          "nodeLineageTag": "d4a319f4-6633-51a4-8e50-414f37bd2c7d",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1330,
+            "y": 0
+          },
+          "nodeIndex": "dim_Cost Code",
+          "nodeLineageTag": "4beae836-e42d-5e72-b5fb-c1ddece69834",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 190,
+            "y": 0
+          },
+          "nodeIndex": "dim_Craft",
+          "nodeLineageTag": "3163022f-6c10-521e-942d-9dae5fb4b016",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 380,
+            "y": 650
+          },
+          "nodeIndex": "dim_Date",
+          "nodeLineageTag": "73ca9d9f-b2f3-553d-aac5-98ca0c2d3c8d",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1320,
+            "y": 1420
+          },
+          "nodeIndex": "dim_Equipment",
+          "nodeLineageTag": "9f23e0d1-a1c4-593d-beeb-100f8809ce22",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 570,
+            "y": 0
+          },
+          "nodeIndex": "dim_Event Type",
+          "nodeLineageTag": "00cf58c9-8516-575c-950a-d6e9a3100c5d",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1900,
+            "y": 1420
+          },
+          "nodeIndex": "dim_Material",
+          "nodeLineageTag": "e57f4a25-b9b2-54e4-82b6-d677e3716d24",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1630,
+            "y": 1420
+          },
+          "nodeIndex": "dim_Plant",
+          "nodeLineageTag": "30393582-877f-5835-83bd-7791c3f86cd0",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 880,
+            "y": 650
+          },
+          "nodeIndex": "dim_Project",
+          "nodeLineageTag": "c0b6d3c8-41fc-5ce0-9601-6538200b279f",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 950,
+            "y": 0
+          },
+          "nodeIndex": "dim_Test Type",
+          "nodeLineageTag": "cbed2d15-e6e5-53f5-94cb-b00ca1c75499",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 380,
+            "y": 1030
+          },
+          "nodeIndex": "fct_Change Order",
+          "nodeLineageTag": "21c75829-dc9a-54b6-9a0c-e4d4c05cafae",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1330,
+            "y": 270
+          },
+          "nodeIndex": "fct_Cost",
+          "nodeLineageTag": "6ff99784-6d67-56c7-9b4e-ee5ab407e808",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1320,
+            "y": 1030
+          },
+          "nodeIndex": "fct_Equipment Usage",
+          "nodeLineageTag": "6af382bd-28ea-5244-9fea-2be11b8b4fa9",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 760,
+            "y": 1030
+          },
+          "nodeIndex": "fct_Nonconformance",
+          "nodeLineageTag": "24699345-fabb-56e7-92e2-bfce40312113",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1760,
+            "y": 1030
+          },
+          "nodeIndex": "fct_Plant Production",
+          "nodeLineageTag": "eaa12c63-48b9-5578-b2b4-6f93488760d4",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 0,
+            "y": 1030
+          },
+          "nodeIndex": "fct_Progress",
+          "nodeLineageTag": "cb506c86-89d4-5617-89e3-00407c03eaf8",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 950,
+            "y": 270
+          },
+          "nodeIndex": "fct_Quality Test",
+          "nodeLineageTag": "4c70c58b-7f4f-5176-93e2-82cff726e3fd",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 570,
+            "y": 270
+          },
+          "nodeIndex": "fct_Safety Event",
+          "nodeLineageTag": "62d97029-abdf-5931-bb3d-7e1c2b1fb034",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 190,
+            "y": 270
+          },
+          "nodeIndex": "fct_Timesheet",
+          "nodeLineageTag": "53510d24-4284-562a-97ab-66b854d7893f",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2300,
+            "y": 1056
+          },
+          "nodeIndex": "Terminology",
+          "nodeLineageTag": "b1af2409-7fdc-5fd6-8438-8a210f9334ce",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2584,
+            "y": 662
+          },
+          "nodeIndex": "Evidence",
+          "nodeLineageTag": "7e3ee6f6-93ed-54c4-b5f0-58011d5221c4",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 50.2808297234977,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

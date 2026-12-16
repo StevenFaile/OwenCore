@@ -1,0 +1,82 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json",
+  "displayName": "Data dictionary: reset view",
+  "name": "15867bdff95236b94514",
+  "options": {
+    "targetVisualNames": [
+      "bf28a8677cc3551f6b3b",
+      "69c50fa8a9552071023b",
+      "7bf278b8bde316ad8e36",
+      "a7cd92b7d0769658efd6",
+      "a96f1a442f5a14991a4e"
+    ],
+    "applyOnlyToTargetVisuals": true,
+    "suppressDisplay": true,
+    "suppressActiveSection": true
+  },
+  "explorationState": {
+    "version": "1.3",
+    "activeSection": "f3f90f49eb5de07519e4",
+    "sections": {
+      "f3f90f49eb5de07519e4": {
+        "visualContainers": {
+          "bf28a8677cc3551f6b3b": {
+            "singleVisual": {
+              "visualType": "slicer"
+            }
+          },
+          "69c50fa8a9552071023b": {
+            "singleVisual": {
+              "visualType": "slicer"
+            }
+          },
+          "7bf278b8bde316ad8e36": {
+            "singleVisual": {
+              "visualType": "slicer"
+            }
+          },
+          "a7cd92b7d0769658efd6": {
+            "singleVisual": {
+              "visualType": "tableEx",
+              "orderBy": [
+                {
+                  "Direction": 1,
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Data Dictionary"
+                        }
+                      },
+                      "Property": "Row Order"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "a96f1a442f5a14991a4e": {
+            "singleVisual": {
+              "visualType": "tableEx",
+              "orderBy": [
+                {
+                  "Direction": 1,
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Data Dictionary"
+                        }
+                      },
+                      "Property": "Row Order"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

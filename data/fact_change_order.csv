@@ -1,0 +1,510 @@
+Change Order Number,Submitted Date,Company Key,Project Key,Change Order Status,Change Reason,Revenue Amount,Cost Amount
+CO-00001,2023-02-27,1,1,Approved,Owner Scope Change,91000,78622
+CO-00002,2022-11-04,1,2,Approved,Owner Scope Change,-103500,-93083
+CO-00003,2022-07-27,1,4,Approved,Design Revision,-31500,-26756
+CO-00004,2022-12-24,1,4,Approved,Differing Site Conditions,-14000,-11884
+CO-00005,2023-01-05,1,4,Pending,Owner Scope Change,100500,89810
+CO-00006,2022-12-17,1,5,Approved,Owner Scope Change,203500,184447
+CO-00007,2023-01-26,1,6,Approved,Differing Site Conditions,1048000,926080
+CO-00008,2023-02-23,1,6,Approved,Owner Scope Change,313500,287031
+CO-00009,2022-10-25,1,7,Rejected,Differing Site Conditions,-120500,-99970
+CO-00010,2022-10-18,1,7,Approved,Owner Scope Change,1060000,936750
+CO-00011,2022-12-24,1,7,Approved,Quantity Overrun,327500,272006
+CO-00012,2023-02-08,1,7,Approved,Owner Scope Change,363500,316998
+CO-00013,2023-05-15,1,7,Approved,Design Revision,605500,520513
+CO-00014,2023-12-27,1,9,Pending,Owner Scope Change,256500,238376
+CO-00015,2023-02-04,1,10,Approved,Owner Scope Change,491500,466748
+CO-00016,2023-05-13,1,11,Approved,Design Revision,-178000,-153261
+CO-00017,2023-09-09,1,11,Approved,Owner Scope Change,557500,483372
+CO-00018,2023-07-09,1,12,Approved,Owner Scope Change,-127500,-114517
+CO-00019,2023-10-10,1,12,Approved,Owner Scope Change,530500,503497
+CO-00020,2023-04-21,1,13,Rejected,Design Revision,49000,42565
+CO-00021,2023-06-14,1,13,Approved,Differing Site Conditions,804000,736580
+CO-00022,2023-06-09,1,13,Approved,Owner Scope Change,634500,592946
+CO-00023,2023-07-04,1,13,Approved,Owner Scope Change,726000,668073
+CO-00024,2023-09-21,1,13,Approved,Differing Site Conditions,834000,750908
+CO-00025,2023-06-27,1,14,Approved,Quantity Overrun,106500,98404
+CO-00026,2023-07-24,1,15,Rejected,Owner Scope Change,604000,528567
+CO-00027,2023-10-26,1,15,Approved,Design Revision,1182000,1021321
+CO-00028,2023-07-05,1,16,Rejected,Quantity Overrun,723000,666479
+CO-00029,2023-12-17,1,16,Approved,Owner Scope Change,635500,599815
+CO-00030,2024-05-01,1,16,Approved,Quantity Overrun,710000,630244
+CO-00031,2025-01-12,1,16,Approved,Differing Site Conditions,333000,310498
+CO-00032,2025-04-24,1,16,Approved,Weather and Delay,630500,580710
+CO-00033,2024-02-06,1,17,Approved,Differing Site Conditions,-78500,-73060
+CO-00034,2024-02-07,1,19,Approved,Owner Scope Change,-27000,-22135
+CO-00035,2024-04-27,1,19,Approved,Owner Scope Change,404000,370434
+CO-00036,2024-09-15,1,20,Approved,Design Revision,573500,543037
+CO-00037,2024-02-12,1,21,Approved,Quantity Overrun,225500,205915
+CO-00038,2024-08-25,1,21,Approved,Differing Site Conditions,177000,155647
+CO-00039,2024-09-02,1,21,Rejected,Design Revision,-54000,-49560
+CO-00040,2024-02-19,1,22,Approved,Differing Site Conditions,322500,298471
+CO-00041,2024-07-22,1,22,Approved,Differing Site Conditions,248000,204890
+CO-00042,2024-06-22,1,23,Rejected,Differing Site Conditions,113500,102473
+CO-00043,2024-06-23,1,24,Approved,Differing Site Conditions,394000,331193
+CO-00044,2024-08-15,1,24,Approved,Design Revision,138000,115880
+CO-00045,2024-09-20,1,24,Rejected,Quantity Overrun,549500,503588
+CO-00046,2024-10-19,1,24,Approved,Owner Scope Change,197500,176991
+CO-00047,2024-11-24,1,24,Rejected,Quantity Overrun,3500,3116
+CO-00048,2024-08-03,1,25,Approved,Owner Scope Change,150000,133018
+CO-00049,2025-01-15,1,25,Approved,Differing Site Conditions,114000,105264
+CO-00050,2025-03-23,1,25,Approved,Design Revision,91000,84139
+CO-00051,2024-08-24,1,26,Approved,Owner Scope Change,-42500,-39523
+CO-00052,2024-10-22,1,26,Approved,Owner Scope Change,111500,98171
+CO-00053,2025-01-22,1,26,Approved,Owner Scope Change,-16000,-14320
+CO-00054,2025-03-23,1,26,Approved,Owner Scope Change,379500,336012
+CO-00055,2025-04-12,1,26,Rejected,Owner Scope Change,132500,122684
+CO-00056,2024-10-11,1,27,Approved,Quantity Overrun,454000,389840
+CO-00057,2025-01-23,1,27,Rejected,Design Revision,153000,134020
+CO-00058,2025-03-19,1,28,Approved,Differing Site Conditions,297500,273292
+CO-00059,2025-05-23,1,28,Approved,Owner Scope Change,291500,271253
+CO-00060,2025-02-25,1,30,Approved,Design Revision,184500,159683
+CO-00061,2025-04-25,1,30,Approved,Design Revision,-10500,-9216
+CO-00062,2025-05-16,1,30,Approved,Differing Site Conditions,-21500,-18992
+CO-00063,2025-02-24,1,31,Approved,Quantity Overrun,159500,144028
+CO-00064,2025-07-09,1,31,Approved,Design Revision,67500,58199
+CO-00065,2025-09-25,1,31,Approved,Differing Site Conditions,56000,51589
+CO-00066,2026-03-26,1,31,Approved,Owner Scope Change,119000,105567
+CO-00067,2026-06-02,1,31,Approved,Differing Site Conditions,-36000,-32356
+CO-00068,2026-03-08,1,32,Approved,Differing Site Conditions,-3500,-3191
+CO-00069,2026-03-23,1,32,Approved,Owner Scope Change,18500,16212
+CO-00070,2025-04-11,1,33,Approved,Quantity Overrun,151500,132857
+CO-00071,2025-06-20,1,33,Approved,Design Revision,45000,42288
+CO-00072,2025-08-03,1,33,Approved,Design Revision,15500,14652
+CO-00073,2025-06-08,1,34,Approved,Owner Scope Change,40000,33517
+CO-00074,2025-07-06,1,34,Approved,Owner Scope Change,-13500,-11612
+CO-00075,2025-07-01,1,34,Approved,Owner Scope Change,43500,38549
+CO-00076,2025-10-02,1,34,Approved,Differing Site Conditions,35500,32049
+CO-00077,2026-03-11,1,34,Approved,Quantity Overrun,55500,51527
+CO-00078,2025-06-14,1,35,Approved,Weather and Delay,88000,76653
+CO-00079,2025-11-18,1,35,Approved,Quantity Overrun,97500,85479
+CO-00080,2025-08-07,1,36,Approved,Quantity Overrun,453500,408441
+CO-00081,2025-10-25,1,36,Approved,Owner Scope Change,128000,107490
+CO-00082,2025-11-02,1,36,Approved,Owner Scope Change,269000,227256
+CO-00083,2026-01-27,1,37,Approved,Differing Site Conditions,654000,584505
+CO-00084,2025-11-03,1,38,Approved,Owner Scope Change,37500,31804
+CO-00085,2026-05-24,1,38,Approved,Differing Site Conditions,-14000,-12681
+CO-00086,2026-01-05,1,39,Approved,Owner Scope Change,708500,668352
+CO-00087,2026-02-17,1,39,Approved,Differing Site Conditions,150500,139230
+CO-00088,2026-08-24,1,41,Pending,Owner Scope Change,110500,92323
+CO-00089,2026-07-15,1,42,Pending,Owner Scope Change,39500,35557
+CO-00090,2026-07-27,1,42,Pending,Design Revision,146500,135765
+CO-00091,2026-03-22,1,43,Approved,Differing Site Conditions,156500,141869
+CO-00092,2026-04-04,1,43,Approved,Design Revision,161000,149976
+CO-00093,2026-06-03,1,43,Pending,Quantity Overrun,169000,158648
+CO-00094,2026-09-20,1,43,Rejected,Differing Site Conditions,90000,83474
+CO-00095,2026-09-20,1,43,Rejected,Quantity Overrun,9000,8194
+CO-00096,2026-10-04,1,44,Approved,Differing Site Conditions,289500,259220
+CO-00097,2026-07-10,1,45,Approved,Differing Site Conditions,427500,380958
+CO-00098,2026-08-09,1,45,Approved,Differing Site Conditions,824000,751016
+CO-00099,2026-09-20,1,45,Approved,Quantity Overrun,347500,320404
+CO-00100,2026-11-13,1,45,Approved,Design Revision,529000,468738
+CO-00101,2026-10-03,1,48,Approved,Owner Scope Change,230000,205119
+CO-00102,2026-11-20,1,48,Approved,Quantity Overrun,-48000,-40145
+CO-00103,2026-10-09,1,49,Pending,Owner Scope Change,227500,209278
+CO-00104,2022-07-02,2,51,Rejected,Owner Scope Change,568000,520106
+CO-00105,2022-06-24,2,52,Rejected,Owner Scope Change,-79000,-73878
+CO-00106,2023-05-24,2,52,Approved,Owner Scope Change,193500,177587
+CO-00107,2023-01-11,2,53,Approved,Design Revision,219000,195135
+CO-00108,2023-02-15,2,53,Pending,Owner Scope Change,98000,90320
+CO-00109,2022-06-03,2,54,Rejected,Owner Scope Change,340500,285032
+CO-00110,2022-11-20,2,54,Approved,Owner Scope Change,62000,53324
+CO-00111,2023-04-04,2,54,Approved,Differing Site Conditions,-71500,-60192
+CO-00112,2023-07-04,2,54,Approved,Design Revision,226000,187909
+CO-00113,2023-08-06,2,54,Approved,Weather and Delay,-54500,-48944
+CO-00114,2023-03-04,2,57,Approved,Owner Scope Change,179500,159370
+CO-00115,2022-12-27,2,58,Approved,Quantity Overrun,83500,76792
+CO-00116,2023-01-16,2,58,Approved,Owner Scope Change,87500,80419
+CO-00117,2023-04-03,2,58,Approved,Design Revision,15000,13621
+CO-00118,2023-04-04,2,59,Approved,Owner Scope Change,169000,153965
+CO-00119,2024-02-05,2,59,Approved,Design Revision,218500,184908
+CO-00120,2024-05-05,2,59,Approved,Quantity Overrun,72000,61231
+CO-00121,2023-05-16,2,60,Approved,Weather and Delay,253500,224478
+CO-00122,2024-02-07,2,60,Approved,Owner Scope Change,-30500,-25771
+CO-00123,2023-11-11,2,61,Approved,Design Revision,64000,57970
+CO-00124,2023-04-09,2,62,Approved,Owner Scope Change,-124000,-116447
+CO-00125,2023-05-22,2,62,Approved,Quantity Overrun,163500,147298
+CO-00126,2023-06-18,2,62,Approved,Differing Site Conditions,160000,148238
+CO-00127,2023-08-05,2,62,Approved,Quantity Overrun,739000,690529
+CO-00128,2023-08-22,2,62,Approved,Design Revision,379000,360009
+CO-00129,2023-10-21,2,64,Approved,Owner Scope Change,9500,8082
+CO-00130,2023-10-01,2,64,Rejected,Design Revision,97000,80485
+CO-00131,2023-07-17,2,65,Approved,Design Revision,24500,21586
+CO-00132,2023-09-01,2,65,Rejected,Differing Site Conditions,290000,249382
+CO-00133,2023-10-18,2,65,Approved,Differing Site Conditions,252500,207547
+CO-00134,2024-05-24,2,65,Approved,Differing Site Conditions,133000,117382
+CO-00135,2024-05-11,2,65,Approved,Design Revision,374000,335629
+CO-00136,2024-01-23,2,66,Approved,Owner Scope Change,394000,364211
+CO-00137,2024-01-18,2,66,Approved,Design Revision,-79000,-71450
+CO-00138,2024-03-11,2,66,Approved,Owner Scope Change,217500,196809
+CO-00139,2024-03-01,2,66,Approved,Owner Scope Change,349000,326667
+CO-00140,2024-04-15,2,66,Pending,Quantity Overrun,253000,223239
+CO-00141,2023-08-13,2,67,Approved,Differing Site Conditions,178000,161821
+CO-00142,2023-12-21,2,67,Approved,Differing Site Conditions,353000,317177
+CO-00143,2024-01-20,2,67,Approved,Differing Site Conditions,-49000,-45038
+CO-00144,2024-04-24,2,69,Approved,Quantity Overrun,1760000,1626978
+CO-00145,2024-04-16,2,69,Approved,Quantity Overrun,994000,886019
+CO-00146,2024-08-02,2,69,Approved,Differing Site Conditions,742500,641590
+CO-00147,2024-05-21,2,70,Approved,Quantity Overrun,506000,418712
+CO-00148,2024-03-23,2,71,Approved,Owner Scope Change,87000,73198
+CO-00149,2024-09-15,2,71,Approved,Differing Site Conditions,-32500,-28068
+CO-00150,2025-03-18,2,71,Approved,Design Revision,142000,130558
+CO-00151,2024-05-21,2,73,Approved,Owner Scope Change,20500,18391
+CO-00152,2024-05-19,2,73,Approved,Differing Site Conditions,379500,334761
+CO-00153,2024-08-17,2,73,Approved,Quantity Overrun,291500,273036
+CO-00154,2024-08-02,2,73,Approved,Owner Scope Change,-60000,-56346
+CO-00155,2024-08-24,2,73,Approved,Owner Scope Change,554500,524356
+CO-00156,2024-06-20,2,74,Rejected,Design Revision,71500,63790
+CO-00157,2024-09-13,2,74,Pending,Owner Scope Change,67000,57833
+CO-00158,2024-09-01,2,74,Approved,Owner Scope Change,-11000,-9776
+CO-00159,2025-01-07,2,75,Approved,Design Revision,259000,240155
+CO-00160,2024-11-05,2,76,Approved,Owner Scope Change,599000,515423
+CO-00161,2024-12-23,2,76,Approved,Design Revision,528000,476402
+CO-00162,2024-09-02,2,77,Approved,Design Revision,402000,368879
+CO-00163,2024-10-06,2,77,Approved,Differing Site Conditions,287500,244365
+CO-00164,2024-11-13,2,77,Approved,Owner Scope Change,76500,62196
+CO-00165,2024-12-19,2,78,Rejected,Owner Scope Change,142000,117507
+CO-00166,2025-02-10,2,79,Pending,Owner Scope Change,86500,76689
+CO-00167,2025-10-27,2,79,Rejected,Quantity Overrun,-5000,-4638
+CO-00168,2026-08-14,2,81,Approved,Differing Site Conditions,43000,38438
+CO-00169,2025-03-26,2,82,Approved,Design Revision,174000,161100
+CO-00170,2025-03-20,2,82,Approved,Quantity Overrun,172500,148588
+CO-00171,2025-07-13,2,83,Pending,Owner Scope Change,1667000,1435885
+CO-00172,2025-09-21,2,83,Approved,Owner Scope Change,1403500,1242685
+CO-00173,2025-11-23,2,83,Approved,Owner Scope Change,1600000,1413497
+CO-00174,2025-06-23,2,84,Rejected,Differing Site Conditions,-113500,-102654
+CO-00175,2025-11-22,2,84,Approved,Owner Scope Change,109500,95229
+CO-00176,2025-12-21,2,84,Approved,Quantity Overrun,765500,693643
+CO-00177,2026-02-25,2,85,Approved,Owner Scope Change,6500,5858
+CO-00178,2026-03-12,2,86,Pending,Quantity Overrun,61000,53630
+CO-00179,2026-05-20,2,86,Approved,Design Revision,47000,41887
+CO-00180,2026-01-13,2,87,Approved,Design Revision,53000,46744
+CO-00181,2025-10-09,2,88,Approved,Owner Scope Change,386500,335123
+CO-00182,2025-12-23,2,88,Approved,Quantity Overrun,385500,320627
+CO-00183,2026-01-21,2,88,Approved,Differing Site Conditions,471000,392568
+CO-00184,2026-03-24,2,89,Approved,Owner Scope Change,252000,219360
+CO-00185,2026-04-05,2,92,Approved,Differing Site Conditions,611000,550493
+CO-00186,2026-10-24,2,94,Approved,Owner Scope Change,315000,271870
+CO-00187,2026-08-16,2,95,Approved,Differing Site Conditions,86000,74373
+CO-00188,2026-08-08,2,95,Rejected,Quantity Overrun,78500,69300
+CO-00189,2026-08-21,2,97,Pending,Design Revision,-92500,-86287
+CO-00190,2026-11-17,2,97,Approved,Owner Scope Change,241500,215406
+CO-00191,2022-02-04,3,101,Rejected,Owner Scope Change,147000,135747
+CO-00192,2022-03-26,3,101,Approved,Owner Scope Change,595500,529718
+CO-00193,2022-05-25,3,102,Approved,Differing Site Conditions,91500,83625
+CO-00194,2022-06-15,3,102,Approved,Owner Scope Change,58000,53519
+CO-00195,2022-06-18,3,102,Approved,Owner Scope Change,176500,155827
+CO-00196,2022-07-26,3,102,Approved,Owner Scope Change,-32000,-28769
+CO-00197,2022-07-02,3,102,Approved,Differing Site Conditions,207000,195792
+CO-00198,2022-09-15,3,104,Approved,Differing Site Conditions,18500,15848
+CO-00199,2022-09-21,3,104,Approved,Owner Scope Change,46000,42352
+CO-00200,2022-09-13,3,105,Approved,Owner Scope Change,-70000,-61503
+CO-00201,2022-10-26,3,106,Rejected,Owner Scope Change,1209000,1134524
+CO-00202,2023-02-15,3,106,Approved,Design Revision,495000,449696
+CO-00203,2022-11-24,3,107,Approved,Owner Scope Change,80500,73971
+CO-00204,2023-03-06,3,107,Approved,Quantity Overrun,44500,40062
+CO-00205,2023-03-27,3,108,Approved,Design Revision,57000,52254
+CO-00206,2023-05-06,3,109,Approved,Weather and Delay,53000,46397
+CO-00207,2023-10-23,3,109,Approved,Owner Scope Change,-9000,-7565
+CO-00208,2023-12-25,3,109,Approved,Owner Scope Change,-11500,-9360
+CO-00209,2023-08-27,3,111,Approved,Quantity Overrun,12000,10853
+CO-00210,2024-02-05,3,111,Approved,Quantity Overrun,3000,2822
+CO-00211,2023-06-14,3,112,Approved,Design Revision,189500,165033
+CO-00212,2023-07-02,3,112,Approved,Design Revision,-32500,-26945
+CO-00213,2023-08-01,3,112,Rejected,Weather and Delay,-29500,-25725
+CO-00214,2023-08-17,3,112,Approved,Quantity Overrun,80000,68578
+CO-00215,2023-08-13,3,112,Approved,Owner Scope Change,53000,46586
+CO-00216,2023-11-22,3,113,Approved,Design Revision,66500,59983
+CO-00217,2024-01-05,3,113,Approved,Differing Site Conditions,62000,57532
+CO-00218,2024-02-05,3,113,Approved,Design Revision,58000,52667
+CO-00219,2024-04-11,3,114,Approved,Differing Site Conditions,371500,335666
+CO-00220,2023-10-13,3,115,Approved,Owner Scope Change,4000,3744
+CO-00221,2023-12-03,3,115,Approved,Owner Scope Change,10000,8888
+CO-00222,2024-01-10,3,115,Approved,Owner Scope Change,-9500,-8100
+CO-00223,2023-12-17,3,116,Approved,Differing Site Conditions,260500,237852
+CO-00224,2024-01-04,3,116,Approved,Owner Scope Change,284500,262579
+CO-00225,2024-02-01,3,116,Approved,Owner Scope Change,454000,423577
+CO-00226,2024-02-07,3,116,Approved,Differing Site Conditions,362500,335049
+CO-00227,2024-03-09,3,116,Approved,Quantity Overrun,-102500,-89002
+CO-00228,2024-02-15,3,117,Approved,Owner Scope Change,370500,342917
+CO-00229,2024-09-09,3,118,Approved,Quantity Overrun,-30000,-26536
+CO-00230,2025-06-12,3,118,Approved,Owner Scope Change,35000,31934
+CO-00231,2024-05-05,3,119,Approved,Design Revision,7000,6195
+CO-00232,2024-11-10,3,119,Approved,Design Revision,200500,176511
+CO-00233,2024-06-19,3,121,Approved,Differing Site Conditions,354000,312505
+CO-00234,2024-06-05,3,121,Approved,Differing Site Conditions,170500,149165
+CO-00235,2024-12-15,3,121,Approved,Weather and Delay,248000,230150
+CO-00236,2024-09-09,3,122,Rejected,Design Revision,22500,18354
+CO-00237,2025-08-06,3,122,Approved,Owner Scope Change,328500,277309
+CO-00238,2026-05-24,3,122,Approved,Owner Scope Change,252500,209617
+CO-00239,2026-05-10,3,122,Approved,Differing Site Conditions,82500,70582
+CO-00240,2026-06-24,3,122,Approved,Differing Site Conditions,44500,37557
+CO-00241,2025-08-22,3,126,Approved,Owner Scope Change,227500,199207
+CO-00242,2025-11-24,3,126,Approved,Design Revision,-32500,-28025
+CO-00243,2026-08-23,3,126,Pending,Quantity Overrun,155000,137651
+CO-00244,2025-07-25,3,127,Approved,Quantity Overrun,199000,183925
+CO-00245,2026-01-26,3,127,Approved,Differing Site Conditions,572500,524041
+CO-00246,2026-02-22,3,127,Approved,Design Revision,761500,701078
+CO-00247,2025-06-03,3,128,Rejected,Design Revision,762000,692984
+CO-00248,2025-06-02,3,128,Approved,Differing Site Conditions,477500,445678
+CO-00249,2025-07-16,3,128,Approved,Design Revision,126000,107617
+CO-00250,2025-07-09,3,128,Approved,Owner Scope Change,593000,525803
+CO-00251,2025-08-11,3,128,Approved,Differing Site Conditions,37500,34927
+CO-00252,2025-07-22,3,129,Approved,Differing Site Conditions,77000,69086
+CO-00253,2025-09-05,3,129,Approved,Owner Scope Change,89500,84387
+CO-00254,2025-09-23,3,129,Approved,Design Revision,-16500,-14954
+CO-00255,2026-06-06,3,129,Approved,Owner Scope Change,59500,54490
+CO-00256,2026-06-05,3,129,Approved,Quantity Overrun,4000,3706
+CO-00257,2026-02-12,3,130,Approved,Owner Scope Change,333500,310273
+CO-00258,2026-03-04,3,131,Rejected,Design Revision,206500,190244
+CO-00259,2026-06-19,3,131,Approved,Differing Site Conditions,-79500,-71840
+CO-00260,2026-09-04,3,131,Approved,Quantity Overrun,404000,374193
+CO-00261,2026-11-14,3,131,Approved,Differing Site Conditions,14500,13267
+CO-00262,2026-10-24,3,134,Approved,Owner Scope Change,160000,143259
+CO-00263,2026-04-14,3,135,Approved,Owner Scope Change,1115000,959131
+CO-00264,2026-04-02,3,136,Approved,Quantity Overrun,-12000,-10537
+CO-00265,2026-06-14,3,136,Approved,Quantity Overrun,77000,71420
+CO-00266,2026-07-14,3,136,Approved,Design Revision,95500,79861
+CO-00267,2026-07-15,3,136,Approved,Owner Scope Change,84000,72551
+CO-00268,2026-08-03,3,136,Approved,Differing Site Conditions,88000,75533
+CO-00269,2026-06-11,3,137,Approved,Owner Scope Change,154000,127983
+CO-00270,2026-06-11,3,137,Pending,Differing Site Conditions,33000,29939
+CO-00271,2026-10-16,3,138,Approved,Owner Scope Change,147500,131098
+CO-00272,2026-07-17,3,139,Approved,Quantity Overrun,241000,224164
+CO-00273,2026-10-21,3,140,Approved,Differing Site Conditions,114500,102203
+CO-00274,2026-11-15,3,141,Approved,Quantity Overrun,-20500,-18288
+CO-00275,2022-03-26,4,143,Approved,Owner Scope Change,297500,255986
+CO-00276,2022-05-12,4,143,Approved,Differing Site Conditions,-58000,-52666
+CO-00277,2022-08-19,4,143,Approved,Owner Scope Change,97000,89459
+CO-00278,2022-10-08,4,143,Approved,Quantity Overrun,143000,121030
+CO-00279,2022-10-03,4,143,Approved,Owner Scope Change,91500,76754
+CO-00280,2022-08-27,4,144,Approved,Weather and Delay,143500,133001
+CO-00281,2023-03-07,4,144,Approved,Differing Site Conditions,58000,51944
+CO-00282,2022-07-17,4,145,Pending,Quantity Overrun,809500,718747
+CO-00283,2022-08-19,4,145,Approved,Differing Site Conditions,632000,549282
+CO-00284,2022-12-03,4,145,Approved,Design Revision,711500,639918
+CO-00285,2022-11-27,4,149,Approved,Differing Site Conditions,226000,200292
+CO-00286,2023-01-06,4,149,Approved,Owner Scope Change,28000,25700
+CO-00287,2023-04-03,4,149,Approved,Design Revision,165500,151371
+CO-00288,2023-04-25,4,149,Approved,Quantity Overrun,58500,53425
+CO-00289,2023-06-04,4,149,Approved,Weather and Delay,155000,139612
+CO-00290,2022-11-22,4,150,Approved,Owner Scope Change,170500,156346
+CO-00291,2022-11-22,4,150,Approved,Differing Site Conditions,100500,92773
+CO-00292,2022-12-24,4,150,Approved,Weather and Delay,178000,162095
+CO-00293,2023-03-26,4,150,Approved,Owner Scope Change,274500,241764
+CO-00294,2023-07-22,4,150,Approved,Owner Scope Change,28000,25933
+CO-00295,2023-01-03,4,151,Approved,Owner Scope Change,119500,102569
+CO-00296,2023-03-12,4,151,Approved,Owner Scope Change,120000,101602
+CO-00297,2023-06-02,4,151,Approved,Owner Scope Change,-8500,-7061
+CO-00298,2023-07-15,4,151,Rejected,Owner Scope Change,118000,100835
+CO-00299,2023-09-17,4,151,Approved,Design Revision,48000,40622
+CO-00300,2023-10-13,4,152,Approved,Design Revision,291500,270208
+CO-00301,2024-01-08,4,152,Approved,Owner Scope Change,66000,62354
+CO-00302,2024-08-26,4,152,Approved,Differing Site Conditions,286500,258911
+CO-00303,2023-03-16,4,153,Approved,Differing Site Conditions,167000,143162
+CO-00304,2023-05-10,4,154,Approved,Owner Scope Change,22000,20122
+CO-00305,2023-05-06,4,154,Approved,Owner Scope Change,60500,56653
+CO-00306,2023-07-07,4,154,Approved,Owner Scope Change,64000,55897
+CO-00307,2023-08-06,4,154,Approved,Quantity Overrun,112000,101743
+CO-00308,2023-09-16,4,154,Approved,Weather and Delay,49500,44500
+CO-00309,2023-08-05,4,155,Rejected,Owner Scope Change,493500,403200
+CO-00310,2023-09-05,4,157,Approved,Differing Site Conditions,323500,272380
+CO-00311,2023-09-19,4,157,Approved,Design Revision,187500,162647
+CO-00312,2023-10-23,4,157,Approved,Owner Scope Change,212000,191309
+CO-00313,2023-10-08,4,157,Rejected,Quantity Overrun,187500,158918
+CO-00314,2023-12-15,4,157,Approved,Owner Scope Change,273500,232545
+CO-00315,2023-10-03,4,158,Approved,Quantity Overrun,418000,346099
+CO-00316,2023-11-12,4,158,Approved,Owner Scope Change,441500,376714
+CO-00317,2024-01-04,4,159,Pending,Design Revision,-49500,-45936
+CO-00318,2024-08-20,4,160,Approved,Weather and Delay,170500,140640
+CO-00319,2025-05-16,4,160,Approved,Owner Scope Change,139500,127263
+CO-00320,2025-11-08,4,160,Pending,Design Revision,249500,212072
+CO-00321,2024-02-05,4,161,Approved,Differing Site Conditions,78000,71899
+CO-00322,2024-02-07,4,161,Approved,Owner Scope Change,183000,171305
+CO-00323,2024-03-19,4,161,Rejected,Owner Scope Change,390500,347080
+CO-00324,2025-03-14,4,162,Approved,Differing Site Conditions,318500,263477
+CO-00325,2024-04-17,4,163,Approved,Quantity Overrun,188000,176351
+CO-00326,2024-05-16,4,163,Approved,Differing Site Conditions,-53500,-47950
+CO-00327,2024-05-06,4,163,Approved,Differing Site Conditions,154500,144444
+CO-00328,2024-06-07,4,163,Approved,Owner Scope Change,143500,126891
+CO-00329,2024-10-22,4,163,Approved,Differing Site Conditions,371500,344701
+CO-00330,2025-06-04,4,164,Approved,Differing Site Conditions,1170000,1015521
+CO-00331,2025-08-17,4,164,Approved,Design Revision,1091500,951186
+CO-00332,2024-07-01,4,165,Approved,Design Revision,231000,212684
+CO-00333,2024-10-14,4,165,Approved,Design Revision,-17000,-14799
+CO-00334,2024-10-09,4,165,Approved,Owner Scope Change,3000,2510
+CO-00335,2024-11-04,4,165,Approved,Design Revision,-33500,-29166
+CO-00336,2024-12-11,4,165,Approved,Owner Scope Change,96000,83425
+CO-00337,2025-03-10,4,166,Approved,Owner Scope Change,131000,116732
+CO-00338,2025-03-12,4,166,Approved,Differing Site Conditions,212000,197019
+CO-00339,2024-10-11,4,167,Approved,Owner Scope Change,34500,31050
+CO-00340,2025-03-14,4,167,Approved,Differing Site Conditions,37500,30379
+CO-00341,2024-12-16,4,168,Approved,Design Revision,-291500,-252676
+CO-00342,2025-04-05,4,168,Approved,Owner Scope Change,1014500,828999
+CO-00343,2025-07-07,4,168,Approved,Differing Site Conditions,1609500,1461604
+CO-00344,2025-01-07,4,169,Pending,Owner Scope Change,375000,343028
+CO-00345,2025-05-23,4,170,Approved,Design Revision,181500,168211
+CO-00346,2025-05-23,4,170,Approved,Differing Site Conditions,-27000,-23431
+CO-00347,2025-06-11,4,170,Approved,Design Revision,136500,116786
+CO-00348,2025-08-25,4,170,Approved,Quantity Overrun,53500,47134
+CO-00349,2025-08-02,4,170,Approved,Weather and Delay,211000,187470
+CO-00350,2026-01-25,4,172,Approved,Design Revision,120500,110540
+CO-00351,2025-05-18,4,173,Pending,Differing Site Conditions,113000,97296
+CO-00352,2025-11-23,4,173,Approved,Owner Scope Change,147000,133141
+CO-00353,2025-07-20,4,174,Approved,Design Revision,439000,401873
+CO-00354,2025-10-14,4,174,Rejected,Design Revision,229500,215737
+CO-00355,2025-12-01,4,174,Rejected,Differing Site Conditions,383000,360422
+CO-00356,2026-10-22,4,174,Approved,Quantity Overrun,115000,102291
+CO-00357,2026-11-19,4,174,Approved,Owner Scope Change,411500,379851
+CO-00358,2025-09-09,4,175,Approved,Quantity Overrun,231000,209646
+CO-00359,2025-12-24,4,175,Approved,Owner Scope Change,329500,308893
+CO-00360,2026-03-09,4,175,Approved,Owner Scope Change,197500,183876
+CO-00361,2026-06-13,4,175,Approved,Design Revision,21500,20127
+CO-00362,2026-08-19,4,175,Approved,Owner Scope Change,-1500,-1347
+CO-00363,2025-10-04,4,176,Approved,Owner Scope Change,-37500,-35645
+CO-00364,2025-12-04,4,176,Approved,Owner Scope Change,41000,37255
+CO-00365,2026-02-10,4,177,Approved,Owner Scope Change,406000,360437
+CO-00366,2026-06-23,4,177,Approved,Differing Site Conditions,619500,554226
+CO-00367,2026-01-19,4,178,Approved,Owner Scope Change,338000,300914
+CO-00368,2026-01-21,4,178,Approved,Owner Scope Change,449500,390746
+CO-00369,2026-06-02,4,179,Approved,Weather and Delay,388500,359352
+CO-00370,2026-05-02,4,180,Approved,Quantity Overrun,1786500,1674690
+CO-00371,2026-09-11,4,180,Approved,Owner Scope Change,970500,909267
+CO-00372,2026-09-02,4,181,Approved,Design Revision,-36000,-32786
+CO-00373,2026-11-05,4,182,Approved,Owner Scope Change,21500,17757
+CO-00374,2026-08-25,4,184,Rejected,Design Revision,32000,26624
+CO-00375,2026-08-19,4,184,Approved,Quantity Overrun,-38000,-33393
+CO-00376,2026-09-19,4,185,Approved,Design Revision,601500,543589
+CO-00377,2022-02-10,5,188,Approved,Differing Site Conditions,266000,225256
+CO-00378,2022-03-15,5,188,Approved,Owner Scope Change,369500,326386
+CO-00379,2022-06-26,5,189,Approved,Weather and Delay,563500,503687
+CO-00380,2022-07-19,5,189,Approved,Weather and Delay,271500,229874
+CO-00381,2023-04-07,5,191,Approved,Design Revision,7000,6250
+CO-00382,2023-09-11,5,191,Approved,Design Revision,-17500,-15058
+CO-00383,2022-12-08,5,192,Approved,Owner Scope Change,226500,200768
+CO-00384,2023-04-13,5,192,Approved,Owner Scope Change,223000,186572
+CO-00385,2023-02-18,5,193,Approved,Design Revision,203000,171375
+CO-00386,2024-04-27,5,194,Approved,Owner Scope Change,647500,605034
+CO-00387,2023-02-18,5,195,Approved,Differing Site Conditions,98000,89870
+CO-00388,2023-03-11,5,195,Approved,Differing Site Conditions,225000,205370
+CO-00389,2023-04-17,5,195,Approved,Differing Site Conditions,448500,411583
+CO-00390,2023-04-01,5,195,Approved,Owner Scope Change,490000,420767
+CO-00391,2023-05-23,5,195,Approved,Owner Scope Change,19000,17012
+CO-00392,2023-07-22,5,197,Approved,Design Revision,120500,111160
+CO-00393,2023-12-27,5,197,Approved,Differing Site Conditions,117500,109261
+CO-00394,2023-08-08,5,198,Approved,Design Revision,686000,574436
+CO-00395,2023-09-19,5,198,Approved,Owner Scope Change,545500,481127
+CO-00396,2024-11-07,5,198,Approved,Owner Scope Change,731500,663125
+CO-00397,2023-11-11,5,199,Approved,Weather and Delay,934500,859315
+CO-00398,2025-04-12,5,199,Approved,Owner Scope Change,563500,500592
+CO-00399,2024-04-14,5,201,Approved,Design Revision,3000,2622
+CO-00400,2024-06-06,5,201,Approved,Design Revision,-30500,-27757
+CO-00401,2024-03-10,5,202,Approved,Quantity Overrun,159000,141680
+CO-00402,2024-12-17,5,202,Approved,Owner Scope Change,144000,125785
+CO-00403,2024-07-27,5,204,Approved,Design Revision,173500,152236
+CO-00404,2024-12-18,5,204,Approved,Differing Site Conditions,41000,37887
+CO-00405,2024-10-08,5,206,Approved,Quantity Overrun,94000,88520
+CO-00406,2025-07-05,5,206,Approved,Owner Scope Change,188000,168919
+CO-00407,2024-12-19,5,207,Approved,Owner Scope Change,1615000,1424027
+CO-00408,2025-05-09,5,207,Approved,Quantity Overrun,1382500,1217905
+CO-00409,2025-07-27,5,207,Rejected,Owner Scope Change,948000,858790
+CO-00410,2025-09-13,5,207,Pending,Differing Site Conditions,1682000,1494626
+CO-00411,2026-01-19,5,207,Approved,Differing Site Conditions,1099500,918697
+CO-00412,2025-11-18,5,208,Approved,Weather and Delay,775000,679940
+CO-00413,2025-07-01,5,209,Approved,Differing Site Conditions,793500,726972
+CO-00414,2025-05-21,5,210,Rejected,Quantity Overrun,29000,24904
+CO-00415,2025-09-18,5,211,Approved,Owner Scope Change,478500,421990
+CO-00416,2025-11-16,5,211,Approved,Quantity Overrun,-67500,-61369
+CO-00417,2025-09-08,5,212,Approved,Owner Scope Change,-9500,-8827
+CO-00418,2026-06-11,5,212,Approved,Owner Scope Change,0,0
+CO-00419,2026-08-04,5,212,Rejected,Differing Site Conditions,172500,157634
+CO-00420,2026-01-24,5,213,Approved,Owner Scope Change,149500,132988
+CO-00421,2026-09-19,5,214,Pending,Owner Scope Change,231000,202750
+CO-00422,2026-03-15,5,216,Approved,Design Revision,218000,181978
+CO-00423,2026-10-21,5,216,Approved,Differing Site Conditions,415000,336502
+CO-00424,2026-07-03,5,218,Approved,Owner Scope Change,-155000,-129478
+CO-00425,2022-04-11,6,222,Approved,Quantity Overrun,86500,80740
+CO-00426,2022-06-05,6,222,Rejected,Owner Scope Change,71500,66171
+CO-00427,2022-07-10,6,222,Approved,Owner Scope Change,104000,93823
+CO-00428,2022-09-08,6,223,Approved,Owner Scope Change,272500,245742
+CO-00429,2023-06-17,6,223,Approved,Quantity Overrun,26000,23459
+CO-00430,2022-07-18,6,224,Approved,Quantity Overrun,300000,261673
+CO-00431,2022-10-06,6,224,Pending,Owner Scope Change,-45000,-42293
+CO-00432,2022-10-25,6,224,Approved,Quantity Overrun,240000,206723
+CO-00433,2022-11-20,6,224,Approved,Quantity Overrun,321000,288045
+CO-00434,2022-12-06,6,224,Approved,Differing Site Conditions,-35000,-30965
+CO-00435,2024-04-07,6,225,Pending,Differing Site Conditions,381000,343614
+CO-00436,2023-01-20,6,227,Approved,Weather and Delay,208000,179859
+CO-00437,2023-03-12,6,228,Approved,Differing Site Conditions,38000,31589
+CO-00438,2023-05-06,6,229,Approved,Design Revision,651000,559588
+CO-00439,2023-06-19,6,229,Approved,Owner Scope Change,88500,75850
+CO-00440,2023-06-21,6,229,Approved,Owner Scope Change,645000,580548
+CO-00441,2023-07-20,6,230,Approved,Owner Scope Change,21500,19816
+CO-00442,2023-08-11,6,230,Approved,Owner Scope Change,93500,79849
+CO-00443,2023-10-16,6,230,Approved,Design Revision,26000,22363
+CO-00444,2023-12-21,6,230,Approved,Owner Scope Change,12000,10653
+CO-00445,2024-01-27,6,230,Approved,Quantity Overrun,77500,67705
+CO-00446,2024-01-18,6,232,Approved,Owner Scope Change,436500,386408
+CO-00447,2024-01-07,6,233,Approved,Owner Scope Change,-20000,-17981
+CO-00448,2024-02-03,6,233,Approved,Differing Site Conditions,-3000,-2553
+CO-00449,2024-08-11,6,234,Approved,Quantity Overrun,29500,26076
+CO-00450,2024-12-23,6,234,Approved,Owner Scope Change,261000,234952
+CO-00451,2024-11-14,6,235,Approved,Owner Scope Change,263500,249253
+CO-00452,2024-12-07,6,235,Approved,Design Revision,216500,203907
+CO-00453,2025-08-05,6,235,Approved,Quantity Overrun,297500,276833
+CO-00454,2024-07-19,6,236,Approved,Differing Site Conditions,125500,113971
+CO-00455,2024-07-13,6,236,Approved,Owner Scope Change,69500,62934
+CO-00456,2024-07-13,6,236,Approved,Design Revision,-12000,-10865
+CO-00457,2024-09-09,6,236,Rejected,Design Revision,-9500,-8563
+CO-00458,2024-11-16,6,236,Approved,Design Revision,123500,114386
+CO-00459,2024-09-23,6,237,Approved,Differing Site Conditions,-41000,-35672
+CO-00460,2025-04-25,6,239,Approved,Differing Site Conditions,744500,652242
+CO-00461,2025-05-23,6,240,Approved,Differing Site Conditions,207000,184685
+CO-00462,2025-08-13,6,242,Approved,Quantity Overrun,175500,156536
+CO-00463,2025-09-23,6,242,Approved,Owner Scope Change,-32500,-30704
+CO-00464,2025-10-16,6,242,Approved,Owner Scope Change,121000,105964
+CO-00465,2025-09-13,6,243,Approved,Owner Scope Change,143500,131778
+CO-00466,2025-10-21,6,243,Approved,Quantity Overrun,164000,147436
+CO-00467,2025-11-25,6,243,Approved,Quantity Overrun,133000,122434
+CO-00468,2026-07-08,6,243,Approved,Quantity Overrun,31000,28116
+CO-00469,2026-03-24,6,244,Approved,Owner Scope Change,321500,284428
+CO-00470,2026-08-23,6,244,Approved,Owner Scope Change,287500,258450
+CO-00471,2026-09-15,6,248,Rejected,Quantity Overrun,13500,12388
+CO-00472,2023-06-15,7,251,Approved,Owner Scope Change,75500,63388
+CO-00473,2023-07-12,7,251,Approved,Differing Site Conditions,151500,134561
+CO-00474,2023-09-16,7,251,Approved,Owner Scope Change,26500,22841
+CO-00475,2022-11-03,7,252,Approved,Design Revision,215000,198448
+CO-00476,2023-01-06,7,252,Approved,Design Revision,22000,18370
+CO-00477,2023-07-22,7,252,Approved,Design Revision,283500,257061
+CO-00478,2023-11-20,7,252,Approved,Owner Scope Change,37000,34192
+CO-00479,2023-11-05,7,252,Approved,Differing Site Conditions,9000,8065
+CO-00480,2023-01-22,7,253,Approved,Owner Scope Change,318000,288679
+CO-00481,2023-03-05,7,253,Approved,Design Revision,149500,139532
+CO-00482,2023-04-22,7,253,Approved,Owner Scope Change,129500,114596
+CO-00483,2023-10-12,7,253,Rejected,Weather and Delay,333000,291978
+CO-00484,2024-03-25,7,253,Approved,Design Revision,3500,3018
+CO-00485,2023-09-26,7,254,Approved,Design Revision,307500,259567
+CO-00486,2024-06-25,7,254,Approved,Owner Scope Change,-69000,-59897
+CO-00487,2024-08-24,7,254,Approved,Owner Scope Change,136000,126925
+CO-00488,2023-10-27,7,255,Approved,Differing Site Conditions,-28000,-24338
+CO-00489,2023-11-18,7,255,Approved,Owner Scope Change,179500,149527
+CO-00490,2023-12-04,7,255,Approved,Weather and Delay,262000,224891
+CO-00491,2024-05-24,7,256,Approved,Differing Site Conditions,484000,461478
+CO-00492,2024-05-19,7,256,Approved,Owner Scope Change,-85000,-78623
+CO-00493,2024-06-05,7,256,Approved,Design Revision,114500,106381
+CO-00494,2024-10-02,7,257,Approved,Weather and Delay,141500,131570
+CO-00495,2024-10-11,7,257,Approved,Design Revision,23500,22186
+CO-00496,2025-04-02,7,258,Approved,Owner Scope Change,46000,40384
+CO-00497,2025-10-03,7,258,Approved,Differing Site Conditions,81500,71692
+CO-00498,2025-12-10,7,258,Approved,Differing Site Conditions,92500,81019
+CO-00499,2025-09-23,7,259,Approved,Design Revision,-8000,-7310
+CO-00500,2025-09-21,7,259,Approved,Owner Scope Change,5000,4352
+CO-00501,2025-12-17,7,259,Approved,Design Revision,219500,195220
+CO-00502,2025-12-07,7,259,Approved,Owner Scope Change,-39500,-36602
+CO-00503,2026-05-24,7,259,Approved,Differing Site Conditions,175500,153159
+CO-00504,2025-12-22,7,260,Approved,Owner Scope Change,484000,441511
+CO-00505,2026-08-18,7,260,Pending,Differing Site Conditions,756500,693825
+CO-00506,2026-11-08,7,260,Approved,Design Revision,522000,461307
+CO-00507,2026-06-06,7,261,Approved,Owner Scope Change,-59000,-53439
+CO-00508,2026-10-02,7,261,Approved,Owner Scope Change,83000,73386
+CO-00509,2026-11-27,7,263,Approved,Quantity Overrun,255000,240786

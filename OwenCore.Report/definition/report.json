@@ -1,0 +1,160 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.3.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "Fluent2-CY26SU10",
+      "reportVersionAtImport": {
+        "visual": "2.14.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "SharedResources"
+    },
+    "customTheme": {
+      "name": "OwenCoreConcept34067003.json",
+      "reportVersionAtImport": {
+        "visual": "2.14.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "RegisteredResources"
+    }
+  },
+  "objects": {
+    "section": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Top'"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspacePane": [
+      {
+        "properties": {
+          "expanded": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
+              }
+            }
+          },
+          "visible": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "Fluent2-CY26SU10",
+          "path": "BaseThemes/Fluent2-CY26SU10.json",
+          "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "filterpanel34067002.png",
+          "path": "filterpanel34067002.png",
+          "type": "Image"
+        },
+        {
+          "name": "scrim34067005.png",
+          "path": "scrim34067005.png",
+          "type": "Image"
+        },
+        {
+          "name": "aboutpanel34067006.png",
+          "path": "aboutpanel34067006.png",
+          "type": "Image"
+        },
+        {
+          "name": "arch-hero34067004.png",
+          "path": "arch-hero34067004.png",
+          "type": "Image"
+        },
+        {
+          "name": "cover-band34067007.jpg",
+          "path": "cover-band34067007.jpg",
+          "type": "Image"
+        },
+        {
+          "name": "bg-cover-97d170e1.png",
+          "path": "bg-cover-97d170e1.png",
+          "type": "Image"
+        },
+        {
+          "name": "bg-example-82bae80a.png",
+          "path": "bg-example-82bae80a.png",
+          "type": "Image"
+        },
+        {
+          "name": "bg-modelhealth-97d170e1.png",
+          "path": "bg-modelhealth-97d170e1.png",
+          "type": "Image"
+        },
+        {
+          "name": "bg-detail-97d170e1.png",
+          "path": "bg-detail-97d170e1.png",
+          "type": "Image"
+        },
+        {
+          "name": "bg-model-1ed723b4.png",
+          "path": "bg-model-1ed723b4.png",
+          "type": "Image"
+        },
+        {
+          "name": "bg-security-97d170e1.png",
+          "path": "bg-security-97d170e1.png",
+          "type": "Image"
+        },
+        {
+          "name": "bg-practice-4e789d3a.png",
+          "path": "bg-practice-4e789d3a.png",
+          "type": "Image"
+        },
+        {
+          "name": "bg-terms-0944e2d6.png",
+          "path": "bg-terms-0944e2d6.png",
+          "type": "Image"
+        },
+        {
+          "name": "bg-dictionary-7cb1d412.png",
+          "path": "bg-dictionary-7cb1d412.png",
+          "type": "Image"
+        },
+        {
+          "name": "OwenCoreConcept34067003.json",
+          "path": "OwenCoreConcept34067003.json",
+          "type": "CustomTheme"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": true,
+    "useDefaultAggregateDisplayName": true
+  }
+}

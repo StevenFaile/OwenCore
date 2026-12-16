@@ -1,0 +1,84 @@
+/// Results of the checks run against this model: reconciliation tests, security tests, pipeline stages and timed queries. Written by the project's test scripts, one row per check.
+table 'Evidence'
+	lineageTag: 7e3ee6f6-93ed-54c4-b5f0-58011d5221c4
+
+	/// Sort order of the rows.
+	column 'Row Order'
+		dataType: int64
+		formatString: 0
+		lineageTag: e3730611-a9bf-57a5-bbe5-23e4e717afc3
+		summarizeBy: none
+		sourceColumn: Row Order
+
+	/// Test, Security, Pipeline or Speed.
+	column 'Check Group'
+		dataType: string
+		lineageTag: b77c4477-6d0d-56e7-9f0f-77e8c2a4c4e5
+		summarizeBy: none
+		sourceColumn: Check Group
+
+	/// Name of the check, role, stage or timed query.
+	column 'Item'
+		dataType: string
+		lineageTag: e6ed2278-f80e-5970-a3f4-b80ed1a110eb
+		summarizeBy: none
+		sourceColumn: Item
+
+	/// What was checked and how.
+	column 'Detail'
+		dataType: string
+		lineageTag: 07336c7e-61f4-55ed-95db-c2e5442bbde6
+		summarizeBy: none
+		sourceColumn: Detail
+
+	/// The value worked out from the source files, or the rule.
+	column 'Expected'
+		dataType: string
+		lineageTag: f39f1b0a-cbf5-561c-bd1c-451eb9d46608
+		summarizeBy: none
+		sourceColumn: Expected
+
+	/// The value the model returned.
+	column 'Actual'
+		dataType: string
+		lineageTag: 50abca73-37aa-51b2-a264-d3904ee9419d
+		summarizeBy: none
+		sourceColumn: Actual
+
+	/// Pass, Fail or Not run.
+	column 'Result'
+		dataType: string
+		lineageTag: 64251b2e-2f07-5b64-ada4-6ecac5c7993d
+		summarizeBy: none
+		sourceColumn: Result
+
+	/// Time taken by a timed query, in milliseconds. Blank for other checks.
+	column 'Milliseconds'
+		dataType: decimal
+		isHidden
+		formatString: #,0
+		isAvailableInMdx: false
+		lineageTag: cfc6a473-0569-5b6b-b894-84fc5fc43fe2
+		summarizeBy: none
+		sourceColumn: Milliseconds
+
+	/// Date the check was run.
+	column 'Run Date'
+		dataType: string
+		lineageTag: defbac38-4da6-59b5-8954-e73fb137905d
+		summarizeBy: none
+		sourceColumn: Run Date
+
+	partition 'Evidence' = m
+		mode: import
+		source =
+				// Loads the results of the quality, security and speed tests shown in the report.
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\evidence.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"Row Order", Int64.Type}, {"Check Group", type text}, {"Item", type text}, {"Detail", type text}, {"Expected", type text}, {"Actual", type text}, {"Result", type text}, {"Milliseconds", Currency.Type}, {"Run Date", type text}}, "en-US"),
+				    Selected = Table.SelectColumns(Typed, {"Row Order", "Check Group", "Item", "Detail", "Expected", "Actual", "Result", "Milliseconds", "Run Date"})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

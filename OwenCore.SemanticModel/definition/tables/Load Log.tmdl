@@ -1,0 +1,21 @@
+/// One row: the time the model was last refreshed. Power Query reads the clock at each refresh.
+table 'Load Log'
+	lineageTag: fcf34f88-3a97-52a9-87f4-ec25e07c8dc4
+
+	/// Date and time of the last refresh, to the minute.
+	column 'Loaded At'
+		dataType: dateTime
+		lineageTag: d8d5a755-1296-5b44-87fe-3d477d1ae4c2
+		summarizeBy: none
+		sourceColumn: Loaded At
+
+	partition 'Load Log' = m
+		mode: import
+		source =
+				// One row: the time the model was last refreshed. Power Query reads the clock at each refresh.
+				let
+				    Source = #table(type table [Loaded At = datetime], {{DateTime.LocalNow()}})
+				in
+				    Source
+
+	annotation PBI_ResultType = Table

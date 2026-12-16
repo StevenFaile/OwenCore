@@ -1,0 +1,7 @@
+/// Folder that holds the CSV files. Change this if the project is moved, then refresh.
+expression DataFolder =
+		// The folder that holds the data files. Change this if the project is moved.
+		"<set-to-your-data-folder>" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: d6614fbc-400e-5106-b773-e0ed2678ad84
+
+	annotation PBI_ResultType = Text

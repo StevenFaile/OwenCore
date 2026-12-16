@@ -1,0 +1,167 @@
+Equipment Key,Company Key,Asset Number,Equipment Class,Ownership,Model Year
+1,1,EXC-0001,Excavator,Owned,2022
+2,1,ROL-0002,Compaction Roller,Owned,2020
+3,1,ROL-0003,Compaction Roller,Owned,2015
+4,1,PAV-0004,Asphalt Paver,Owned,2023
+5,1,MIL-0005,Cold Mill,Owned,2018
+6,1,PAV-0006,Asphalt Paver,Owned,2023
+7,1,ROL-0007,Compaction Roller,Owned,2021
+8,1,TRU-0008,Haul Truck,Owned,2019
+9,1,ROL-0009,Compaction Roller,Owned,2022
+10,1,TRU-0010,Haul Truck,Leased,2021
+11,1,GRA-0011,Motor Grader,Rented,2024
+12,1,LOA-0012,Wheel Loader,Leased,2024
+13,1,TRU-0013,Haul Truck,Owned,2017
+14,1,PAV-0014,Asphalt Paver,Owned,2018
+15,1,EXC-0015,Excavator,Leased,2013
+16,1,EXC-0016,Excavator,Owned,2022
+17,1,GRA-0017,Motor Grader,Rented,2020
+18,1,TRU-0018,Haul Truck,Owned,2017
+19,1,PAV-0019,Asphalt Paver,Owned,2021
+20,1,TRU-0020,Haul Truck,Leased,2016
+21,1,TRU-0021,Haul Truck,Leased,2019
+22,1,PAV-0022,Asphalt Paver,Leased,2023
+23,1,ROL-0023,Compaction Roller,Owned,2016
+24,1,PAV-0024,Asphalt Paver,Owned,2013
+25,1,LOA-0025,Wheel Loader,Owned,2013
+26,1,MIL-0026,Cold Mill,Owned,2013
+27,1,ROL-0027,Compaction Roller,Owned,2021
+28,1,ROL-0028,Compaction Roller,Owned,2014
+29,1,ROL-0029,Compaction Roller,Rented,2021
+30,1,LOA-0030,Wheel Loader,Rented,2022
+31,1,LOA-0031,Wheel Loader,Leased,2022
+32,1,PAV-0032,Asphalt Paver,Rented,2018
+33,2,EXC-0033,Excavator,Owned,2018
+34,2,TRU-0034,Haul Truck,Owned,2018
+35,2,EXC-0035,Excavator,Owned,2013
+36,2,PAV-0036,Asphalt Paver,Rented,2013
+37,2,PAV-0037,Asphalt Paver,Leased,2019
+38,2,ROL-0038,Compaction Roller,Owned,2017
+39,2,MIL-0039,Cold Mill,Leased,2022
+40,2,TRU-0040,Haul Truck,Owned,2023
+41,2,PAV-0041,Asphalt Paver,Leased,2017
+42,2,EXC-0042,Excavator,Leased,2017
+43,2,GRA-0043,Motor Grader,Owned,2018
+44,2,EXC-0044,Excavator,Leased,2019
+45,2,PAV-0045,Asphalt Paver,Leased,2019
+46,2,MIL-0046,Cold Mill,Leased,2020
+47,2,MIL-0047,Cold Mill,Owned,2023
+48,2,PAV-0048,Asphalt Paver,Owned,2021
+49,2,MIL-0049,Cold Mill,Owned,2018
+50,2,TRU-0050,Haul Truck,Owned,2014
+51,2,LOA-0051,Wheel Loader,Leased,2021
+52,2,GRA-0052,Motor Grader,Owned,2013
+53,2,PAV-0053,Asphalt Paver,Owned,2013
+54,2,EXC-0054,Excavator,Owned,2019
+55,2,EXC-0055,Excavator,Owned,2021
+56,2,LOA-0056,Wheel Loader,Owned,2015
+57,2,TRU-0057,Haul Truck,Owned,2016
+58,2,ROL-0058,Compaction Roller,Owned,2015
+59,2,EXC-0059,Excavator,Owned,2023
+60,2,LOA-0060,Wheel Loader,Owned,2023
+61,2,LOA-0061,Wheel Loader,Rented,2014
+62,2,EXC-0062,Excavator,Owned,2013
+63,2,PAV-0063,Asphalt Paver,Owned,2016
+64,2,TRU-0064,Haul Truck,Leased,2023
+65,3,TRU-0065,Haul Truck,Owned,2018
+66,3,LOA-0066,Wheel Loader,Owned,2013
+67,3,EXC-0067,Excavator,Owned,2020
+68,3,PAV-0068,Asphalt Paver,Owned,2013
+69,3,ROL-0069,Compaction Roller,Owned,2016
+70,3,TRU-0070,Haul Truck,Owned,2019
+71,3,EXC-0071,Excavator,Rented,2024
+72,3,PAV-0072,Asphalt Paver,Owned,2024
+73,3,TRU-0073,Haul Truck,Owned,2020
+74,3,TRU-0074,Haul Truck,Owned,2013
+75,3,LOA-0075,Wheel Loader,Leased,2015
+76,3,ROL-0076,Compaction Roller,Owned,2019
+77,3,PAV-0077,Asphalt Paver,Owned,2018
+78,3,ROL-0078,Compaction Roller,Rented,2015
+79,3,TRU-0079,Haul Truck,Owned,2018
+80,3,TRU-0080,Haul Truck,Rented,2021
+81,3,ROL-0081,Compaction Roller,Owned,2018
+82,3,LOA-0082,Wheel Loader,Owned,2018
+83,3,PAV-0083,Asphalt Paver,Owned,2022
+84,3,ROL-0084,Compaction Roller,Owned,2014
+85,3,TRU-0085,Haul Truck,Owned,2024
+86,3,TRU-0086,Haul Truck,Owned,2014
+87,3,ROL-0087,Compaction Roller,Owned,2020
+88,3,PAV-0088,Asphalt Paver,Owned,2014
+89,3,EXC-0089,Excavator,Owned,2017
+90,3,TRU-0090,Haul Truck,Owned,2015
+91,3,EXC-0091,Excavator,Rented,2019
+92,3,TRU-0092,Haul Truck,Owned,2018
+93,4,PAV-0093,Asphalt Paver,Leased,2023
+94,4,TRU-0094,Haul Truck,Rented,2020
+95,4,TRU-0095,Haul Truck,Owned,2020
+96,4,LOA-0096,Wheel Loader,Owned,2024
+97,4,TRU-0097,Haul Truck,Owned,2016
+98,4,ROL-0098,Compaction Roller,Owned,2015
+99,4,TRU-0099,Haul Truck,Owned,2013
+100,4,LOA-0100,Wheel Loader,Leased,2022
+101,4,LOA-0101,Wheel Loader,Owned,2016
+102,4,GRA-0102,Motor Grader,Rented,2015
+103,4,EXC-0103,Excavator,Owned,2015
+104,4,LOA-0104,Wheel Loader,Owned,2019
+105,4,TRU-0105,Haul Truck,Owned,2021
+106,4,ROL-0106,Compaction Roller,Owned,2019
+107,4,TRU-0107,Haul Truck,Owned,2019
+108,4,GRA-0108,Motor Grader,Rented,2024
+109,4,TRU-0109,Haul Truck,Leased,2023
+110,4,PAV-0110,Asphalt Paver,Owned,2022
+111,4,LOA-0111,Wheel Loader,Owned,2017
+112,4,GRA-0112,Motor Grader,Rented,2022
+113,4,LOA-0113,Wheel Loader,Rented,2024
+114,4,EXC-0114,Excavator,Owned,2014
+115,4,ROL-0115,Compaction Roller,Owned,2019
+116,4,GRA-0116,Motor Grader,Owned,2015
+117,4,PAV-0117,Asphalt Paver,Rented,2022
+118,4,ROL-0118,Compaction Roller,Rented,2022
+119,4,EXC-0119,Excavator,Owned,2016
+120,4,LOA-0120,Wheel Loader,Owned,2015
+121,4,EXC-0121,Excavator,Owned,2014
+122,4,GRA-0122,Motor Grader,Owned,2020
+123,5,EXC-0123,Excavator,Owned,2020
+124,5,TRU-0124,Haul Truck,Rented,2015
+125,5,PAV-0125,Asphalt Paver,Owned,2015
+126,5,LOA-0126,Wheel Loader,Owned,2015
+127,5,LOA-0127,Wheel Loader,Owned,2015
+128,5,TRU-0128,Haul Truck,Owned,2017
+129,5,PAV-0129,Asphalt Paver,Owned,2017
+130,5,LOA-0130,Wheel Loader,Owned,2021
+131,5,PAV-0131,Asphalt Paver,Owned,2021
+132,5,LOA-0132,Wheel Loader,Owned,2020
+133,5,MIL-0133,Cold Mill,Owned,2023
+134,5,MIL-0134,Cold Mill,Owned,2023
+135,5,MIL-0135,Cold Mill,Owned,2024
+136,5,MIL-0136,Cold Mill,Leased,2022
+137,5,ROL-0137,Compaction Roller,Owned,2014
+138,5,LOA-0138,Wheel Loader,Owned,2019
+139,5,EXC-0139,Excavator,Rented,2022
+140,5,TRU-0140,Haul Truck,Owned,2015
+141,5,MIL-0141,Cold Mill,Rented,2020
+142,5,EXC-0142,Excavator,Owned,2015
+143,5,MIL-0143,Cold Mill,Owned,2014
+144,5,GRA-0144,Motor Grader,Leased,2021
+145,5,TRU-0145,Haul Truck,Owned,2016
+146,5,LOA-0146,Wheel Loader,Leased,2024
+147,6,PAV-0147,Asphalt Paver,Owned,2016
+148,6,ROL-0148,Compaction Roller,Owned,2018
+149,6,TRU-0149,Haul Truck,Owned,2023
+150,6,GRA-0150,Motor Grader,Leased,2019
+151,6,LOA-0151,Wheel Loader,Owned,2017
+152,6,PAV-0152,Asphalt Paver,Rented,2022
+153,6,ROL-0153,Compaction Roller,Rented,2016
+154,6,ROL-0154,Compaction Roller,Owned,2020
+155,6,EXC-0155,Excavator,Owned,2015
+156,6,TRU-0156,Haul Truck,Leased,2021
+157,6,ROL-0157,Compaction Roller,Owned,2022
+158,6,PAV-0158,Asphalt Paver,Owned,2016
+159,6,EXC-0159,Excavator,Owned,2014
+160,6,MIL-0160,Cold Mill,Leased,2023
+161,6,EXC-0161,Excavator,Rented,2017
+162,6,ROL-0162,Compaction Roller,Owned,2022
+163,6,TRU-0163,Haul Truck,Leased,2017
+164,6,TRU-0164,Haul Truck,Rented,2018
+165,6,GRA-0165,Motor Grader,Rented,2017
+166,6,TRU-0166,Haul Truck,Leased,2023

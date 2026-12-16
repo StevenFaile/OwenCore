@@ -1,0 +1,92 @@
+/// Monthly project snapshot. Grain: project and month.
+table 'fct_Progress'
+	lineageTag: cb506c86-89d4-5617-89e3-00407c03eaf8
+
+	/// First day of the reporting month.
+	column 'Month Date'
+		dataType: dateTime
+		isHidden
+		formatString: mmm yyyy
+		isAvailableInMdx: false
+		lineageTag: 089c25fe-1547-5982-947d-4aec803908a8
+		summarizeBy: none
+		sourceColumn: Month Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Key to the dim_Company table.
+	column 'Company Key'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: f8185d15-04f0-5b94-8ba9-f0be01c7117b
+		summarizeBy: none
+		sourceColumn: Company Key
+
+	/// Key to the dim_Project table.
+	column 'Project Key'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: bfa88db9-c3b5-597d-89ab-51bba7e35f10
+		summarizeBy: none
+		sourceColumn: Project Key
+
+	/// Budgeted cost of work scheduled in the month.
+	column 'Planned Value'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 94fb5854-6e9c-5c28-9010-097e96549d70
+		summarizeBy: none
+		sourceColumn: Planned Value
+
+	/// Revenue earned in the month by percent complete.
+	column 'Revenue Earned'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: bf4363d1-3765-52bc-b1eb-391099c4998f
+		summarizeBy: none
+		sourceColumn: Revenue Earned
+
+	/// Amount billed in the month.
+	column 'Billed Amount'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 4e6a0558-6fb2-5ab6-b6c0-f6df330bcd49
+		summarizeBy: none
+		sourceColumn: Billed Amount
+
+	/// Cost forecast as of the month. A snapshot: do not add across months.
+	column 'Forecast Cost At Completion'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 0e2356c3-1d15-5206-ac04-c55f66329017
+		summarizeBy: none
+		sourceColumn: Forecast Cost At Completion
+
+	/// Contract plus approved change orders as of the month. A snapshot.
+	column 'Forecast Revenue At Completion'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 0f16b03a-dafc-56ea-983a-23354099972e
+		summarizeBy: none
+		sourceColumn: Forecast Revenue At Completion
+
+	partition 'fct_Progress' = m
+		mode: import
+		source =
+				// Loads monthly job progress: revenue earned, amounts billed and forecasts.
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\fact_progress.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"Month Date", type date}, {"Company Key", Int64.Type}, {"Project Key", Int64.Type}, {"Planned Value", Currency.Type}, {"Revenue Earned", Currency.Type}, {"Billed Amount", Currency.Type}, {"Forecast Cost At Completion", Currency.Type}, {"Forecast Revenue At Completion", Currency.Type}}, "en-US"),
+				    Selected = Table.SelectColumns(Typed, {"Month Date", "Company Key", "Project Key", "Planned Value", "Revenue Earned", "Billed Amount", "Forecast Cost At Completion", "Forecast Revenue At Completion"})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

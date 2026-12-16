@@ -1,0 +1,45 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json",
+  "displayName": "Risk: close about",
+  "name": "1ca382910c68be839157",
+  "options": {
+    "targetVisualNames": [
+      "0eb4b438b112ca709e36",
+      "25cd63a9949d33258763",
+      "a5cd07b43995ca7af485",
+      "f7e391f477943d0f938f",
+      "78a79c07522cde4b044b"
+    ],
+    "suppressData": true,
+    "suppressDisplay": false,
+    "suppressActiveSection": false,
+    "applyOnlyToTargetVisuals": true
+  },
+  "explorationState": {
+    "version": "1.3",
+    "activeSection": "8385dd3c78d65e7e9180",
+    "sections": {
+      "8385dd3c78d65e7e9180": {
+        "visualContainers": {
+          "0eb4b438b112ca709e36": {
+            "singleVisual": {}
+          },
+          "25cd63a9949d33258763": {
+            "singleVisual": {}
+          },
+          "a5cd07b43995ca7af485": {
+            "singleVisual": {}
+          },
+          "f7e391f477943d0f938f": {
+            "singleVisual": {}
+          }
+        },
+        "visualContainerGroups": {
+          "78a79c07522cde4b044b": {
+            "isHidden": true
+          }
+        }
+      }
+    }
+  }
+}

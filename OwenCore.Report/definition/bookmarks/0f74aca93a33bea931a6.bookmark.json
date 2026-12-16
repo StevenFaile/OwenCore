@@ -1,0 +1,45 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json",
+  "displayName": "Glossary: open about",
+  "name": "0f74aca93a33bea931a6",
+  "options": {
+    "targetVisualNames": [
+      "9289b44398924ea2a0f0",
+      "88ae212a37079a876026",
+      "64dd847b81a1d8a66ac8",
+      "2b32b470c821dcbea851",
+      "be6199bd87b970106d5b"
+    ],
+    "suppressData": true,
+    "suppressDisplay": false,
+    "suppressActiveSection": false,
+    "applyOnlyToTargetVisuals": true
+  },
+  "explorationState": {
+    "version": "1.3",
+    "activeSection": "dee00ee03e7a25a2a5c8",
+    "sections": {
+      "dee00ee03e7a25a2a5c8": {
+        "visualContainers": {
+          "9289b44398924ea2a0f0": {
+            "singleVisual": {}
+          },
+          "88ae212a37079a876026": {
+            "singleVisual": {}
+          },
+          "64dd847b81a1d8a66ac8": {
+            "singleVisual": {}
+          },
+          "2b32b470c821dcbea851": {
+            "singleVisual": {}
+          }
+        },
+        "visualContainerGroups": {
+          "be6199bd87b970106d5b": {
+            "isHidden": false
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+Plant Key,Company Key,Plant,Plant Type,State
+1,1,Foundry Park Plant 01,Asphalt Plant,NJ
+2,1,Lakeshore Plant 02,Asphalt Plant,NJ
+3,1,Eagle Pass Site 03,Aggregate Site,PA
+4,1,Willow Bend Plant 04,Asphalt Plant,PA
+5,2,Quarry Road Plant 05,Asphalt Plant,NC
+6,2,Quarry Road Plant 06,Asphalt Plant,SC
+7,2,Alder Site 07,Aggregate Site,SC
+8,2,Willow Bend Plant 08,Asphalt Plant,SC
+9,3,Dover Mill Plant 09,Asphalt Plant,IL
+10,3,Willow Bend Plant 10,Asphalt Plant,MO
+11,3,Timber Run Site 11,Aggregate Site,MO
+12,3,Yellow Pine Plant 12,Asphalt Plant,AR
+13,4,Dover Mill Plant 13,Asphalt Plant,CA
+14,4,Dover Mill Plant 14,Asphalt Plant,CA
+15,4,Lakeshore Site 15,Aggregate Site,CA
+16,5,Quarry Road Plant 16,Asphalt Plant,UT
+17,5,Copper Canyon Plant 17,Asphalt Plant,ID
+18,5,Yellow Pine Site 18,Aggregate Site,WY
+19,6,Hickory Flat Plant 19,Asphalt Plant,AK
+20,6,Copper Canyon Plant 20,Asphalt Plant,AK
+21,6,Willow Bend Site 21,Aggregate Site,AK
+22,7,Glacier View Terminal 22,Emulsion Terminal,TX
+23,7,Harbor Point Terminal 23,Emulsion Terminal,OH
+24,7,Iron Gate Terminal 24,Emulsion Terminal,IN

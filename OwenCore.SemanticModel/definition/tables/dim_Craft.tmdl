@@ -1,0 +1,49 @@
+/// Labor crafts and their burdened rates.
+table 'dim_Craft'
+	lineageTag: 3163022f-6c10-521e-942d-9dae5fb4b016
+
+	/// Surrogate key.
+	column 'Craft Key'
+		dataType: int64
+		isHidden
+		isKey
+		isAvailableInMdx: false
+		lineageTag: 926a3dfa-d945-5f82-a949-369575a6c735
+		summarizeBy: none
+		sourceColumn: Craft Key
+
+	/// Craft name.
+	column 'Craft'
+		dataType: string
+		lineageTag: bd5a9730-dbaf-5cbb-a36b-7fe6b61a4f61
+		summarizeBy: none
+		sourceColumn: Craft
+
+	/// Grouping of crafts.
+	column 'Craft Group'
+		dataType: string
+		lineageTag: 47910295-97c2-520c-b6a1-99f6236dd926
+		summarizeBy: none
+		sourceColumn: Craft Group
+
+	/// Loaded hourly cost. Hidden from the Field Operations role by object-level security.
+	column 'Burdened Hourly Rate'
+		dataType: decimal
+		formatString: \$#,##0.00
+		lineageTag: de1af440-6a54-5e84-bd5b-b5e7bd16d204
+		summarizeBy: none
+		sourceColumn: Burdened Hourly Rate
+
+	partition 'dim_Craft' = m
+		mode: import
+		source =
+				// Loads the trades (crafts) and the full hourly cost of each.
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\craft.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"Craft Key", Int64.Type}, {"Craft", type text}, {"Craft Group", type text}, {"Burdened Hourly Rate", Currency.Type}}, "en-US"),
+				    Selected = Table.SelectColumns(Typed, {"Craft Key", "Craft", "Craft Group", "Burdened Hourly Rate"})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,36 @@
+/// Maps a signed-in user to companies for dynamic row-level security. Addresses are invented.
+table 'User Access'
+	isHidden
+	lineageTag: fcaf9025-33c5-549b-a6d1-d69045b30959
+
+	/// Sign-in name.
+	column 'User Email'
+		dataType: string
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 32dd64fc-9216-59b6-83fa-a7b4c64670b6
+		summarizeBy: none
+		sourceColumn: User Email
+
+	/// Company the user may see.
+	column 'Company Key'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 2db57582-2b2f-5e05-9b82-475af140e256
+		summarizeBy: none
+		sourceColumn: Company Key
+
+	partition 'User Access' = m
+		mode: import
+		source =
+				// Loads the list of who is allowed to see which company.
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\user_access.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"User Email", type text}, {"Company Key", Int64.Type}}, "en-US"),
+				    Selected = Table.SelectColumns(Typed, {"User Email", "Company Key"})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

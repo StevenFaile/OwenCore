@@ -1,0 +1,69 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json",
+  "displayName": "Risk: open filters",
+  "name": "98b9a9e4d8fc056efba3",
+  "options": {
+    "targetVisualNames": [
+      "6c0de50d0e79cbe92391",
+      "d7e7d0271ee531e7fca2",
+      "a3e9dc9fc0f8e0198d0c",
+      "dda3eefdcaa921e1db47",
+      "a1b0f144f4d9a7fb03ae",
+      "6741778822e5d5eacc96",
+      "744f4520f1dad2786643",
+      "a2698718c23348082250",
+      "bb7057d887cd58bd4f58",
+      "36971043e47a454b6f08",
+      "82fb1d2186987eb00bfb"
+    ],
+    "suppressData": true,
+    "suppressDisplay": false,
+    "suppressActiveSection": false,
+    "applyOnlyToTargetVisuals": true
+  },
+  "explorationState": {
+    "version": "1.3",
+    "activeSection": "8385dd3c78d65e7e9180",
+    "sections": {
+      "8385dd3c78d65e7e9180": {
+        "visualContainers": {
+          "6c0de50d0e79cbe92391": {
+            "singleVisual": {}
+          },
+          "d7e7d0271ee531e7fca2": {
+            "singleVisual": {}
+          },
+          "a3e9dc9fc0f8e0198d0c": {
+            "singleVisual": {}
+          },
+          "dda3eefdcaa921e1db47": {
+            "singleVisual": {}
+          },
+          "a1b0f144f4d9a7fb03ae": {
+            "singleVisual": {}
+          },
+          "6741778822e5d5eacc96": {
+            "singleVisual": {}
+          },
+          "744f4520f1dad2786643": {
+            "singleVisual": {}
+          },
+          "a2698718c23348082250": {
+            "singleVisual": {}
+          },
+          "bb7057d887cd58bd4f58": {
+            "singleVisual": {}
+          },
+          "36971043e47a454b6f08": {
+            "singleVisual": {}
+          }
+        },
+        "visualContainerGroups": {
+          "82fb1d2186987eb00bfb": {
+            "isHidden": false
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "4f8584daf5c65397b54a",
+  "position": {
+    "x": 0,
+    "y": 0,
+    "z": 100,
+    "height": 712,
+    "width": 1476,
+    "tabOrder": 10
+  },
+  "visualGroup": {
+    "displayName": "Dictionary tables",
+    "groupMode": "ScaleMode"
+  },
+  "parentGroupName": "e92a6ba01d8bff89f72c"
+}

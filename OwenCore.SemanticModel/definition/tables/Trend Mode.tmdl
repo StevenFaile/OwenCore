@@ -1,0 +1,69 @@
+/// Calculation group: switches trend charts between monthly values, cumulative year to date and a three-month rolling average.
+table 'Trend Mode'
+	lineageTag: 841860cf-29bd-5859-a1ce-f3bed501048c
+
+	calculationGroup
+		precedence: 10
+
+		/// Value for each month.
+		calculationItem 'Monthly' = ```
+				// Chart option: show each month on its own.
+				SELECTEDMEASURE ()
+				```
+
+		/// Running total from January.
+		calculationItem 'Cumulative YTD' = ```
+				// Time view: Chart option: running total since January 1.
+				// Text and color labels are left alone, and nothing past the latest data is counted.
+				VAR _name = SELECTEDMEASURENAME ()
+				VAR _passThrough =
+				    RIGHT ( _name, 4 ) = "Text" || RIGHT ( _name, 5 ) = "Color" || _name IN { "As Of Date", "Period End", "Dictionary Check", "Open Job Flag", "Pass Rate Chart Title" }
+				VAR _asOf = [As Of Date]
+				VAR _dates = CALCULATETABLE ( VALUES ( 'dim_Date'[Date] ), KEEPFILTERS ( 'dim_Date'[Date] <= _asOf ) )
+				RETURN
+				    IF (
+				        _passThrough,
+				        SELECTEDMEASURE (),
+				        CALCULATE ( SELECTEDMEASURE (), DATESYTD ( _dates ) )
+				    )
+				```
+
+		/// Average of the last three months.
+		calculationItem 'Rolling 3M Avg' = ```
+				// Time view: Chart option: average of the last three months, which smooths out spikes.
+				// Text and color labels are left alone, and nothing past the latest data is counted.
+				VAR _name = SELECTEDMEASURENAME ()
+				VAR _passThrough =
+				    RIGHT ( _name, 4 ) = "Text" || RIGHT ( _name, 5 ) = "Color" || _name IN { "As Of Date", "Period End", "Dictionary Check", "Open Job Flag", "Pass Rate Chart Title" }
+				VAR _asOf = [As Of Date]
+				VAR _dates = CALCULATETABLE ( VALUES ( 'dim_Date'[Date] ), KEEPFILTERS ( 'dim_Date'[Date] <= _asOf ) )
+				RETURN
+				    IF (
+				        _passThrough,
+				        SELECTEDMEASURE (),
+				        IF (
+				            NOT ISEMPTY ( _dates ),
+				            CALCULATE (
+				                AVERAGEX ( VALUES ( 'dim_Date'[Month Start] ), SELECTEDMEASURE () ),
+				                DATESINPERIOD ( 'dim_Date'[Date], MAXX ( _dates, 'dim_Date'[Date] ), -3, MONTH )
+				            )
+				        )
+				    )
+				```
+
+	/// Select a trend mode.
+	column 'Trend Mode'
+		dataType: string
+		lineageTag: 60471b00-25f9-567c-85d8-a0161acf06be
+		summarizeBy: none
+		sourceColumn: Name
+		sortByColumn: Ordinal
+
+	/// Sort order of the items.
+	column Ordinal
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d5f70546-93ef-5854-8968-fe4ac139e22f
+		summarizeBy: none
+		sourceColumn: Ordinal

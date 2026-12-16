@@ -1,0 +1,83 @@
+/// Monthly labor hours. Grain: project, month and craft.
+table 'fct_Timesheet'
+	lineageTag: 53510d24-4284-562a-97ab-66b854d7893f
+
+	/// First day of the reporting month.
+	column 'Month Date'
+		dataType: dateTime
+		isHidden
+		formatString: mmm yyyy
+		isAvailableInMdx: false
+		lineageTag: eb34d5fc-2afb-5320-a35c-4d6d1accc162
+		summarizeBy: none
+		sourceColumn: Month Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Key to the dim_Company table.
+	column 'Company Key'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 69a9af95-a818-57e7-9023-495f740c72b2
+		summarizeBy: none
+		sourceColumn: Company Key
+
+	/// Key to the dim_Project table.
+	column 'Project Key'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: e9caeed5-5953-52c0-a6bb-915bb6e77359
+		summarizeBy: none
+		sourceColumn: Project Key
+
+	/// Key to the dim_Craft table.
+	column 'Craft Key'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 7a8d2425-5f7f-5d6c-858a-e4c07c7287d6
+		summarizeBy: none
+		sourceColumn: Craft Key
+
+	/// Total hours worked.
+	column 'Hours Worked'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 1bfcf35c-3bc2-578f-922c-c8904ae58f1a
+		summarizeBy: none
+		sourceColumn: Hours Worked
+
+	/// Hours paid as overtime.
+	column 'Overtime Hours'
+		dataType: decimal
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 3d8d93d6-0632-5152-8f60-66b5042edabf
+		summarizeBy: none
+		sourceColumn: Overtime Hours
+
+	/// People on the job in the month. A snapshot.
+	column 'Headcount'
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 3d8b3481-f84a-5295-9110-c373b7b205d4
+		summarizeBy: none
+		sourceColumn: Headcount
+
+	partition 'fct_Timesheet' = m
+		mode: import
+		source =
+				// Loads monthly labor hours, overtime and headcount.
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\fact_hours.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"Month Date", type date}, {"Company Key", Int64.Type}, {"Project Key", Int64.Type}, {"Craft Key", Int64.Type}, {"Hours Worked", Currency.Type}, {"Overtime Hours", Currency.Type}, {"Headcount", Int64.Type}}, "en-US"),
+				    Selected = Table.SelectColumns(Typed, {"Month Date", "Company Key", "Project Key", "Craft Key", "Hours Worked", "Overtime Hours", "Headcount"})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
